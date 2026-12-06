@@ -1,54 +1,130 @@
 [
   {
-    "id": "welcome",
+    "id": "2026-12-06-sales",
     "date": "2026-12-06",
-    "title": "メヴァディールへようこそ",
+    "title": "【12月6日】メトロイドヴァニアの新着セール6作品・最大90%OFF",
     "tags": [
-      "お知らせ"
+      "セール情報",
+      "Switch",
+      "Steam"
     ],
-    "summary": "メトロイドヴァニアの作品とセール情報を、ひとつの場所で。",
+    "summary": "Switch 1作品、Steam 5作品の新着セール。Blasphemousは90%OFFの257円。",
     "body": [
-      "メヴァディールは、メトロイドヴァニア専門のゲーム情報・セール比較サイトです。",
-      "ゲーム一覧では Nintendo Switch、PlayStation、Steam の価格を比較できるようにする予定です。検索やタグ、価格、割引率で絞り込みながら、次の冒険を探せます。",
-      "現在は開発中のプロトタイプです。掲載価格はすべて動作確認用のサンプルで、実際の販売状況を示すものではありません。"
-    ],
-    "games": []
-  },
-  {
-    "id": "exploration-guide",
-    "date": "2026-12-05",
-    "title": "探索重視のメトロイドヴァニアを探してみよう",
-    "tags": [
-      "作品紹介",
-      "探索重視"
-    ],
-    "summary": "能力を獲得しながら行ける場所を増やす、探索の楽しさに注目。",
-    "body": [
-      "新しい能力によって、以前は通れなかった場所に進めるようになる。そんな発見の積み重ねが探索型アクションの魅力です。",
-      "このサイトでは作品の特徴をタグで分類し、価格だけでなく好みのゲーム性でも探せるようにしていきます。"
+      "2026年12月6日朝のセールチェックで新たに報告された6作品をまとめました。50%以上の割引を対象とした今回の監視結果です。",
+      "価格は税込、終了日時は日本時間です。いずれも会員限定割引ではありません。掲載価格と期限は朝の監視結果に基づきます。過去に紹介済みのセールや、価格・期間が変わらないセールは今回の掲載対象に含みません。"
     ],
     "games": [
-      "hollow-knight",
-      "ender-lilies",
-      "afterimage"
-    ]
-  },
-  {
-    "id": "bright-worlds",
-    "date": "2026-12-04",
-    "title": "明るい世界を冒険できる作品",
-    "tags": [
-      "作品紹介",
-      "明るい世界観"
+      "outbuddies-dx",
+      "axiom-verge",
+      "blasphemous",
+      "prince-of-persia-lost-crown",
+      "mega-man-zero-zx-legacy-collection",
+      "dead-cells"
     ],
-    "summary": "暗い世界だけではない、色彩豊かな探索型アクション。",
-    "body": [
-      "メトロイドヴァニアには、明るい風景や親しみやすいキャラクターを楽しめる作品もあります。",
-      "変身や謎解き、島々の探索など、世界観に合わせた作品探しを楽しんでください。"
+    "entries": [
+      {
+        "gameId": "outbuddies-dx",
+        "title": "アウトバディーズDX",
+        "description": "武器や能力を獲得して海底都市を探索。相棒ロボットとの協力プレイにも対応。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "discount": 80,
+            "price": 440,
+            "regular": null,
+            "saleEnd": "2026-12-31T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000031492",
+            "checkedAt": "2026-12-06T06:46:34+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "axiom-verge",
+        "title": "Axiom Verge",
+        "description": "異星世界を探索するSF作品。武器や環境を書き換える能力で道を開く。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "discount": 75,
+            "price": 495,
+            "regular": null,
+            "saleEnd": "2026-12-12T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/332200/?cc=jp",
+            "checkedAt": "2026-12-06T06:46:34+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blasphemous",
+        "title": "Blasphemous",
+        "description": "不気味な宗教世界を巡り、遺物や能力で探索範囲を広げる高難度アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "discount": 90,
+            "price": 257,
+            "regular": null,
+            "saleEnd": "2026-12-18T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/774361/?cc=jp",
+            "checkedAt": "2026-12-06T06:46:34+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "prince-of-persia-lost-crown",
+        "title": "プリンス オブ ペルシャ 失われた王冠",
+        "description": "時間・空間を操る能力で探索。軽快な戦闘と足場アクションが特徴。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "discount": 60,
+            "price": 1672,
+            "regular": null,
+            "saleEnd": "2026-12-18T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/2751000/?cc=jp",
+            "checkedAt": "2026-12-06T06:46:34+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mega-man-zero-zx-legacy-collection",
+        "title": "ロックマン ゼロ＆ゼクス ダブルヒーローコレクション",
+        "description": "6作品収録。うち「ゼクス」「ゼクス アドベント」が探索・能力獲得型。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "discount": 67,
+            "price": 986,
+            "regular": null,
+            "saleEnd": "2026-12-18T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/999020/?cc=jp",
+            "checkedAt": "2026-12-06T06:46:34+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dead-cells",
+        "title": "Dead Cells",
+        "description": "ローグライトとの複合型。永続能力の獲得で進めるルートが増える。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "discount": 50,
+            "price": 1240,
+            "regular": null,
+            "saleEnd": "2026-12-18T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/588650/?cc=jp",
+            "checkedAt": "2026-12-06T06:46:34+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
     ],
-    "games": [
-      "monster-boy",
-      "islets"
-    ]
+    "checkedAt": "2026-12-06T06:46:34+09:00"
   }
 ]

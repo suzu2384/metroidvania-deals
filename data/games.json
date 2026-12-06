@@ -1,165 +1,142 @@
 [
   {
-    "id": "hollow-knight",
-    "title": "Hollow Knight",
+    "id": "outbuddies-dx",
+    "title": "アウトバディーズDX",
+    "tags": [
+      "探索重視",
+      "協力プレイ",
+      "海底"
+    ],
+    "description": "武器や能力を獲得して海底都市を探索。相棒ロボットとの協力プレイにも対応。",
+    "color": "#367d97",
+    "symbol": "海",
+    "offers": [
+      {
+        "platform": "Switch",
+        "discount": 80,
+        "price": 440,
+        "regular": null,
+        "saleEnd": "2026-12-31T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000031492",
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "axiom-verge",
+    "title": "Axiom Verge",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "異星世界を探索するSF作品。武器や環境を書き換える能力で道を開く。",
+    "color": "#856b9d",
+    "symbol": "異",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 75,
+        "price": 495,
+        "regular": null,
+        "saleEnd": "2026-12-12T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/332200/?cc=jp",
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "blasphemous",
+    "title": "Blasphemous",
     "tags": [
       "探索重視",
       "高難度",
       "ダークファンタジー"
     ],
-    "description": "地下王国を巡る探索型2Dアクション。",
-    "color": "#577c92",
-    "symbol": "月",
+    "description": "不気味な宗教世界を巡り、遺物や能力で探索範囲を広げる高難度アクション。",
+    "color": "#825d69",
+    "symbol": "剣",
     "offers": [
       {
-        "platform": "Switch",
-        "regular": 1480,
-        "price": 740
-      },
-      {
-        "platform": "PS",
-        "regular": 1480,
-        "price": 1480
-      },
-      {
         "platform": "Steam",
-        "regular": 1480,
-        "price": 592
+        "discount": 90,
+        "price": 257,
+        "regular": null,
+        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/774361/?cc=jp",
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "memberOnly": false
       }
     ]
   },
   {
-    "id": "ender-lilies",
-    "title": "ENDER LILIES",
+    "id": "prince-of-persia-lost-crown",
+    "title": "プリンス オブ ペルシャ 失われた王冠",
     "tags": [
       "探索重視",
-      "ダークファンタジー"
+      "アクション"
     ],
-    "description": "滅びた王国を旅する少女と騎士たちの物語。",
-    "color": "#7775a2",
-    "symbol": "花",
+    "description": "時間・空間を操る能力で探索。軽快な戦闘と足場アクションが特徴。",
+    "color": "#b48950",
+    "symbol": "時",
     "offers": [
       {
-        "platform": "Switch",
-        "regular": 2728,
-        "price": 1091
-      },
-      {
-        "platform": "PS",
-        "regular": 2728,
-        "price": 1364
-      },
-      {
         "platform": "Steam",
-        "regular": 2728,
-        "price": 819
+        "discount": 60,
+        "price": 1672,
+        "regular": null,
+        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/2751000/?cc=jp",
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "memberOnly": false
       }
     ]
   },
   {
-    "id": "monster-boy",
-    "title": "モンスターボーイ 呪われた王国",
+    "id": "mega-man-zero-zx-legacy-collection",
+    "title": "ロックマン ゼロ＆ゼクス ダブルヒーローコレクション",
     "tags": [
-      "明るい世界観",
-      "謎解き"
+      "コレクション",
+      "探索要素",
+      "SF"
     ],
-    "description": "変身能力を使い分けながら世界を探索するアクション。",
-    "color": "#4f9c73",
-    "symbol": "森",
+    "description": "6作品収録。うち「ゼクス」「ゼクス アドベント」が探索・能力獲得型。",
+    "color": "#456da6",
+    "symbol": "Z",
     "offers": [
       {
-        "platform": "Switch",
-        "regular": 3980,
-        "price": 796
-      },
-      {
-        "platform": "PS",
-        "regular": 3980,
-        "price": 3980
-      },
-      {
         "platform": "Steam",
-        "regular": 3980,
-        "price": 1990
+        "discount": 67,
+        "price": 986,
+        "regular": null,
+        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/999020/?cc=jp",
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "memberOnly": false
       }
     ]
   },
   {
-    "id": "islets",
-    "title": "Islets",
+    "id": "dead-cells",
+    "title": "Dead Cells",
     "tags": [
-      "明るい世界観",
-      "探索重視"
+      "ローグライト",
+      "探索要素"
     ],
-    "description": "空に浮かぶ島々をつなぎ、世界を広げる冒険。",
-    "color": "#65a9ad",
-    "symbol": "島",
+    "description": "ローグライトとの複合型。永続能力の獲得で進めるルートが増える。",
+    "color": "#9c687b",
+    "symbol": "炎",
     "offers": [
       {
-        "platform": "Switch",
-        "regular": 1800,
-        "price": 1800
-      },
-      {
         "platform": "Steam",
-        "regular": 1800,
-        "price": 1440
-      }
-    ]
-  },
-  {
-    "id": "nine-sols",
-    "title": "九日ナインソール",
-    "tags": [
-      "高難度",
-      "探索重視"
-    ],
-    "description": "弾きと反撃を軸にした東洋風の2Dアクション。",
-    "color": "#b78b54",
-    "symbol": "陽",
-    "offers": [
-      {
-        "platform": "Switch",
-        "regular": 3350,
-        "price": 2680
-      },
-      {
-        "platform": "PS",
-        "regular": 3350,
-        "price": 3350
-      },
-      {
-        "platform": "Steam",
-        "regular": 3350,
-        "price": 2345
-      }
-    ]
-  },
-  {
-    "id": "afterimage",
-    "title": "Afterimage",
-    "tags": [
-      "育成",
-      "探索重視"
-    ],
-    "description": "広大なフィールドと装備・育成要素を備えた冒険。",
-    "color": "#b17b9b",
-    "symbol": "星",
-    "offers": [
-      {
-        "platform": "Switch",
-        "regular": 3960,
-        "price": 1980
-      },
-      {
-        "platform": "PS",
-        "regular": 3960,
-        "price": 3960
-      },
-      {
-        "platform": "Steam",
-        "regular": 3960,
-        "price": 990
+        "discount": 50,
+        "price": 1240,
+        "regular": null,
+        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/588650/?cc=jp",
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "memberOnly": false
       }
     ]
   }
