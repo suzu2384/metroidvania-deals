@@ -265,7 +265,18 @@
     "description": "白巫女リリィが騎士たちの力を借り、滅びた王国の謎に迫る。",
     "color": "#768393",
     "symbol": "百",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Switch",
+        "discount": 60,
+        "price": 1091,
+        "regular": null,
+        "saleEnd": "2026-12-13T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000035192",
+        "checkedAt": "2026-12-04T22:16:17Z",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Ender Lilies: Quietus of the Knights",
     "igdbId": 138858,
     "igdbImageId": "co9s9e"
@@ -317,5 +328,1171 @@
     "igdbQuery": "Castlevania Dominus Collection",
     "igdbId": 314944,
     "igdbImageId": "cob9xk"
+  },
+  {
+    "id": "bo-path-of-the-teal-lotus",
+    "title": "ボウと月夜の碧い花",
+    "tags": [
+      "探索重視",
+      "和風"
+    ],
+    "description": "妖怪や伝承をモチーフにした世界を、空中アクションを駆使して探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Bō: Path of the Teal Lotus"
+  },
+  {
+    "id": "voidwrought",
+    "title": "Voidwrought",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "description": "異形の世界を探索し、遺物と能力を集める。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Voidwrought"
+  },
+  {
+    "id": "blasphemous-2",
+    "title": "ブラスフェマス 2",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "多彩な武器と能力を使い分け、宗教的な幻想世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 75,
+        "price": 874,
+        "regular": null,
+        "saleEnd": "2026-12-11T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/2114740/?cc=jp",
+        "checkedAt": "2026-12-03T21:52:52Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Blasphemous 2"
+  },
+  {
+    "id": "deaths-gambit",
+    "title": "Death's Gambit: Afterlife",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "死と不死をめぐるダークファンタジーの探索型アクションRPG。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Death's Gambit: Afterlife"
+  },
+  {
+    "id": "ultros",
+    "title": "ULTROS",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "サイケデリックな宇宙世界で戦闘と植物育成を組み合わせる。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Ultros"
+  },
+  {
+    "id": "beholgar-2",
+    "title": "Beholgar 2",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "剣と魔法を使うレトロ風の探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Beholgar 2"
+  },
+  {
+    "id": "cosmos-bit",
+    "title": "Cosmos Bit",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "宇宙を舞台としたレトロ風の探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Cosmos Bit"
+  },
+  {
+    "id": "zapling-bygone",
+    "title": "Zapling Bygone",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "異星の生物を操作し、倒した敵の能力を活用する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Zapling Bygone"
+  },
+  {
+    "id": "plus-ultra-legado",
+    "title": "Plus Ultra: Legado",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "コミック風の表現が特徴の探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Plus Ultra: Legado"
+  },
+  {
+    "id": "wonder-boy-dragons-trap",
+    "title": "Wonder Boy: The Dragon's Trap",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "異なる姿への変身能力を使って探索する名作のリメイク。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Wonder Boy: The Dragon's Trap"
+  },
+  {
+    "id": "islets",
+    "title": "Islets",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "空に浮かぶ島々をつなぎながら世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Islets"
+  },
+  {
+    "id": "isles-of-sea-and-sky",
+    "title": "Isles of Sea and Sky",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "島々で新たな仕掛けを解く探索型パズルアドベンチャー。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Isles of Sea and Sky"
+  },
+  {
+    "id": "and-all-would-cry-beware",
+    "title": "And All Would Cry Beware!",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "一人称視点で未知のエリアを探索するアクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "And All Would Cry Beware!"
+  },
+  {
+    "id": "sundered",
+    "title": "Sundered: エルドリッチエディション",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "description": "手描きの異形世界で能力を強化しながら探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Sundered: Eldritch Edition"
+  },
+  {
+    "id": "blaster-master-zero",
+    "title": "ブラスターマスター ゼロ",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "戦車と主人公を使い分けて地下世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Blaster Master Zero"
+  },
+  {
+    "id": "blaster-master-zero-2",
+    "title": "ブラスターマスター ゼロ2",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "戦車と生身のアクションを切り替え、さまざまな惑星を巡る。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Blaster Master Zero 2"
+  },
+  {
+    "id": "blaster-master-zero-3",
+    "title": "ブラスターマスター ゼロ3",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "次元を越える仕掛けを活用する探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Blaster Master Zero 3"
+  },
+  {
+    "id": "ebenezer-and-the-invisible-world",
+    "title": "Ebenezer and the Invisible World",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "幽霊の力を借りながらヴィクトリア朝のロンドンを探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Ebenezer and the Invisible World"
+  },
+  {
+    "id": "unworthy",
+    "title": "Unworthy",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "ジャンプを使わない戦闘と探索が特徴の暗い世界のアクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Unworthy"
+  },
+  {
+    "id": "stardust-demon",
+    "title": "Stardust Demon",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "異星の世界を巡るレトロ風の探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Stardust Demon"
+  },
+  {
+    "id": "awita-journey-of-hope",
+    "title": "Awita: Journey of Hope",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "少女の冒険を描く横スクロール探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Awita: Journey of Hope"
+  },
+  {
+    "id": "the-last-faith",
+    "title": "The Last Faith",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "ゴシック調の世界で武器や魔法を使い分ける探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "The Last Faith"
+  },
+  {
+    "id": "catmaze",
+    "title": "Catmaze",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "スラヴの伝承をモチーフにした魔法と探索の冒険。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Catmaze"
+  },
+  {
+    "id": "aggelos",
+    "title": "Aggelos",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "レトロ風の世界で剣や魔法を使いながら探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Aggelos"
+  },
+  {
+    "id": "shadow-labyrinth",
+    "title": "シャドウラビリンス",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "パックマンの要素を取り入れた異世界探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Shadow Labyrinth"
+  },
+  {
+    "id": "8doors",
+    "title": "8Doors: Arum's Afterlife Adventure",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "死後の世界を巡る韓国の伝承を題材とした探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "8Doors: Arum's Afterlife Adventure"
+  },
+  {
+    "id": "witch-and-66-mushrooms",
+    "title": "魔女と66のキノコ",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "魔女を操作してキノコを集めながら探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "The Witch and the 66 Mushrooms"
+  },
+  {
+    "id": "fist-forged-in-shadow-torch",
+    "title": "フィスト 紅蓮城の闇",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "動物たちの都市を舞台に機械の拳や武器を駆使する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "F.I.S.T.: Forged In Shadow Torch"
+  },
+  {
+    "id": "twilight-monk",
+    "title": "Twilight Monk",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "武術を使いながら幻想世界を巡る探索型アクションRPG。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Twilight Monk"
+  },
+  {
+    "id": "the-siege-and-the-sandfox",
+    "title": "The Siege and the Sandfox",
+    "tags": [
+      "探索重視",
+      "ステルス"
+    ],
+    "description": "潜入と移動能力を組み合わせる探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "The Siege and the Sandfox"
+  },
+  {
+    "id": "zau",
+    "title": "ザァオ：ケンゼラの物語",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "アフリカの伝承に着想を得た世界で、仮面の力を使い分ける。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Tales of Kenzera: Zau"
+  },
+  {
+    "id": "indivisible",
+    "title": "Indivisible",
+    "tags": [
+      "探索重視",
+      "RPG"
+    ],
+    "description": "仲間と戦うRPG要素と横スクロール探索を組み合わせた作品。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Indivisible"
+  },
+  {
+    "id": "dust-an-elysian-tail",
+    "title": "Dust: An Elysian Tail",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "剣技を磨きながら手描きの幻想世界を冒険する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Dust: An Elysian Tail"
+  },
+  {
+    "id": "shantae-and-the-seven-sirens",
+    "title": "Shantae and the Seven Sirens",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "変身能力を使って島の秘密を探る探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Shantae and the Seven Sirens"
+  },
+  {
+    "id": "gato-roboto",
+    "title": "Gato Roboto",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "猫がパワードスーツを操り、モノクロの施設を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Gato Roboto"
+  },
+  {
+    "id": "primal-planet",
+    "title": "Primal Planet",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "原始時代とSFを組み合わせた探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Primal Planet"
+  },
+  {
+    "id": "9-years-of-shadows",
+    "title": "9 Years of Shadows",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "色彩を失った世界で鎧の能力を使い分ける。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "9 Years of Shadows"
+  },
+  {
+    "id": "dandara",
+    "title": "Dandara: Trials of Fear Edition",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "壁や床へ飛び移る独特の移動システムで世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Dandara"
+  },
+  {
+    "id": "lootbox-lyfe",
+    "title": "Lootbox Lyfe+",
+    "tags": [
+      "探索重視",
+      "足場アクション"
+    ],
+    "description": "移動能力を獲得して探索範囲を広げるアクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Lootbox Lyfe+"
+  },
+  {
+    "id": "supraland",
+    "title": "Supraland",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "一人称視点で能力を獲得し、仕掛けを解きながら探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Supraland"
+  },
+  {
+    "id": "frontier-hunter",
+    "title": "フロンティアハンター ～エルザの運命の輪～",
+    "tags": [
+      "探索重視",
+      "育成"
+    ],
+    "description": "キャラクターや装備を切り替えながら探索するアクションRPG。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Frontier Hunter: Erza's Wheel of Fortune"
+  },
+  {
+    "id": "mars-2120",
+    "title": "MARS 2120",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "火星の施設を舞台にした探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "MARS 2120"
+  },
+  {
+    "id": "supraland-six-inches-under",
+    "title": "Supraland Six Inches Under",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "地下世界の仕掛けを解く一人称探索アドベンチャー。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Supraland Six Inches Under"
+  },
+  {
+    "id": "laika-aged-through-blood",
+    "title": "Laika: Aged Through Blood",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "バイクの操作と射撃を組み合わせた荒野の探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 85,
+        "price": 345,
+        "regular": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1796220/?cc=jp",
+        "checkedAt": "2026-11-24T22:08:38Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Laika: Aged Through Blood"
+  },
+  {
+    "id": "the-knight-witch",
+    "title": "The Knight Witch",
+    "tags": [
+      "探索重視",
+      "シューティング"
+    ],
+    "description": "飛行と射撃、カード式魔法を組み合わせる探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 90,
+        "price": 236,
+        "regular": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1872680/?cc=jp",
+        "checkedAt": "2026-11-25T22:23:26Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "The Knight Witch"
+  },
+  {
+    "id": "vernal-edge",
+    "title": "Vernal Edge",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "浮遊島を巡り、コンボを駆使して戦う探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Vernal Edge"
+  },
+  {
+    "id": "pronty",
+    "title": "Pronty",
+    "tags": [
+      "探索重視",
+      "海底"
+    ],
+    "description": "相棒とともに海底都市を探索する水中アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Pronty"
+  },
+  {
+    "id": "chasm",
+    "title": "Chasm",
+    "tags": [
+      "探索重視",
+      "育成"
+    ],
+    "description": "装備と能力を集めながら地下世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Chasm"
+  },
+  {
+    "id": "alwas-legacy",
+    "title": "Alwa's Legacy",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "魔法を使って仕掛けを解くレトロ風探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Alwa's Legacy"
+  },
+  {
+    "id": "lone-fungus",
+    "title": "Lone Fungus",
+    "tags": [
+      "探索重視",
+      "足場アクション"
+    ],
+    "description": "キノコの主人公が多彩な移動能力で世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Lone Fungus"
+  },
+  {
+    "id": "draconic-resurgence",
+    "title": "Draconic Resurgence",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "レトロ風の横スクロール探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Draconic Resurgence"
+  },
+  {
+    "id": "castlevania-advance-collection",
+    "title": "悪魔城ドラキュラ Advance Collection",
+    "tags": [
+      "探索重視",
+      "コレクション"
+    ],
+    "description": "ゲームボーイアドバンスの探索型作品を中心としたコレクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Castlevania Advance Collection"
+  },
+  {
+    "id": "teslagrad-2",
+    "title": "Teslagrad 2",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "磁力や電気の能力を使って仕掛けを解く探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Teslagrad 2"
+  },
+  {
+    "id": "yokus-island-express",
+    "title": "Yoku's Island Express",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "ピンボールの仕組みを活かして島を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Yoku's Island Express"
+  },
+  {
+    "id": "the-messenger",
+    "title": "The Messenger",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "忍者を操作するレトロ風アクションと探索の融合。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "The Messenger"
+  },
+  {
+    "id": "monster-sanctuary",
+    "title": "Monster Sanctuary",
+    "tags": [
+      "探索重視",
+      "育成"
+    ],
+    "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Monster Sanctuary"
+  },
+  {
+    "id": "alwas-awakening",
+    "title": "Alwa's Awakening",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "魔法の杖を使って仕掛けを攻略するレトロ風アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Alwa's Awakening"
+  },
+  {
+    "id": "moonscars",
+    "title": "Moonscars",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "荒廃した世界で剣と魔法を使う探索型アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Moonscars"
+  },
+  {
+    "id": "worldless",
+    "title": "Worldless",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "抽象的な世界を探索し、タイミング重視の戦闘を行う。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Worldless"
+  },
+  {
+    "id": "unsighted",
+    "title": "UNSIGHTED",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "時間制限や装備の選択を伴う見下ろし型探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Unsighted"
+  },
+  {
+    "id": "awaken-astral-blade",
+    "title": "AWAKEN - Astral Blade",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "コンボアクションを駆使して異変の起きた世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Awaken: Astral Blade"
+  },
+  {
+    "id": "haiku-the-robot",
+    "title": "Haiku, the Robot",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "小さなロボットが機械世界を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Haiku, the Robot"
+  },
+  {
+    "id": "ghost-song",
+    "title": "Ghost Song",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "未知の衛星を探索し、武器と能力を獲得する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Ghost Song"
+  },
+  {
+    "id": "souldiers",
+    "title": "Souldiers",
+    "tags": [
+      "探索重視",
+      "育成"
+    ],
+    "description": "クラスや装備を選び、幻想世界を探索するアクションRPG。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Souldiers"
+  },
+  {
+    "id": "aeterna-noctis",
+    "title": "Aeterna Noctis",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "精密な足場アクションと広大な探索を組み合わせる。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 80,
+        "price": 680,
+        "regular": null,
+        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1517970/?cc=jp",
+        "checkedAt": "2026-12-04T22:16:17Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Aeterna Noctis"
+  },
+  {
+    "id": "la-mulana",
+    "title": "LA-MULANA",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "遺跡の謎解きと考古学的な探索が特徴のアクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 80,
+        "price": 296,
+        "regular": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/230700/?cc=jp",
+        "checkedAt": "2026-12-03T21:52:52Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "La-Mulana"
+  },
+  {
+    "id": "la-mulana-2",
+    "title": "LA-MULANA 2",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "古代遺跡の謎を解きながら探索範囲を広げる。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 60,
+        "price": 992,
+        "regular": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/835430/?cc=jp",
+        "checkedAt": "2026-12-04T22:16:17Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "La-Mulana 2"
+  },
+  {
+    "id": "momodora-reverie-under-the-moonlight",
+    "title": "Momodora: 月下のレクイエム",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "description": "巫女カホが呪いに侵された土地を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 80,
+        "price": 196,
+        "regular": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/428550/?cc=jp",
+        "checkedAt": "2026-12-02T21:52:43Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Momodora: Reverie Under the Moonlight"
+  },
+  {
+    "id": "magical-delicacy",
+    "title": "マジカルデリカシー",
+    "tags": [
+      "探索重視",
+      "料理"
+    ],
+    "description": "食材の収集と料理、街の探索を組み合わせた作品。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [],
+    "igdbQuery": "Magical Delicacy"
+  },
+  {
+    "id": "adventure-of-samsara",
+    "title": "Adventure of Samsara",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "死と再生を題材としたピクセルアートの探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 55,
+        "price": 1035,
+        "regular": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1292460/?cc=jp",
+        "checkedAt": "2026-12-02T21:52:43Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Adventure of Samsara"
+  },
+  {
+    "id": "rusted-moss",
+    "title": "ラスティッド・モス",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "伸縮するグラップリングと射撃を使って探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 60,
+        "price": 792,
+        "regular": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1772830/?cc=jp",
+        "checkedAt": "2026-12-03T21:52:52Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Rusted Moss"
+  },
+  {
+    "id": "yars-rising",
+    "title": "Yars Rising",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "企業施設への潜入とハッキングを組み合わせた探索アクション。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 75,
+        "price": 850,
+        "regular": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/2534370/?cc=jp",
+        "checkedAt": "2026-12-03T21:52:52Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Yars Rising"
+  },
+  {
+    "id": "vigil-the-longest-night",
+    "title": "ヴィジル・ザ・ロンゲストナイト",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "description": "暗い世界を巡り装備や能力を強化する探索型アクションRPG。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 55,
+        "price": 1014,
+        "regular": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/720560/?cc=jp",
+        "checkedAt": "2026-12-03T21:52:52Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Vigil: The Longest Night"
+  },
+  {
+    "id": "yohane-blaze-in-the-deepblue",
+    "title": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "仲間の力や装備のクラフトを使って海底ダンジョンを探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 65,
+        "price": 1848,
+        "regular": null,
+        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/2404370/?cc=jp",
+        "checkedAt": "2026-12-03T21:52:52Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Yohane the Parhelion: Blaze in the Deepblue"
+  },
+  {
+    "id": "perfect-pencil",
+    "title": "パーフェクト・ペンシル",
+    "tags": [
+      "探索重視",
+      "アクション"
+    ],
+    "description": "手描きのシュールな王国を探索し、心の闇と向き合う。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Switch",
+        "discount": 95,
+        "price": 149,
+        "regular": null,
+        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000098093",
+        "checkedAt": "2026-12-04T22:16:17Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "The Perfect Pencil"
+  },
+  {
+    "id": "grime",
+    "title": "GRIME",
+    "tags": [
+      "探索重視",
+      "高難度"
+    ],
+    "description": "異形の世界で敵の能力を取り込みながら探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 60,
+        "price": 1028,
+        "regular": null,
+        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1123050/?cc=jp",
+        "checkedAt": "2026-12-04T22:16:17Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Grime"
+  },
+  {
+    "id": "astalon",
+    "title": "アスタロン -地球の涙-",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "description": "3人の主人公の能力を切り替えて塔を攻略する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Steam",
+        "discount": 60,
+        "price": 920,
+        "regular": null,
+        "saleEnd": "2026-12-17T23:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1046400/?cc=jp",
+        "checkedAt": "2026-12-04T22:16:17Z",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Astalon: Tears of the Earth"
   }
 ]
