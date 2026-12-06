@@ -28,6 +28,8 @@ jobs:
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
           tag="v$version"
           node --check assets/app.js
+          node --check scripts/update-igdb-covers.mjs
+          node scripts/update-igdb-covers.mjs --self-test
           python - <<'PY'
           import json
           import xml.etree.ElementTree as ET

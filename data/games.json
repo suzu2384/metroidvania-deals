@@ -21,7 +21,8 @@
         "checkedAt": "2026-12-06T06:46:34+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbQuery": "Outbuddies DX"
   },
   {
     "id": "axiom-verge",
@@ -44,7 +45,8 @@
         "checkedAt": "2026-12-06T06:46:34+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbQuery": "Axiom Verge"
   },
   {
     "id": "blasphemous",
@@ -68,7 +70,8 @@
         "checkedAt": "2026-12-06T06:46:34+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbQuery": "Blasphemous"
   },
   {
     "id": "prince-of-persia-lost-crown",
@@ -91,7 +94,8 @@
         "checkedAt": "2026-12-06T06:46:34+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbQuery": "Prince of Persia: The Lost Crown"
   },
   {
     "id": "mega-man-zero-zx-legacy-collection",
@@ -115,7 +119,8 @@
         "checkedAt": "2026-12-06T06:46:34+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbQuery": "Mega Man Zero/ZX Legacy Collection"
   },
   {
     "id": "dead-cells",
@@ -138,6 +143,7 @@
         "checkedAt": "2026-12-06T06:46:34+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbQuery": "Dead Cells"
   }
 ]

@@ -1,0 +1,53 @@
+name: Update IGDB covers
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [data/games.json]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: igdb-covers
+  cancel-in-progress: false
+
+jobs:
+  covers:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and fetch covers
+        env:
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+        run: |
+          node --check scripts/update-igdb-covers.mjs
+          node scripts/update-igdb-covers.mjs --self-test
+          if [ -z "$IGDB_CLIENT_ID" ] || [ -z "$IGDB_CLIENT_SECRET" ]; then
+            echo "::warning::Configure IGDB_CLIENT_ID and IGDB_CLIENT_SECRET in Actions secrets."
+            if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then exit 1; fi
+            exit 0
+          fi
+          node scripts/update-igdb-covers.mjs
+      - name: Commit image metadata and request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git diff --quiet -- data/games.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/games.json
+            git commit -m "@chatgpt" -m "IGDBカバー画像情報を更新"
+            git push origin HEAD:main
+            if ! gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null; then
+              echo "::warning::Image data committed, but Pages build request failed. A normal push is needed to publish."
+            fi
+          else
+            echo "No image metadata changes."
+          fi
