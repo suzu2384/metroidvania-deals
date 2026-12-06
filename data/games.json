@@ -15,10 +15,10 @@
         "platform": "Switch",
         "discount": 80,
         "price": 440,
-        "regular": null,
-        "saleEnd": "2026-12-31T23:59:00+09:00",
+        "regular": 2200,
+        "saleEnd": "2026-12-31T23:59:59+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000031492",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -41,10 +41,10 @@
         "platform": "Steam",
         "discount": 75,
         "price": 495,
-        "regular": null,
+        "regular": 1980,
         "saleEnd": "2026-12-12T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/332200/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -68,10 +68,20 @@
         "platform": "Steam",
         "discount": 90,
         "price": 257,
-        "regular": null,
+        "regular": 2570,
         "saleEnd": "2026-12-18T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/774361/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 275,
+        "discount": 90,
+        "regular": 2750,
+        "saleEnd": "2026-12-30T23:59:59+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000023532",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -94,10 +104,20 @@
         "platform": "Steam",
         "discount": 60,
         "price": 1672,
-        "regular": null,
+        "regular": 4180,
         "saleEnd": "2026-12-18T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/2751000/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1672,
+        "discount": 60,
+        "regular": 4180,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0001-PPSA10529_00-MEMSTDED00000000",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -121,10 +141,10 @@
         "platform": "Steam",
         "discount": 67,
         "price": 986,
-        "regular": null,
+        "regular": 2990,
         "saleEnd": "2026-12-18T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/999020/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -147,10 +167,10 @@
         "platform": "Steam",
         "discount": 50,
         "price": 1240,
-        "regular": null,
+        "regular": 2480,
         "saleEnd": "2026-12-18T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/588650/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -270,10 +290,20 @@
         "platform": "Switch",
         "discount": 60,
         "price": 1091,
-        "regular": null,
-        "saleEnd": "2026-12-13T23:59:00+09:00",
+        "regular": 2728,
+        "saleEnd": "2026-12-13T23:59:59+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000035192",
-        "checkedAt": "2026-12-04T22:16:17Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1091,
+        "discount": 60,
+        "regular": 2728,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP6421-CUSA26114_00-9252616760735118",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -324,7 +354,18 @@
     "description": "探索型の悪魔城ドラキュラシリーズ3作品を中心に収録したコレクション。",
     "color": "#815c68",
     "symbol": "城",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1925,
+        "discount": 30,
+        "regular": 2750,
+        "saleEnd": "2026-12-10T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/2369900/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Castlevania Dominus Collection",
     "igdbId": 314944,
     "igdbImageId": "cob9xk"
@@ -374,10 +415,10 @@
         "platform": "Steam",
         "discount": 75,
         "price": 874,
-        "regular": null,
+        "regular": 3499,
         "saleEnd": "2026-12-11T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/2114740/?cc=jp",
-        "checkedAt": "2026-12-03T21:52:52Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -663,7 +704,18 @@
     "description": "ゴシック調の世界で武器や魔法を使い分ける探索型アクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 3200,
+        "discount": 0,
+        "regular": 3200,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/the-last-faith/9P53X94S6T5S",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "The Last Faith",
     "igdbId": 133896,
     "igdbImageId": "co76ub"
@@ -925,7 +977,18 @@
     "description": "一人称視点で能力を獲得し、仕掛けを解きながら探索する。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1999,
+        "discount": 0,
+        "regular": 1999,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/813630/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Supraland",
     "igdbId": 89354,
     "igdbImageId": "co2yys"
@@ -970,7 +1033,18 @@
     "description": "地下世界の仕掛けを解く一人称探索アドベンチャー。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1999,
+        "discount": 0,
+        "regular": 1999,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1522870/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Supraland Six Inches Under",
     "igdbId": 172903,
     "igdbImageId": "co4ctz"
@@ -990,10 +1064,20 @@
         "platform": "Steam",
         "discount": 85,
         "price": 345,
-        "regular": null,
+        "regular": 2300,
         "saleEnd": "2026-12-08T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/1796220/?cc=jp",
-        "checkedAt": "2026-11-24T22:08:38Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 346,
+        "discount": 85,
+        "regular": 2310,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA17775_00-LAIKA0000PS5SIEE",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1016,10 +1100,20 @@
         "platform": "Steam",
         "discount": 90,
         "price": 236,
-        "regular": null,
+        "regular": 2360,
         "saleEnd": "2026-12-08T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/1872680/?cc=jp",
-        "checkedAt": "2026-11-25T22:23:26Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 512,
+        "discount": 75,
+        "regular": 2050,
+        "saleEnd": "2026-12-17T18:59:59+09:00",
+        "url": "https://www.xbox.com/ja-JP/games/store/the-knight-witch/9N4TDTC6K4QG",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1037,7 +1131,18 @@
     "description": "浮遊島を巡り、コンボを駆使して戦う探索アクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 345,
+        "discount": 85,
+        "regular": 2300,
+        "saleEnd": "2026-12-08T02:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1546710/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Vernal Edge",
     "igdbId": 138365,
     "igdbImageId": "co68k9"
@@ -1125,7 +1230,28 @@
     "description": "ゲームボーイアドバンスの探索型作品を中心としたコレクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1100,
+        "discount": 50,
+        "regular": 2200,
+        "saleEnd": "2026-12-10T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1552550/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 2200,
+        "discount": 0,
+        "regular": 2200,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000039279",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Castlevania Advance Collection",
     "igdbId": 152765,
     "igdbImageId": "cob9xj"
@@ -1183,7 +1309,18 @@
     "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 618,
+        "discount": 80,
+        "regular": 3090,
+        "saleEnd": "2026-12-11T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/814370/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Monster Sanctuary",
     "igdbId": 89594,
     "igdbImageId": "co1q3q"
@@ -1228,7 +1365,18 @@
     "description": "抽象的な世界を探索し、タイミング重視の戦闘を行う。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 726,
+        "discount": 70,
+        "regular": 2420,
+        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1898500/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Worldless",
     "igdbId": 214709,
     "igdbImageId": "co54t6"
@@ -1258,7 +1406,18 @@
     "description": "コンボアクションを駆使して異変の起きた世界を探索する。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1400,
+        "discount": 50,
+        "regular": 2800,
+        "saleEnd": "2026-12-12T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1716310/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Awaken: Astral Blade",
     "igdbId": 175679,
     "igdbImageId": "co81ze"
@@ -1273,7 +1432,18 @@
     "description": "小さなロボットが機械世界を探索する。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 2050,
+        "discount": 0,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1231880/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Haiku, the Robot",
     "igdbId": 132565,
     "igdbImageId": "cob12s"
@@ -1288,7 +1458,18 @@
     "description": "未知の衛星を探索し、武器と能力を獲得する。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/347800/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Ghost Song",
     "igdbId": 18849,
     "igdbImageId": "co4koz"
@@ -1303,7 +1484,18 @@
     "description": "クラスや装備を選び、幻想世界を探索するアクションRPG。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 307,
+        "discount": 85,
+        "regular": 2050,
+        "saleEnd": "2026-12-08T02:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1419160/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Souldiers",
     "igdbId": 155498,
     "igdbImageId": "co41t1"
@@ -1323,10 +1515,20 @@
         "platform": "Steam",
         "discount": 80,
         "price": 680,
-        "regular": null,
+        "regular": 3400,
         "saleEnd": "2026-12-17T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/1517970/?cc=jp",
-        "checkedAt": "2026-12-04T22:16:17Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 792,
+        "discount": 80,
+        "regular": 3960,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/EP7009-PPSA04109_00-7571349600447623",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1349,10 +1551,20 @@
         "platform": "Steam",
         "discount": 80,
         "price": 296,
-        "regular": null,
+        "regular": 1480,
         "saleEnd": "2026-12-15T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/230700/?cc=jp",
-        "checkedAt": "2026-12-03T21:52:52Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 518,
+        "discount": 65,
+        "regular": 1480,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0122-CUSA19317_00-LAMULANA10000000",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1373,10 +1585,20 @@
         "platform": "Steam",
         "discount": 60,
         "price": 992,
-        "regular": null,
+        "regular": 2480,
         "saleEnd": "2026-12-15T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/835430/?cc=jp",
-        "checkedAt": "2026-12-04T22:16:17Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1287,
+        "discount": 60,
+        "regular": 3218,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0122-CUSA15038_00-LAMULANA20000000",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1399,10 +1621,20 @@
         "platform": "Steam",
         "discount": 80,
         "price": 196,
-        "regular": null,
+        "regular": 980,
         "saleEnd": "2026-12-15T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/428550/?cc=jp",
-        "checkedAt": "2026-12-02T21:52:43Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 588,
+        "discount": 40,
+        "regular": 980,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0122-CUSA05492_00-MOMODORA00000000",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1420,7 +1652,18 @@
     "description": "食材の収集と料理、街の探索を組み合わせた作品。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 1573,
+        "discount": 45,
+        "regular": 2860,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP5223-PPSA25764_00-MAGIDELIFULL0PS5",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Magical Delicacy",
     "igdbId": 238948,
     "igdbImageId": "co6lwq"
@@ -1440,10 +1683,10 @@
         "platform": "Steam",
         "discount": 55,
         "price": 1035,
-        "regular": null,
+        "regular": 2300,
         "saleEnd": "2026-12-08T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/1292460/?cc=jp",
-        "checkedAt": "2026-12-02T21:52:43Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1466,10 +1709,10 @@
         "platform": "Steam",
         "discount": 60,
         "price": 792,
-        "regular": null,
+        "regular": 1980,
         "saleEnd": "2026-12-15T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/1772830/?cc=jp",
-        "checkedAt": "2026-12-03T21:52:52Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1492,10 +1735,10 @@
         "platform": "Steam",
         "discount": 75,
         "price": 850,
-        "regular": null,
+        "regular": 3400,
         "saleEnd": "2026-12-08T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/2534370/?cc=jp",
-        "checkedAt": "2026-12-03T21:52:52Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1518,10 +1761,10 @@
         "platform": "Steam",
         "discount": 55,
         "price": 1014,
-        "regular": null,
+        "regular": 2255,
         "saleEnd": "2026-12-08T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/720560/?cc=jp",
-        "checkedAt": "2026-12-03T21:52:52Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1544,10 +1787,10 @@
         "platform": "Steam",
         "discount": 65,
         "price": 1848,
-        "regular": null,
+        "regular": 5280,
         "saleEnd": "2026-12-17T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/2404370/?cc=jp",
-        "checkedAt": "2026-12-03T21:52:52Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1570,10 +1813,10 @@
         "platform": "Switch",
         "discount": 95,
         "price": 149,
-        "regular": null,
-        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "regular": 2980,
+        "saleEnd": "2026-12-24T23:59:59+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000098093",
-        "checkedAt": "2026-12-04T22:16:17Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1596,10 +1839,10 @@
         "platform": "Steam",
         "discount": 60,
         "price": 1028,
-        "regular": null,
+        "regular": 2570,
         "saleEnd": "2026-12-17T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/1123050/?cc=jp",
-        "checkedAt": "2026-12-04T22:16:17Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
@@ -1620,15 +1863,135 @@
         "platform": "Steam",
         "discount": 60,
         "price": 920,
-        "regular": null,
+        "regular": 2300,
         "saleEnd": "2026-12-17T23:00:00+09:00",
         "url": "https://store.steampowered.com/app/1046400/?cc=jp",
-        "checkedAt": "2026-12-04T22:16:17Z",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
         "memberOnly": false
       }
     ],
     "igdbQuery": "Astalon: Tears of the Earth",
     "igdbId": 80885,
     "igdbImageId": "co2m6k"
+  },
+  {
+    "id": "momodora-moonlit-farewell",
+    "title": "Momodora: 月影のエンドロール",
+    "tags": [
+      "探索重視",
+      "ドット絵"
+    ],
+    "description": "新たな能力と紋章を使い、悪魔に脅かされた世界を探索するシリーズ集大成。",
+    "color": "#856b9d",
+    "symbol": "月",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1008,
+        "discount": 40,
+        "regular": 1680,
+        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1747760/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Momodora: Moonlit Farewell"
+  },
+  {
+    "id": "transiruby",
+    "title": "トランシルビィ",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "description": "サイボーグ少女が剣とショット、変形能力を使って次元大陸を探索。",
+    "color": "#856b9d",
+    "symbol": "変",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 900,
+        "discount": 40,
+        "regular": 1500,
+        "saleEnd": "2026-12-08T12:00:00+09:00",
+        "url": "https://store.steampowered.com/app/1522930/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Transiruby"
+  },
+  {
+    "id": "guns-of-fury",
+    "title": "Guns of Fury",
+    "tags": [
+      "探索重視",
+      "シューティング"
+    ],
+    "description": "ラン＆ガンと探索型アクションの融合。新しい武器や能力で道を切り開く。",
+    "color": "#856b9d",
+    "symbol": "銃",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 935,
+        "discount": 45,
+        "regular": 1700,
+        "saleEnd": "2026-12-10T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/3099000/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Guns of Fury"
+  },
+  {
+    "id": "grim-guardians-servants-of-the-dark",
+    "title": "グリム・ガーディアンズ サーヴァント・オブ・ザ・ダーク",
+    "tags": [
+      "探索重視",
+      "協力プレイ"
+    ],
+    "description": "悪魔のメイド姉妹を切り替え、能力やアイテムを駆使して魔王城の再建を目指す。",
+    "color": "#856b9d",
+    "symbol": "魔",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 2420,
+        "discount": 45,
+        "regular": 4400,
+        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/3253630/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Grim Guardians: Servants of the Dark"
+  },
+  {
+    "id": "minoria",
+    "title": "ミノリア",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "description": "剣と香の魔法を使って進む探索型アクション。パリィや回避を駆使する戦闘が特徴。",
+    "color": "#856b9d",
+    "symbol": "尼",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 920,
+        "discount": 60,
+        "regular": 2300,
+        "saleEnd": "2026-12-17T23:00:00+09:00",
+        "url": "https://store.steampowered.com/app/940910/?cc=jp",
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Minoria"
   }
 ]
