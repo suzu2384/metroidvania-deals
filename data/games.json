@@ -1896,7 +1896,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Momodora: Moonlit Farewell"
+    "igdbQuery": "Momodora: Moonlit Farewell",
+    "igdbId": 188088,
+    "igdbImageId": "co7mxs"
   },
   {
     "id": "transiruby",
@@ -1920,7 +1922,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Transiruby"
+    "igdbQuery": "Transiruby",
+    "igdbId": 107019,
+    "igdbImageId": "co3222"
   },
   {
     "id": "guns-of-fury",
@@ -1944,7 +1948,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Guns of Fury"
+    "igdbQuery": "Guns of Fury",
+    "igdbId": 312358,
+    "igdbImageId": "co8mpd"
   },
   {
     "id": "grim-guardians-servants-of-the-dark",
@@ -1992,6 +1998,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Minoria"
+    "igdbQuery": "Minoria",
+    "igdbId": 110121,
+    "igdbImageId": "co2ke0"
   }
 ]
