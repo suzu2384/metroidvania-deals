@@ -157,5 +157,145 @@
     "igdbQuery": "Dead Cells",
     "igdbId": 26855,
     "igdbImageId": "co7jfv"
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "tags": [
+      "探索重視",
+      "高難度",
+      "ダークファンタジー"
+    ],
+    "description": "地下王国ハロウネストを探索し、能力やチャームを獲得して行動範囲を広げる。",
+    "color": "#536583",
+    "symbol": "虫",
+    "offers": [],
+    "igdbQuery": "Hollow Knight"
+  },
+  {
+    "id": "hollow-knight-silksong",
+    "title": "Hollow Knight: Silksong",
+    "tags": [
+      "探索重視",
+      "高難度",
+      "ダークファンタジー"
+    ],
+    "description": "ホーネットを操作し、糸や道具を活用して未知の王国を探索する。",
+    "color": "#a54f59",
+    "symbol": "糸",
+    "offers": [],
+    "igdbQuery": "Hollow Knight: Silksong"
+  },
+  {
+    "id": "ori-and-the-blind-forest",
+    "title": "Ori and the Blind Forest",
+    "tags": [
+      "探索重視",
+      "足場アクション",
+      "ファンタジー"
+    ],
+    "description": "精霊オリが美しい森を冒険し、能力を獲得して探索範囲を広げる。",
+    "color": "#6797a7",
+    "symbol": "森",
+    "offers": [],
+    "igdbQuery": "Ori and the Blind Forest"
+  },
+  {
+    "id": "ori-and-the-will-of-the-wisps",
+    "title": "Ori and the Will of the Wisps",
+    "tags": [
+      "探索重視",
+      "足場アクション",
+      "ファンタジー"
+    ],
+    "description": "多彩な移動能力と戦闘スキルを駆使し、広大な世界を冒険する。",
+    "color": "#497b89",
+    "symbol": "光",
+    "offers": [],
+    "igdbQuery": "Ori and the Will of the Wisps"
+  },
+  {
+    "id": "metroid-dread",
+    "title": "メトロイド ドレッド",
+    "tags": [
+      "探索重視",
+      "SF",
+      "アクション"
+    ],
+    "description": "サムスが惑星ZDRを探索し、装備や能力を獲得しながら脅威に立ち向かう。",
+    "color": "#485e7f",
+    "symbol": "M",
+    "offers": [],
+    "igdbQuery": "Metroid Dread"
+  },
+  {
+    "id": "bloodstained-ritual-of-the-night",
+    "title": "Bloodstained: Ritual of the Night",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー",
+      "育成"
+    ],
+    "description": "ミリアムが悪魔の城を探索し、多彩な武器やシャードの能力を獲得する。",
+    "color": "#74547c",
+    "symbol": "晶",
+    "offers": [],
+    "igdbQuery": "Bloodstained: Ritual of the Night"
+  },
+  {
+    "id": "ender-lilies",
+    "title": "ENDER LILIES: Quietus of the Knights",
+    "tags": [
+      "探索重視",
+      "高難度",
+      "ダークファンタジー"
+    ],
+    "description": "白巫女リリィが騎士たちの力を借り、滅びた王国の謎に迫る。",
+    "color": "#768393",
+    "symbol": "百",
+    "offers": [],
+    "igdbQuery": "Ender Lilies: Quietus of the Knights"
+  },
+  {
+    "id": "ender-magnolia",
+    "title": "ENDER MAGNOLIA: Bloom in the Mist",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー",
+      "育成"
+    ],
+    "description": "調律師ライラックがホムンクルスの力を借り、霧に覆われた国を探索する。",
+    "color": "#648f80",
+    "symbol": "霧",
+    "offers": [],
+    "igdbQuery": "Ender Magnolia: Bloom in the Mist"
+  },
+  {
+    "id": "afterimage",
+    "title": "Afterimage",
+    "tags": [
+      "探索重視",
+      "ファンタジー",
+      "育成"
+    ],
+    "description": "手描きの広大な世界を探索し、武器や移動能力を獲得しながら物語を進める。",
+    "color": "#528aa6",
+    "symbol": "影",
+    "offers": [],
+    "igdbQuery": "Afterimage"
+  },
+  {
+    "id": "castlevania-dominus-collection",
+    "title": "悪魔城ドラキュラ Dominus Collection",
+    "tags": [
+      "コレクション",
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "description": "探索型の悪魔城ドラキュラシリーズ3作品を中心に収録したコレクション。",
+    "color": "#815c68",
+    "symbol": "城",
+    "offers": [],
+    "igdbQuery": "Castlevania Dominus Collection"
   }
 ]
