@@ -101,7 +101,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Prince of Persia: The Lost Crown"
+    "igdbQuery": "Prince of Persia: The Lost Crown",
+    "igdbId": 252476
   },
   {
     "id": "mega-man-zero-zx-legacy-collection",
@@ -152,6 +153,7 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Dead Cells"
+    "igdbQuery": "Dead Cells",
+    "igdbId": 26855
   }
 ]
