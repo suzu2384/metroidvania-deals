@@ -13,3 +13,6 @@
 
 /* カードの左端から上下端までカバー画像を敷き詰める。 */
 .game-card{grid-template-columns:80px minmax(0,1fr);align-items:stretch;gap:0;padding:0}.game-card>a{height:100%;min-height:0;overflow:hidden}.game-card .thumb{width:100%;height:100%;aspect-ratio:auto;border-radius:0}.game-card .thumb-image{object-fit:cover;object-position:center}.game-card .card-body{padding:0 8px;align-content:center}@media(max-width:540px){.game-card{grid-template-columns:34% minmax(0,1fr)}.game-card .card-body{padding:0 5px}}@media(max-width:349px){.game-card{grid-template-columns:96px minmax(0,1fr)}}
+
+/* Xbox追加：4機種分を常時確保し、最大4列と余白のないカバーを維持。 */
+.game-grid{grid-auto-rows:138px}.game-card{grid-template-columns:96px minmax(0,1fr)}.game-card .card-body{grid-template-rows:30px 88px}.card-prices{grid-template-rows:repeat(4,22px)}.table-wrap table:has(th:nth-child(5)){min-width:680px}.table-wrap table:has(th:nth-child(5)) th:first-child{width:32%}@media(max-width:540px){.game-grid{grid-auto-rows:168px}.game-card{grid-template-columns:34% minmax(0,1fr)}.game-card .card-body{grid-template-rows:30px 120px}.card-prices{grid-template-rows:repeat(4,30px)}}@media(max-width:349px){.game-card{grid-template-columns:96px minmax(0,1fr)}}
