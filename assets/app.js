@@ -40,7 +40,21 @@ document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDe
 function gameLinks(ids){return ids.map(id=>games.find(g=>g.id===id)).filter(Boolean).map(g=>'<p><a href="#game/'+encodeURIComponent(g.id)+'">'+esc(g.title)+' →</a></p>').join('');}
 function saleEntries(p){return '<div class="sale-entries">'+p.entries.map(e=>'<section class="sale-entry"><div class="sale-entry-title">'+thumb(games.find(g=>g.id===e.gameId)||{})+'<h3><a href="#game/'+encodeURIComponent(e.gameId)+'">'+esc(e.title)+'</a></h3></div><p>'+esc(e.description)+'</p>'+e.offers.map(o=>'<div class="sale-entry-offer"><strong>'+esc(o.platform)+'</strong><div>'+price(o,true)+'</div></div>').join('')+'</section>').join('')+'</div>';}
 function renderPost(id){const p=posts.find(p=>p.id===id);if(!p)return missing('blog');app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
-function gameDetail(g){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="table-wrap"><table><thead><tr><th>機種</th><th>価格・割引</th></tr></thead><tbody>'+platforms.map(p=>'<tr><td>'+esc(p)+'</td><td>'+price(offer(g,p))+(offer(g,p)?.checkedAt?'<span class="regular">確認 '+esc(jpTime(offer(g,p).checkedAt))+'</span>':'')+'</td></tr>').join('')+'</tbody></table></div><p class="note">※掲載価格は最終確認時点の情報です。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function detailOffer(g,p){
+  const o=offer(g,p);
+  if(!o)return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount"><span class="unknown">未確認</span></div><span class="detail-meta"></span></div>';
+  const ended=expired(o),discount=pct(o),isSale=active(o);
+  const value='<span class="detail-price'+(isSale?' sale':'')+'">'+money(o.price)+'</span>';
+  const state=ended?'<span class="detail-ended">終了・前回価格</span>':isSale?'<span class="detail-discount">−'+discount+'%</span>':'';
+  const member=o.memberOnly?'<span class="detail-member" title="会員限定価格">会員</span>':'';
+  const time=o.saleEnd&&Number.isFinite(Date.parse(o.saleEnd))?jpTime(o.saleEnd):'';
+  const shortTime=time.replace(/^\d{4}\//,'');
+  const meta=[o.regular!=null&&discount>0?'通常 '+money(o.regular):'',time?(ended?'終了 ':'〜 ')+shortTime:''].filter(Boolean).join('　');
+  const metaTitle=[o.regular!=null&&discount>0?'通常 '+money(o.regular):'',time?'終了日時 '+time:''].filter(Boolean).join(' ／ ');
+  const link=storeLink(o).replace('class="store-link"','class="store-link detail-store" aria-label="'+esc(p)+'の公式ストアを開く"').replace('公式ストア ↗','ストア ↗');
+  return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'</div>';
+}
+function gameDetail(g){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p)).join('')+'</div><p class="note">※掲載価格は最終確認時点の情報です。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
 const gameDialog=document.querySelector('#game-dialog');
 const dialogBody=document.querySelector('#game-dialog-body');
