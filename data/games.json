@@ -171,7 +171,8 @@
     "symbol": "虫",
     "offers": [],
     "igdbQuery": "Hollow Knight",
-    "igdbId": 14593
+    "igdbId": 14593,
+    "igdbImageId": "cobfzp"
   },
   {
     "id": "hollow-knight-silksong",
@@ -186,7 +187,8 @@
     "symbol": "糸",
     "offers": [],
     "igdbQuery": "Hollow Knight: Silksong",
-    "igdbId": 115289
+    "igdbId": 115289,
+    "igdbImageId": "cobebu"
   },
   {
     "id": "ori-and-the-blind-forest",
@@ -233,7 +235,8 @@
     "symbol": "M",
     "offers": [],
     "igdbQuery": "Metroid Dread",
-    "igdbId": 15698
+    "igdbId": 15698,
+    "igdbImageId": "coba9g"
   },
   {
     "id": "bloodstained-ritual-of-the-night",
