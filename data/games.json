@@ -198,7 +198,9 @@
     "color": "#6797a7",
     "symbol": "森",
     "offers": [],
-    "igdbQuery": "Ori and the Blind Forest"
+    "igdbQuery": "Ori and the Blind Forest",
+    "igdbId": 7344,
+    "igdbImageId": "co1y41"
   },
   {
     "id": "ori-and-the-will-of-the-wisps",
@@ -212,7 +214,9 @@
     "color": "#497b89",
     "symbol": "光",
     "offers": [],
-    "igdbQuery": "Ori and the Will of the Wisps"
+    "igdbQuery": "Ori and the Will of the Wisps",
+    "igdbId": 37001,
+    "igdbImageId": "cocjl7"
   },
   {
     "id": "metroid-dread",
@@ -240,7 +244,9 @@
     "color": "#74547c",
     "symbol": "晶",
     "offers": [],
-    "igdbQuery": "Bloodstained: Ritual of the Night"
+    "igdbQuery": "Bloodstained: Ritual of the Night",
+    "igdbId": 10760,
+    "igdbImageId": "cobc4a"
   },
   {
     "id": "ender-lilies",
@@ -254,7 +260,9 @@
     "color": "#768393",
     "symbol": "百",
     "offers": [],
-    "igdbQuery": "Ender Lilies: Quietus of the Knights"
+    "igdbQuery": "Ender Lilies: Quietus of the Knights",
+    "igdbId": 138858,
+    "igdbImageId": "co9s9e"
   },
   {
     "id": "ender-magnolia",
@@ -268,7 +276,9 @@
     "color": "#648f80",
     "symbol": "霧",
     "offers": [],
-    "igdbQuery": "Ender Magnolia: Bloom in the Mist"
+    "igdbQuery": "Ender Magnolia: Bloom in the Mist",
+    "igdbId": 287846,
+    "igdbImageId": "co8gk1"
   },
   {
     "id": "afterimage",
@@ -282,7 +292,9 @@
     "color": "#528aa6",
     "symbol": "影",
     "offers": [],
-    "igdbQuery": "Afterimage"
+    "igdbQuery": "Afterimage",
+    "igdbId": 185642,
+    "igdbImageId": "co8o70"
   },
   {
     "id": "castlevania-dominus-collection",
@@ -296,6 +308,8 @@
     "color": "#815c68",
     "symbol": "城",
     "offers": [],
-    "igdbQuery": "Castlevania Dominus Collection"
+    "igdbQuery": "Castlevania Dominus Collection",
+    "igdbId": 314944,
+    "igdbImageId": "cob9xk"
   }
 ]
