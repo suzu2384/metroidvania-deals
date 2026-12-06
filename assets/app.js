@@ -40,8 +40,74 @@ document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDe
 function gameLinks(ids){return ids.map(id=>games.find(g=>g.id===id)).filter(Boolean).map(g=>'<p><a href="#game/'+encodeURIComponent(g.id)+'">'+esc(g.title)+' →</a></p>').join('');}
 function saleEntries(p){return '<div class="sale-entries">'+p.entries.map(e=>'<section class="sale-entry"><div class="sale-entry-title">'+thumb(games.find(g=>g.id===e.gameId)||{})+'<h3><a href="#game/'+encodeURIComponent(e.gameId)+'">'+esc(e.title)+'</a></h3></div><p>'+esc(e.description)+'</p>'+e.offers.map(o=>'<div class="sale-entry-offer"><strong>'+esc(o.platform)+'</strong><div>'+price(o,true)+'</div></div>').join('')+'</section>').join('')+'</div>';}
 function renderPost(id){const p=posts.find(p=>p.id===id);if(!p)return missing('blog');app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
-function renderGame(id){const g=games.find(g=>g.id===id);if(!g)return missing('games');app.innerHTML='<a class="back" href="#games">← ゲーム一覧</a><article class="detail">'+thumb(g)+'<h1>'+esc(g.title)+'</h1>'+tags(g.tags)+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="table-wrap"><table><thead><tr><th>機種</th><th>価格・割引</th></tr></thead><tbody>'+platforms.map(p=>'<tr><td>'+esc(p)+'</td><td>'+price(offer(g,p))+(offer(g,p)?.checkedAt?'<span class="regular">確認 '+esc(jpTime(offer(g,p).checkedAt))+'</span>':'')+'</td></tr>').join('')+'</tbody></table></div><p class="note">※掲載価格は最終確認時点の情報です。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function gameDetail(g){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="table-wrap"><table><thead><tr><th>機種</th><th>価格・割引</th></tr></thead><tbody>'+platforms.map(p=>'<tr><td>'+esc(p)+'</td><td>'+price(offer(g,p))+(offer(g,p)?.checkedAt?'<span class="regular">確認 '+esc(jpTime(offer(g,p).checkedAt))+'</span>':'')+'</td></tr>').join('')+'</tbody></table></div><p class="note">※掲載価格は最終確認時点の情報です。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
-function route(){let [page,id]=location.hash.slice(1).split('/');try{id=decodeURIComponent(id||'');}catch{id='';}const nav=page==='games'||page==='game'?'games':'blog';document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===nav;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(page==='games')renderGames();else if(page==='game')renderGame(id);else if(page==='post')renderPost(id);else renderBlog();window.scrollTo(0,0);}
+const gameDialog=document.querySelector('#game-dialog');
+const dialogBody=document.querySelector('#game-dialog-body');
+let renderedBase=null, dialogGame=null, returnFocus=null;
+function showGameDialog(g){
+  if(gameDialog.open&&dialogGame===g.id)return;
+  if(!gameDialog.open)returnFocus=document.activeElement;
+  dialogGame=g.id;
+  dialogBody.innerHTML=gameDetail(g);
+  if(!gameDialog.open){gameDialog.showModal();document.documentElement.classList.add('modal-open');}
+  dialogBody.scrollTop=0;
+  gameDialog.querySelector('.dialog-close').focus({preventScroll:true});
+}
+function hideGameDialog(){
+  if(!gameDialog.open)return;
+  gameDialog.close();document.documentElement.classList.remove('modal-open');dialogGame=null;
+  if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});
+  returnFocus=null;dialogBody.innerHTML='';
+}
+function dismissGameDialog(){
+  if(!gameDialog.open)return;
+  if(history.state?.mevaGame===location.hash&&history.state?.mevaBase){history.back();}
+  else{history.replaceState(null,'','#games');route();}
+}
+gameDialog.querySelector('.dialog-close').addEventListener('click',dismissGameDialog);
+gameDialog.addEventListener('cancel',e=>{e.preventDefault();dismissGameDialog();});
+let pointerOnBackdrop=false;
+gameDialog.addEventListener('pointerdown',e=>{pointerOnBackdrop=e.target===gameDialog;});
+gameDialog.addEventListener('click',e=>{if(e.target===gameDialog&&pointerOnBackdrop)dismissGameDialog();pointerOnBackdrop=false;});
+gameDialog.addEventListener('error',e=>{if(e.target.matches?.('.thumb-image'))e.target.remove();},true);
+document.addEventListener('click',e=>{
+  if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  const a=e.target.closest?.('a[href^="#game/"]');
+  if(!a||a.target==='_blank')return;
+  const hash=a.getAttribute('href');let id;
+  try{id=decodeURIComponent(hash.slice(6));}catch{return;}
+  if(!games.some(g=>g.id===id))return;
+  e.preventDefault();
+  if(location.hash===hash)return;
+  const base=renderedBase||'#games';
+  history.pushState({mevaGame:hash,mevaBase:base},'',hash);
+  route();
+});
+function baseRoute(hash){
+  const raw=hash||'#blog';let [page,id]=raw.slice(1).split('/');
+  try{id=decodeURIComponent(id||'');}catch{id='';}
+  if(page==='game')return {hash:'#games',page:'games',id:''};
+  if(page!=='games'&&page!=='post')return {hash:'#blog',page:'blog',id:''};
+  return {hash:page==='games'?'#games':raw,page,id};
+}
+function renderBase(base){
+  if(renderedBase===base.hash)return;
+  hideGameDialog();
+  document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===(base.page==='games'?'games':'blog');a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  if(base.page==='games')renderGames();else if(base.page==='post')renderPost(base.id);else renderBlog();
+  renderedBase=base.hash;window.scrollTo(0,0);
+}
+function route(){
+  const hash=location.hash;const [page,rawId]=hash.slice(1).split('/');
+  if(page==='game'){
+    let id;try{id=decodeURIComponent(rawId||'');}catch{id='';}
+    const g=games.find(x=>x.id===id);
+    if(!g){hideGameDialog();renderBase(baseRoute('#games'));return;}
+    const origin=history.state?.mevaGame===hash?history.state.mevaBase:null;
+    renderBase(baseRoute(origin||'#games'));showGameDialog(g);return;
+  }
+  hideGameDialog();renderBase(baseRoute(hash));
+}
 async function init(){try{const results=await Promise.all(['./data/games.json','./data/posts.json'].map(async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json();}));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
 init();
