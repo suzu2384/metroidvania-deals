@@ -22,7 +22,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Outbuddies DX"
+    "igdbQuery": "Outbuddies DX",
+    "igdbId": 25352,
+    "igdbImageId": "co29r8"
   },
   {
     "id": "axiom-verge",
@@ -46,7 +48,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Axiom Verge"
+    "igdbQuery": "Axiom Verge",
+    "igdbId": 8652,
+    "igdbImageId": "co1kml"
   },
   {
     "id": "blasphemous",
@@ -71,7 +75,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Blasphemous"
+    "igdbQuery": "Blasphemous",
+    "igdbId": 26820,
+    "igdbImageId": "codc10"
   },
   {
     "id": "prince-of-persia-lost-crown",
@@ -120,7 +126,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Mega Man Zero/ZX: Legacy Collection"
+    "igdbQuery": "Mega Man Zero/ZX: Legacy Collection",
+    "igdbId": 122048,
+    "igdbImageId": "co204w"
   },
   {
     "id": "dead-cells",
