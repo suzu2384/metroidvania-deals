@@ -1,13 +1,13 @@
 'use strict';
 const app=document.querySelector('#app');
-const platforms=['Switch','PS','Steam'];
+const platforms=['Switch','PS','Steam','Xbox'];
 const money=n=>new Intl.NumberFormat('ja-JP',{style:'currency',currency:'JPY'}).format(n);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=o=>Number.isFinite(o.discount)?o.discount:o.regular>0?Math.max(0,Math.round((o.regular-o.price)*100/o.regular)):0;
 const expired=o=>Boolean(o.saleEnd&&Number.isFinite(Date.parse(o.saleEnd))&&Date.now()>=Date.parse(o.saleEnd));
 const active=o=>pct(o)>0&&!expired(o);
 const jpTime=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(s)):'不明';
-const storeLink=o=>typeof o.url==='string'&&/^https:\/\/(store-jp\.nintendo\.com|store\.steampowered\.com|store\.playstation\.com)\//.test(o.url)?'<a class="store-link" href="'+esc(o.url)+'" target="_blank" rel="noopener noreferrer">公式ストア ↗</a>':'';
+const storeLink=o=>typeof o.url==='string'&&/^https:\/\/(store-jp\.nintendo\.com|store\.steampowered\.com|store\.playstation\.com|(?:www\.)?xbox\.com|(?:www\.)?microsoft\.com)\//.test(o.url)?'<a class="store-link" href="'+esc(o.url)+'" target="_blank" rel="noopener noreferrer">公式ストア ↗</a>':'';
 const gameState={q:'',platform:'all',discount:'0',max:'',tag:'',sale:false,sort:'discount',view:'list'};
 const blogState={q:'',tag:''};
 try{const v=localStorage.getItem('meva-view');if(v==='grid'||v==='list')gameState.view=v;}catch{}
