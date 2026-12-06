@@ -1,0 +1,58 @@
+name: Publish site release
+
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="$(tr -d '\r\n' < VERSION)"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="v$version"
+          node --check assets/app.js
+          python - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          games = json.loads(Path('data/games.json').read_text())
+          posts = json.loads(Path('data/posts.json').read_text())
+          ids = {g['id'] for g in games}
+          assert len(ids) == len(games)
+          assert len({p['id'] for p in posts}) == len(posts)
+          assert all(set(p['games']) <= ids for p in posts)
+          assert all(e['gameId'] in ids for p in posts for e in p.get('entries', []))
+          ET.parse('feed.xml')
+          PY
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag already exists; no changes made."
+            exit 0
+          fi
+          python - "$tag" <<'PY'
+          import re, sys
+          from pathlib import Path
+          tag = sys.argv[1]
+          changelog = Path('CHANGELOG.md').read_text()
+          match = re.search(r'^## ' + re.escape(tag) + r'(?=\s|$).*?(?=^## |\Z)', changelog, flags=re.M|re.S)
+          if not match:
+              raise SystemExit('Missing release notes for ' + tag)
+          Path('/tmp/site-release-notes.md').write_text(match.group(0).strip() + '\n')
+          PY
+          gh release create "$tag" --target "$GITHUB_SHA" --title "$tag" --notes-file /tmp/site-release-notes.md
