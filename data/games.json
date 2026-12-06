@@ -340,7 +340,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Bō: Path of the Teal Lotus"
+    "igdbQuery": "Bō: Path of the Teal Lotus",
+    "igdbId": 154161,
+    "igdbImageId": "co87pc"
   },
   {
     "id": "voidwrought",
@@ -353,7 +355,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Voidwrought"
+    "igdbQuery": "Voidwrought",
+    "igdbId": 288487,
+    "igdbImageId": "coag73"
   },
   {
     "id": "blasphemous-2",
@@ -377,7 +381,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Blasphemous 2"
+    "igdbQuery": "Blasphemous 2",
+    "igdbId": 165390,
+    "igdbImageId": "co6ej3"
   },
   {
     "id": "deaths-gambit",
@@ -390,7 +396,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Death's Gambit: Afterlife"
+    "igdbQuery": "Death's Gambit: Afterlife",
+    "igdbId": 152130,
+    "igdbImageId": "co3a9u"
   },
   {
     "id": "ultros",
@@ -403,7 +411,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Ultros"
+    "igdbQuery": "Ultros",
+    "igdbId": 250626,
+    "igdbImageId": "co7i3x"
   },
   {
     "id": "beholgar-2",
@@ -416,7 +426,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Beholgar 2"
+    "igdbQuery": "Beholgar 2",
+    "igdbId": 350035,
+    "igdbImageId": "coc7k6"
   },
   {
     "id": "cosmos-bit",
@@ -429,7 +441,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Cosmos Bit"
+    "igdbQuery": "Cosmos Bit",
+    "igdbId": 182231,
+    "igdbImageId": "co492b"
   },
   {
     "id": "zapling-bygone",
@@ -442,7 +456,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Zapling Bygone"
+    "igdbQuery": "Zapling Bygone",
+    "igdbId": 150428,
+    "igdbImageId": "co7ugy"
   },
   {
     "id": "plus-ultra-legado",
@@ -455,7 +471,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Plus Ultra: Legado"
+    "igdbQuery": "Plus Ultra: Legado",
+    "igdbId": 276828,
+    "igdbImageId": "coae9i"
   },
   {
     "id": "wonder-boy-dragons-trap",
@@ -481,7 +499,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Islets"
+    "igdbQuery": "Islets",
+    "igdbId": 180154,
+    "igdbImageId": "co47vv"
   },
   {
     "id": "isles-of-sea-and-sky",
@@ -494,7 +514,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Isles of Sea and Sky"
+    "igdbQuery": "Isles of Sea and Sky",
+    "igdbId": 133013,
+    "igdbImageId": "co8amm"
   },
   {
     "id": "and-all-would-cry-beware",
@@ -507,7 +529,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "And All Would Cry Beware!"
+    "igdbQuery": "And All Would Cry Beware!",
+    "igdbId": 117627,
+    "igdbImageId": "co2csr"
   },
   {
     "id": "sundered",
@@ -520,7 +544,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Sundered: Eldritch Edition"
+    "igdbQuery": "Sundered: Eldritch Edition",
+    "igdbId": 113102,
+    "igdbImageId": "co276g"
   },
   {
     "id": "blaster-master-zero",
@@ -533,7 +559,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Blaster Master Zero"
+    "igdbQuery": "Blaster Master Zero",
+    "igdbId": 27438,
+    "igdbImageId": "co1n1q"
   },
   {
     "id": "blaster-master-zero-2",
@@ -546,7 +574,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Blaster Master Zero 2"
+    "igdbQuery": "Blaster Master Zero 2",
+    "igdbId": 116416,
+    "igdbImageId": "co1jx6"
   },
   {
     "id": "blaster-master-zero-3",
@@ -559,7 +589,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Blaster Master Zero 3"
+    "igdbQuery": "Blaster Master Zero 3",
+    "igdbId": 145058,
+    "igdbImageId": "cob891"
   },
   {
     "id": "ebenezer-and-the-invisible-world",
@@ -572,7 +604,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Ebenezer and the Invisible World"
+    "igdbQuery": "Ebenezer and the Invisible World",
+    "igdbId": 244457,
+    "igdbImageId": "co6m28"
   },
   {
     "id": "unworthy",
@@ -585,7 +619,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Unworthy"
+    "igdbQuery": "Unworthy",
+    "igdbId": 25314,
+    "igdbImageId": "co222x"
   },
   {
     "id": "stardust-demon",
@@ -598,7 +634,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Stardust Demon"
+    "igdbQuery": "Stardust Demon",
+    "igdbId": 291687,
+    "igdbImageId": "co8z7d"
   },
   {
     "id": "awita-journey-of-hope",
@@ -611,7 +649,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Awita: Journey of Hope"
+    "igdbQuery": "Awita: Journey of Hope",
+    "igdbId": 247968,
+    "igdbImageId": "co6fu9"
   },
   {
     "id": "the-last-faith",
@@ -624,7 +664,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "The Last Faith"
+    "igdbQuery": "The Last Faith",
+    "igdbId": 133896,
+    "igdbImageId": "co76ub"
   },
   {
     "id": "catmaze",
@@ -637,7 +679,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Catmaze"
+    "igdbQuery": "Catmaze",
+    "igdbId": 74686,
+    "igdbImageId": "code7t"
   },
   {
     "id": "aggelos",
@@ -650,7 +694,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Aggelos"
+    "igdbQuery": "Aggelos",
+    "igdbId": 103517,
+    "igdbImageId": "co1k0k"
   },
   {
     "id": "shadow-labyrinth",
@@ -676,7 +722,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "8Doors: Arum's Afterlife Adventure"
+    "igdbQuery": "8Doors: Arum's Afterlife Adventure",
+    "igdbId": 137635,
+    "igdbImageId": "co2hh3"
   },
   {
     "id": "witch-and-66-mushrooms",
@@ -689,7 +737,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "The Witch and the 66 Mushrooms"
+    "igdbQuery": "The Witch and the 66 Mushrooms",
+    "igdbId": 105643,
+    "igdbImageId": "co2n70"
   },
   {
     "id": "fist-forged-in-shadow-torch",
@@ -702,7 +752,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "F.I.S.T.: Forged In Shadow Torch"
+    "igdbQuery": "F.I.S.T.: Forged In Shadow Torch",
+    "igdbId": 115851,
+    "igdbImageId": "co3ua0"
   },
   {
     "id": "twilight-monk",
@@ -715,7 +767,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Twilight Monk"
+    "igdbQuery": "Twilight Monk",
+    "igdbId": 197314,
+    "igdbImageId": "co5nqc"
   },
   {
     "id": "the-siege-and-the-sandfox",
@@ -728,7 +782,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "The Siege and the Sandfox"
+    "igdbQuery": "The Siege and the Sandfox",
+    "igdbId": 29039,
+    "igdbImageId": "co9r1w"
   },
   {
     "id": "zau",
@@ -741,7 +797,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Tales of Kenzera: Zau"
+    "igdbQuery": "Tales of Kenzera: Zau",
+    "igdbId": 279641,
+    "igdbImageId": "co7h98"
   },
   {
     "id": "indivisible",
@@ -767,7 +825,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Dust: An Elysian Tail"
+    "igdbQuery": "Dust: An Elysian Tail",
+    "igdbId": 2130,
+    "igdbImageId": "co2ish"
   },
   {
     "id": "shantae-and-the-seven-sirens",
@@ -780,7 +840,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Shantae and the Seven Sirens"
+    "igdbQuery": "Shantae and the Seven Sirens",
+    "igdbId": 116589,
+    "igdbImageId": "co7csj"
   },
   {
     "id": "gato-roboto",
@@ -793,7 +855,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Gato Roboto"
+    "igdbQuery": "Gato Roboto",
+    "igdbId": 107317,
+    "igdbImageId": "co7ugu"
   },
   {
     "id": "primal-planet",
@@ -806,7 +870,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Primal Planet"
+    "igdbQuery": "Primal Planet",
+    "igdbId": 243924,
+    "igdbImageId": "coa6u1"
   },
   {
     "id": "9-years-of-shadows",
@@ -819,7 +885,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "9 Years of Shadows"
+    "igdbQuery": "9 Years of Shadows",
+    "igdbId": 143635,
+    "igdbImageId": "co2thu"
   },
   {
     "id": "dandara",
@@ -858,7 +926,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Supraland"
+    "igdbQuery": "Supraland",
+    "igdbId": 89354,
+    "igdbImageId": "co2yys"
   },
   {
     "id": "frontier-hunter",
@@ -871,7 +941,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Frontier Hunter: Erza's Wheel of Fortune"
+    "igdbQuery": "Frontier Hunter: Erza's Wheel of Fortune",
+    "igdbId": 143434,
+    "igdbImageId": "co2sx6"
   },
   {
     "id": "mars-2120",
@@ -884,7 +956,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "MARS 2120"
+    "igdbQuery": "MARS 2120",
+    "igdbId": 154293,
+    "igdbImageId": "co98qz"
   },
   {
     "id": "supraland-six-inches-under",
@@ -897,7 +971,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Supraland Six Inches Under"
+    "igdbQuery": "Supraland Six Inches Under",
+    "igdbId": 172903,
+    "igdbImageId": "co4ctz"
   },
   {
     "id": "laika-aged-through-blood",
@@ -921,7 +997,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Laika: Aged Through Blood"
+    "igdbQuery": "Laika: Aged Through Blood",
+    "igdbId": 146088,
+    "igdbImageId": "co7770"
   },
   {
     "id": "the-knight-witch",
@@ -945,7 +1023,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "The Knight Witch"
+    "igdbQuery": "The Knight Witch",
+    "igdbId": 201483,
+    "igdbImageId": "co4vht"
   },
   {
     "id": "vernal-edge",
@@ -958,7 +1038,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Vernal Edge"
+    "igdbQuery": "Vernal Edge",
+    "igdbId": 138365,
+    "igdbImageId": "co68k9"
   },
   {
     "id": "pronty",
@@ -971,7 +1053,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Pronty"
+    "igdbQuery": "Pronty",
+    "igdbId": 143125,
+    "igdbImageId": "co2rzv"
   },
   {
     "id": "chasm",
@@ -997,7 +1081,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Alwa's Legacy"
+    "igdbQuery": "Alwa's Legacy",
+    "igdbId": 125277,
+    "igdbImageId": "co2923"
   },
   {
     "id": "lone-fungus",
@@ -1010,7 +1096,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Lone Fungus"
+    "igdbQuery": "Lone Fungus",
+    "igdbId": 146568,
+    "igdbImageId": "co7a80"
   },
   {
     "id": "draconic-resurgence",
@@ -1023,7 +1111,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Draconic Resurgence"
+    "igdbQuery": "Draconic Resurgence",
+    "igdbId": 305491,
+    "igdbImageId": "co8d4s"
   },
   {
     "id": "castlevania-advance-collection",
@@ -1036,7 +1126,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Castlevania Advance Collection"
+    "igdbQuery": "Castlevania Advance Collection",
+    "igdbId": 152765,
+    "igdbImageId": "cob9xj"
   },
   {
     "id": "teslagrad-2",
@@ -1049,7 +1141,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Teslagrad 2"
+    "igdbQuery": "Teslagrad 2",
+    "igdbId": 214506,
+    "igdbImageId": "co6eo7"
   },
   {
     "id": "yokus-island-express",
@@ -1062,7 +1156,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Yoku's Island Express"
+    "igdbQuery": "Yoku's Island Express",
+    "igdbId": 27367,
+    "igdbImageId": "cob89x"
   },
   {
     "id": "the-messenger",
@@ -1088,7 +1184,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Monster Sanctuary"
+    "igdbQuery": "Monster Sanctuary",
+    "igdbId": 89594,
+    "igdbImageId": "co1q3q"
   },
   {
     "id": "alwas-awakening",
@@ -1101,7 +1199,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Alwa's Awakening"
+    "igdbQuery": "Alwa's Awakening",
+    "igdbId": 10681,
+    "igdbImageId": "co1zqw"
   },
   {
     "id": "moonscars",
@@ -1114,7 +1214,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Moonscars"
+    "igdbQuery": "Moonscars",
+    "igdbId": 194507,
+    "igdbImageId": "co4kle"
   },
   {
     "id": "worldless",
@@ -1127,7 +1229,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Worldless"
+    "igdbQuery": "Worldless",
+    "igdbId": 214709,
+    "igdbImageId": "co54t6"
   },
   {
     "id": "unsighted",
@@ -1140,7 +1244,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Unsighted"
+    "igdbQuery": "Unsighted",
+    "igdbId": 111815,
+    "igdbImageId": "co3bt4"
   },
   {
     "id": "awaken-astral-blade",
@@ -1153,7 +1259,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Awaken: Astral Blade"
+    "igdbQuery": "Awaken: Astral Blade",
+    "igdbId": 175679,
+    "igdbImageId": "co81ze"
   },
   {
     "id": "haiku-the-robot",
@@ -1166,7 +1274,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Haiku, the Robot"
+    "igdbQuery": "Haiku, the Robot",
+    "igdbId": 132565,
+    "igdbImageId": "cob12s"
   },
   {
     "id": "ghost-song",
@@ -1179,7 +1289,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Ghost Song"
+    "igdbQuery": "Ghost Song",
+    "igdbId": 18849,
+    "igdbImageId": "co4koz"
   },
   {
     "id": "souldiers",
@@ -1192,7 +1304,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Souldiers"
+    "igdbQuery": "Souldiers",
+    "igdbId": 155498,
+    "igdbImageId": "co41t1"
   },
   {
     "id": "aeterna-noctis",
@@ -1216,7 +1330,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Aeterna Noctis"
+    "igdbQuery": "Aeterna Noctis",
+    "igdbId": 144380,
+    "igdbImageId": "coce57"
   },
   {
     "id": "la-mulana",
@@ -1264,7 +1380,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "La-Mulana 2"
+    "igdbQuery": "La-Mulana 2",
+    "igdbId": 7937,
+    "igdbImageId": "co3w00"
   },
   {
     "id": "momodora-reverie-under-the-moonlight",
@@ -1288,7 +1406,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Momodora: Reverie Under the Moonlight"
+    "igdbQuery": "Momodora: Reverie Under the Moonlight",
+    "igdbId": 18182,
+    "igdbImageId": "co2xu6"
   },
   {
     "id": "magical-delicacy",
@@ -1301,7 +1421,9 @@
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Magical Delicacy"
+    "igdbQuery": "Magical Delicacy",
+    "igdbId": 238948,
+    "igdbImageId": "co6lwq"
   },
   {
     "id": "adventure-of-samsara",
@@ -1325,7 +1447,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Adventure of Samsara"
+    "igdbQuery": "Adventure of Samsara",
+    "igdbId": 348638,
+    "igdbImageId": "co9yi0"
   },
   {
     "id": "rusted-moss",
@@ -1349,7 +1473,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Rusted Moss"
+    "igdbQuery": "Rusted Moss",
+    "igdbId": 182283,
+    "igdbImageId": "co6bv5"
   },
   {
     "id": "yars-rising",
@@ -1373,7 +1499,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Yars Rising"
+    "igdbQuery": "Yars Rising",
+    "igdbId": 298314,
+    "igdbImageId": "co83o6"
   },
   {
     "id": "vigil-the-longest-night",
@@ -1397,7 +1525,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Vigil: The Longest Night"
+    "igdbQuery": "Vigil: The Longest Night",
+    "igdbId": 114485,
+    "igdbImageId": "co1xs0"
   },
   {
     "id": "yohane-blaze-in-the-deepblue",
@@ -1421,7 +1551,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Yohane the Parhelion: Blaze in the Deepblue"
+    "igdbQuery": "Yohane the Parhelion: Blaze in the Deepblue",
+    "igdbId": 254728,
+    "igdbImageId": "co6oca"
   },
   {
     "id": "perfect-pencil",
@@ -1445,7 +1577,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "The Perfect Pencil"
+    "igdbQuery": "The Perfect Pencil",
+    "igdbId": 199737,
+    "igdbImageId": "cobdv4"
   },
   {
     "id": "grime",
@@ -1493,6 +1627,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Astalon: Tears of the Earth"
+    "igdbQuery": "Astalon: Tears of the Earth",
+    "igdbId": 80885,
+    "igdbImageId": "co2m6k"
   }
 ]
