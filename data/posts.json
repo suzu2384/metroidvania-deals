@@ -1,5 +1,226 @@
 [
   {
+    "id": "2026-12-08-sales",
+    "date": "2026-12-08",
+    "title": "【12月8日】メトロイドヴァニアのセール11作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "SteamWorld Digは101円、SteamWorld Dig 2は205円。未掲載の開催中セール11作品を追加し、50%未満の割引も掲載。",
+    "body": [
+      "2026年12月8日に公式ストアで確認した、記事未掲載の開催中セールです。新規発見とセール開始日は同じとは限りません。",
+      "価格は税込・一般向けの購入価格です。Steamは日本向けAPIと購入ページを照合。終了時刻・タイムゾーンを確定できないものは終了日時を未確認としています。XboxとSwitchは公式価格データの終了日時を日本時間に変換しています。",
+      "Steamのメトロイドヴァニア分類のセール一覧50件から候補を調査し、DLCや対象条件を確認できない作品を除外しました。既存Steam35件、PS8件、Switch5件、Xbox2件の価格も再確認。全ストアの完全網羅ではありません。",
+      "通常価格に戻ったSteam8作品は最新ゲームデータのみ更新し、過去記事のスナップショットは保持しています。"
+    ],
+    "games": [
+      "steamworld-dig-2",
+      "steamworld-dig",
+      "blast-brigade",
+      "la-mulana-2",
+      "gestalt-steam-and-cinder",
+      "hollow-knight",
+      "ender-magnolia",
+      "never-grave",
+      "hollow-knight-silksong",
+      "queens-domain",
+      "silver-pines"
+    ],
+    "entries": [
+      {
+        "gameId": "steamworld-dig-2",
+        "title": "SteamWorld Dig 2",
+        "description": "採掘と装備強化を重ね、フックなどの能力で地下世界の道を切り開く。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 205,
+            "discount": 90,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/571310/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "steamworld-dig",
+        "title": "SteamWorld Dig",
+        "description": "鉱石を掘って装備を強化し、新たな能力で地下深くへ進む採掘探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 101,
+            "discount": 90,
+            "regular": 1010,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/252410/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blast-brigade",
+        "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+        "description": "4人の固有能力を切り替え、グラップリングやワープで島の探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 470,
+            "discount": 80,
+            "regular": 2350,
+            "saleEnd": "2026-12-15T18:59:59+09:00",
+            "url": "https://www.xbox.com/ja-JP/games/store/x/9NQ4J7JMMH8V",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "la-mulana-2",
+        "title": "LA-MULANA 2",
+        "description": "古代遺跡の謎を解きながら探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 643,
+            "discount": 80,
+            "regular": 3218,
+            "saleEnd": "2026-12-17T18:59:59+09:00",
+            "url": "https://www.xbox.com/ja-JP/games/store/x/9N87N603XJQR",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "gestalt-steam-and-cinder",
+        "title": "Gestalt: Steam & Cinder",
+        "description": "剣と銃で戦い、新たなスキルで蒸気都市の道を切り開く探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 575,
+            "discount": 75,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1231990/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "hollow-knight",
+        "title": "Hollow Knight",
+        "description": "地下王国ハロウネストを探索し、能力やチャームを獲得して行動範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 850,
+            "discount": 50,
+            "regular": 1700,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/367520/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ender-magnolia",
+        "title": "ENDER MAGNOLIA: Bloom in the Mist",
+        "description": "調律師ライラックがホムンクルスの力を借り、霧に覆われた国を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1802,
+            "discount": 45,
+            "regular": 3278,
+            "saleEnd": "2026-12-13T23:59:59+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000078171",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "never-grave",
+        "title": "Never Grave: The Witch and The Curse",
+        "description": "敵への憑依や二段ジャンプを使って探索範囲を広げるメトロイドヴァニア×ローグライト。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1386,
+            "discount": 30,
+            "regular": 1980,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2395770/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "hollow-knight-silksong",
+        "title": "Hollow Knight: Silksong",
+        "description": "ホーネットを操作し、糸や道具を活用して未知の王国を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1725,
+            "discount": 25,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1030300/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "queens-domain",
+        "title": "Queen’s Domain |クイーンズ ドメイン",
+        "description": "聖剣による滑空能力を強化し、つながり合う島を探索する一人称アクションRPG。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 2240,
+            "discount": 20,
+            "regular": 2800,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1799840/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "silver-pines",
+        "title": "Silver Pines",
+        "description": "新たな道具や武器で町の奥へ踏み込む、探索型サバイバルホラー。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 2000,
+            "discount": 20,
+            "regular": 2500,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2333000/?cc=jp",
+            "checkedAt": "2026-12-08T07:20:33+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-08T07:20:33+09:00"
+  },
+  {
     "id": "2026-12-07-sales",
     "date": "2026-12-07",
     "title": "【12月7日】メトロイドヴァニアのセール31作品・最大95%OFF",
