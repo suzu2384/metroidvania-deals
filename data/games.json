@@ -2067,7 +2067,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Blast Brigade vs. the Evil Legion of Dr. Cread"
+    "igdbQuery": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+    "igdbId": 146722,
+    "igdbImageId": "cod684"
   },
   {
     "id": "steamworld-dig-2",
@@ -2091,7 +2093,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "SteamWorld Dig 2"
+    "igdbQuery": "SteamWorld Dig 2",
+    "igdbId": 27433,
+    "igdbImageId": "co24u8"
   },
   {
     "id": "steamworld-dig",
@@ -2115,7 +2119,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "SteamWorld Dig"
+    "igdbQuery": "SteamWorld Dig",
+    "igdbId": 5772,
+    "igdbImageId": "cob1ud"
   },
   {
     "id": "gestalt-steam-and-cinder",
@@ -2139,7 +2145,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Gestalt: Steam & Cinder"
+    "igdbQuery": "Gestalt: Steam & Cinder",
+    "igdbId": 130076,
+    "igdbImageId": "co2w6d"
   },
   {
     "id": "queens-domain",
@@ -2187,7 +2195,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Silver Pines"
+    "igdbQuery": "Silver Pines",
+    "igdbId": 313597,
+    "igdbImageId": "cod2rg"
   },
   {
     "id": "never-grave",
@@ -2211,6 +2221,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Never Grave: The Witch and The Curse"
+    "igdbQuery": "Never Grave: The Witch and The Curse",
+    "igdbId": 250291,
+    "igdbImageId": "co6iy3"
   }
 ]
