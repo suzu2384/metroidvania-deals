@@ -2269,7 +2269,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Mandragora: Whispers of the Witch Tree"
+    "igdbQuery": "Mandragora: Whispers of the Witch Tree",
+    "igdbId": 191427,
+    "igdbImageId": "co9h8b"
   },
   {
     "id": "maseylia-echoes-of-the-past",
@@ -2294,7 +2296,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Maseylia: Echoes of the Past"
+    "igdbQuery": "Maseylia: Echoes of the Past",
+    "igdbId": 302107,
+    "igdbImageId": "cobz55"
   },
   {
     "id": "pine-hearts",
@@ -2319,6 +2323,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Pine Hearts"
+    "igdbQuery": "Pine Hearts",
+    "igdbId": 204528,
+    "igdbImageId": "co7qee"
   }
 ]
