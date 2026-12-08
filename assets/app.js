@@ -40,10 +40,20 @@ const eligible=o=>(gameState.platform==='all'||o.platform===gameState.platform)&
 const offers=g=>g.offers.map(o=>currentOffer(o)).filter(eligible);
 const best=g=>Math.max(...offers(g).filter(o=>!expired(o)).map(pct),0);
 const cheapest=g=>Math.min(...offers(g).filter(o=>!expired(o)).map(o=>o.price));
+// 日付は開催中かつ絞り込み対象のセールのみ。全機種では最新開始・最短終了を代表値とする。
+function saleDateKey(g,field){
+  const values=offers(g).filter(active).map(o=>o[field]?Date.parse(o[field]):NaN).filter(Number.isFinite);
+  return values.length?(field==='saleStart'?Math.max(...values):Math.min(...values)):null;
+}
 function compareGames(a,b){
   const title=(x,y)=>x.title.localeCompare(y.title,'ja')||x.id.localeCompare(y.id);
   const direction=gameState.direction==='asc'?1:-1;
   if(gameState.sort==='title')return direction*title(a,b);
+  if(gameState.sort==='saleStart'||gameState.sort==='saleEnd'){
+    const av=saleDateKey(a,gameState.sort),bv=saleDateKey(b,gameState.sort);
+    if(av===null||bv===null)return av===bv?title(a,b):av===null?1:-1;
+    return direction*(av-bv)||title(a,b);
+  }
   const known=g=>offers(g).some(o=>!expired(o)&&Number.isFinite(o.price));
   const ak=known(a),bk=known(b);
   if(ak!==bk)return ak?-1:1;
@@ -53,7 +63,7 @@ function compareGames(a,b){
   return diff?direction*diff:title(a,b);
 }
 function filterGames(){return games.filter(g=>search(gameState.q,g.title,g.description,g.tags)&&(!gameState.tag||g.tags.includes(gameState.tag))&&(offers(g).length>0||(!g.offers.length&&gameState.platform==='all'&&gameState.discount==='0'&&gameState.max===''&&!gameState.sale))).sort(compareGames);}
-function sortControls(){return '<div class="sort-controls" role="group" aria-label="並び順"><label for="g-sort">並び順</label><select id="g-sort">'+opts([['discount','割引率'],['price','価格'],['title','タイトル']],gameState.sort)+'</select><div class="sort-direction" role="group" aria-label="並び順の方向"><button type="button" data-sort-direction="asc" aria-pressed="'+(gameState.direction==='asc')+'">↑ 昇順</button><button type="button" data-sort-direction="desc" aria-pressed="'+(gameState.direction==='desc')+'">↓ 降順</button></div></div>';}
+function sortControls(){return '<div class="sort-controls" role="group" aria-label="並び順"><label for="g-sort">並び順</label><select id="g-sort">'+opts([['discount','割引率'],['price','価格'],['title','タイトル'],['saleStart','割引開始日'],['saleEnd','割引終了日']],gameState.sort)+'</select><div class="sort-direction" role="group" aria-label="並び順の方向"><button type="button" data-sort-direction="asc" aria-pressed="'+(gameState.direction==='asc')+'">↑ 昇順</button><button type="button" data-sort-direction="desc" aria-pressed="'+(gameState.direction==='desc')+'">↓ 降順</button></div></div>';}
 function bindGameSort(){
   document.querySelector('#g-sort').addEventListener('change',e=>{gameState.sort=e.target.value;gameRows();});
   document.querySelectorAll('[data-sort-direction]').forEach(b=>b.addEventListener('click',()=>{
