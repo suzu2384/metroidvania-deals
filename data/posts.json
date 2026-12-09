@@ -1,5 +1,173 @@
 [
   {
+    "id": "2026-12-10-sales",
+    "date": "2026-12-10",
+    "title": "【12月10日】新規掲載・追加値下げ8作品、最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Steam",
+      "Switch"
+    ],
+    "summary": "The Knight Witchが205円、Monster Sanctuaryが410円へ値下げ。Switch版ロックマン ゼロ＆ゼクスは986円。未掲載の開催中セールを含む8作品を紹介。",
+    "body": [
+      "2026年12月10日に公式ストアで確認した、新規掲載・追加値下げの8作品です。掲載日と実際のセール開始日は異なります。",
+      "Steam版The Knight Witchは通常価格から90%OFFの205円、Monster Sanctuaryは前回確認の618円から410円へ値下げされています。",
+      "価格は税込・会員加入不要のゲーム本編購入価格です。Steamは日本向け公式APIと購入ページを照合。終了時刻やタイムゾーンを確定できないものは終了日時未確認としています。Yoku’s Island Expressは購入欄のカウントダウン値から終了日時を確認しました。",
+      "Switch版ロックマン ゼロ＆ゼクスの開始・終了日時は任天堂公式価格データから日本時間に変換。収録6作品のうち、探索型のゼクス2作品を含むコレクションとして掲載しています。",
+      "Steamのメトロイドヴァニア分類のセール100件と、Switch・PS・Xboxの検索候補を調査しました。PS・Xboxでは今回確認した候補から新規掲載セールは見つかりませんでした。全ストアの完全網羅ではありません。既存作品すべての再確認や、既知の終了日時だけを理由とする更新は行っていません。"
+    ],
+    "games": [
+      "outbuddies-dx",
+      "the-knight-witch",
+      "monster-sanctuary",
+      "blast-brigade",
+      "yokus-island-express",
+      "imp-of-the-sun",
+      "noreya-the-gold-project",
+      "mega-man-zero-zx-legacy-collection"
+    ],
+    "entries": [
+      {
+        "gameId": "outbuddies-dx",
+        "title": "アウトバディーズDX",
+        "description": "武器や能力を獲得して海底都市を探索。相棒ロボットとの協力プレイにも対応。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 200,
+            "discount": 90,
+            "regular": 2000,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1083310/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-knight-witch",
+        "title": "The Knight Witch",
+        "description": "飛行と射撃、カード式魔法を組み合わせる探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 205,
+            "discount": 90,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1872680/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "monster-sanctuary",
+        "title": "Monster Sanctuary",
+        "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 410,
+            "discount": 80,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/814370/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blast-brigade",
+        "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
+        "description": "4人の固有能力を切り替え、グラップリングやワープで島の探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 360,
+            "discount": 70,
+            "regular": 1200,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1550760/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yokus-island-express",
+        "title": "Yoku's Island Express",
+        "description": "ピンボールの仕組みを活かして島を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 410,
+            "discount": 80,
+            "regular": 2050,
+            "saleEnd": "2026-12-11T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/334940/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "imp-of-the-sun",
+        "title": "Imp of the Sun",
+        "description": "ペルー文化を基にした手描きの世界を巡り、新しい力を得て探索する2Dアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 205,
+            "discount": 90,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1535780/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "noreya-the-gold-project",
+        "title": "Noreya: The Gold Project",
+        "description": "信仰する神によって道や能力が変わる、ピクセルアートの探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 360,
+            "discount": 70,
+            "regular": 1200,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1760330/?cc=jp",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mega-man-zero-zx-legacy-collection",
+        "title": "ロックマン ゼロ＆ゼクス ダブルヒーローコレクション",
+        "description": "6作品収録。うち「ゼクス」「ゼクス アドベント」が探索・能力獲得型。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 986,
+            "discount": 67,
+            "regular": 2990,
+            "saleStart": "2026-12-08T00:00:00+09:00",
+            "saleEnd": "2027-01-03T23:59:59+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000016863",
+            "checkedAt": "2026-12-10T07:21:23+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-10T07:21:23+09:00"
+  },
+  {
     "id": "2026-12-09-sales",
     "date": "2026-12-09",
     "title": "【12月9日】未掲載セール4作品・ULTROSが75%OFF、Mandragoraが60%OFF",
