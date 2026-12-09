@@ -1,0 +1,974 @@
+{
+  "games": {
+    "adventure-of-samsara": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 55,
+          "memberOnly": false,
+          "price": 1035,
+          "regular": 2300,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2300,
+          "regular": 2300,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "aeterna-noctis": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 792,
+          "regular": 3960,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 680,
+          "regular": 3400,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "astalon": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 920,
+          "regular": 2300,
+          "saleEnd": "2026-12-17T23:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "awaken-astral-blade": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 1400,
+          "regular": 2800,
+          "saleEnd": "2026-12-12T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "axiom-verge": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-06T06:46:34+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 495,
+          "regular": null,
+          "saleEnd": "2026-12-12T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 495,
+          "regular": 1980,
+          "saleEnd": "2026-12-12T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "blasphemous": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-06T06:46:34+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 257,
+          "regular": null,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 257,
+          "regular": 2570,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Switch": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 275,
+          "regular": 2750,
+          "saleEnd": "2026-12-30T23:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "blasphemous-2": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 874,
+          "regular": 3499,
+          "saleEnd": "2026-12-11T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "blast-brigade": {
+      "Xbox": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 470,
+          "regular": 2350,
+          "saleEnd": "2026-12-15T18:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "castlevania-advance-collection": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 1100,
+          "regular": 2200,
+          "saleEnd": "2026-12-10T03:00:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Switch": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2200,
+          "regular": 2200,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "castlevania-dominus-collection": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 30,
+          "memberOnly": false,
+          "price": 1925,
+          "regular": 2750,
+          "saleEnd": "2026-12-10T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "dead-cells": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-06T06:46:34+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 1240,
+          "regular": null,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 1240,
+          "regular": 2480,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "ender-lilies": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1091,
+          "regular": 2728,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Switch": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1091,
+          "regular": 2728,
+          "saleEnd": "2026-12-13T23:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "ender-magnolia": {
+      "Switch": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 45,
+          "memberOnly": false,
+          "price": 1802,
+          "regular": 3278,
+          "saleEnd": "2026-12-13T23:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "gestalt-steam-and-cinder": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 575,
+          "regular": 2300,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "ghost-song": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 1980,
+          "regular": 1980,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "grim-guardians-servants-of-the-dark": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 45,
+          "memberOnly": false,
+          "price": 2420,
+          "regular": 4400,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "grime": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1028,
+          "regular": 2570,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "guns-of-fury": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 45,
+          "memberOnly": false,
+          "price": 935,
+          "regular": 1700,
+          "saleEnd": "2026-12-10T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "haiku-the-robot": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2050,
+          "regular": 2050,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "hollow-knight": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 850,
+          "regular": 1700,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "hollow-knight-silksong": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 25,
+          "memberOnly": false,
+          "price": 1725,
+          "regular": 2300,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "la-mulana": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 65,
+          "memberOnly": false,
+          "price": 518,
+          "regular": 1480,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 296,
+          "regular": 1480,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "la-mulana-2": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1287,
+          "regular": 3218,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 992,
+          "regular": 2480,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Xbox": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 643,
+          "regular": 3218,
+          "saleEnd": "2026-12-17T18:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "laika-aged-through-blood": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 85,
+          "memberOnly": false,
+          "price": 346,
+          "regular": 2310,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 85,
+          "memberOnly": false,
+          "price": 345,
+          "regular": 2300,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2300,
+          "regular": 2300,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "magical-delicacy": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 45,
+          "memberOnly": false,
+          "price": 1573,
+          "regular": 2860,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "mandragora-whispers-of-the-witch-tree": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 4950,
+          "regular": 4950,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ],
+      "Xbox": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 2200,
+          "regular": 5500,
+          "saleEnd": "2026-12-17T04:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "maseylia-echoes-of-the-past": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 1075,
+          "regular": 2150,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "mega-man-zero-zx-legacy-collection": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-06T06:46:34+09:00",
+          "discount": 67,
+          "memberOnly": false,
+          "price": 986,
+          "regular": null,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 67,
+          "memberOnly": false,
+          "price": 986,
+          "regular": 2990,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "minoria": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 920,
+          "regular": 2300,
+          "saleEnd": "2026-12-17T23:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "momodora-moonlit-farewell": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 40,
+          "memberOnly": false,
+          "price": 1008,
+          "regular": 1680,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "momodora-reverie-under-the-moonlight": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 40,
+          "memberOnly": false,
+          "price": 588,
+          "regular": 980,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 196,
+          "regular": 980,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "monster-sanctuary": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 618,
+          "regular": 3090,
+          "saleEnd": "2026-12-11T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "never-grave": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 30,
+          "memberOnly": false,
+          "price": 1386,
+          "regular": 1980,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "outbuddies-dx": {
+      "Switch": [
+        {
+          "checkedAt": "2026-12-06T06:46:34+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 440,
+          "regular": null,
+          "saleEnd": "2026-12-31T23:59:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 440,
+          "regular": 2200,
+          "saleEnd": "2026-12-31T23:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "perfect-pencil": {
+      "Switch": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 95,
+          "memberOnly": false,
+          "price": 149,
+          "regular": 2980,
+          "saleEnd": "2026-12-24T23:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "pine-hearts": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 50,
+          "memberOnly": false,
+          "price": 750,
+          "regular": 1500,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "prince-of-persia-lost-crown": {
+      "PS": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1672,
+          "regular": 4180,
+          "saleEnd": "2026-12-21T23:59:00+09:00",
+          "saleStart": null
+        }
+      ],
+      "Steam": [
+        {
+          "checkedAt": "2026-12-06T06:46:34+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1672,
+          "regular": null,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1672,
+          "regular": 4180,
+          "saleEnd": "2026-12-18T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "queens-domain": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 20,
+          "memberOnly": false,
+          "price": 2240,
+          "regular": 2800,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "rusted-moss": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 792,
+          "regular": 1980,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "silver-pines": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 20,
+          "memberOnly": false,
+          "price": 2000,
+          "regular": 2500,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "souldiers": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 85,
+          "memberOnly": false,
+          "price": 307,
+          "regular": 2050,
+          "saleEnd": "2026-12-08T02:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2050,
+          "regular": 2050,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "steamworld-dig": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 101,
+          "regular": 1010,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "steamworld-dig-2": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-08T07:20:33+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 205,
+          "regular": 2050,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "supraland": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 1999,
+          "regular": 1999,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "supraland-six-inches-under": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 1999,
+          "regular": 1999,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "the-knight-witch": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 236,
+          "regular": 2360,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2050,
+          "regular": 2050,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ],
+      "Xbox": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 512,
+          "regular": 2050,
+          "saleEnd": "2026-12-17T18:59:59+09:00",
+          "saleStart": null
+        }
+      ]
+    },
+    "the-last-faith": {
+      "Xbox": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 3200,
+          "regular": 3200,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "transiruby": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 40,
+          "memberOnly": false,
+          "price": 900,
+          "regular": 1500,
+          "saleEnd": "2026-12-08T12:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 1500,
+          "regular": 1500,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "ultros": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 880,
+          "regular": 3520,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "vernal-edge": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 85,
+          "memberOnly": false,
+          "price": 345,
+          "regular": 2300,
+          "saleEnd": "2026-12-08T02:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2300,
+          "regular": 2300,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "vigil-the-longest-night": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 55,
+          "memberOnly": false,
+          "price": 1014,
+          "regular": 2255,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2255,
+          "regular": 2255,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "worldless": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 70,
+          "memberOnly": false,
+          "price": 726,
+          "regular": 2420,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 2420,
+          "regular": 2420,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "yars-rising": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 850,
+          "regular": 3400,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
+          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "discount": 0,
+          "memberOnly": false,
+          "price": 3400,
+          "regular": 3400,
+          "saleEnd": null,
+          "saleStart": null
+        }
+      ]
+    },
+    "yohane-blaze-in-the-deepblue": {
+      "Steam": [
+        {
+          "checkedAt": "2026-12-07T07:24:13+09:00",
+          "discount": 65,
+          "memberOnly": false,
+          "price": 1848,
+          "regular": 5280,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        }
+      ]
+    }
+  },
+  "schemaVersion": 1
+}
