@@ -3,6 +3,15 @@
     "adventure-of-samsara": {
       "Steam": [
         {
+          "checkedAt": "2026-12-03T06:52:43+09:00",
+          "discount": 55,
+          "memberOnly": false,
+          "price": 1035,
+          "regular": null,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 55,
           "memberOnly": false,
@@ -12,7 +21,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2300,
@@ -36,6 +45,15 @@
       ],
       "Steam": [
         {
+          "checkedAt": "2026-12-05T07:16:17+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 680,
+          "regular": null,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 80,
           "memberOnly": false,
@@ -48,6 +66,15 @@
     },
     "astalon": {
       "Steam": [
+        {
+          "checkedAt": "2026-12-05T07:16:17+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 920,
+          "regular": null,
+          "saleEnd": "2026-12-17T23:00:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 60,
@@ -84,7 +111,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 75,
           "memberOnly": false,
           "price": 495,
@@ -106,7 +133,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 90,
           "memberOnly": false,
           "price": 257,
@@ -129,6 +156,15 @@
     },
     "blasphemous-2": {
       "Steam": [
+        {
+          "checkedAt": "2026-12-04T06:52:52+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 874,
+          "regular": null,
+          "saleEnd": "2026-12-11T03:00:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 75,
@@ -167,7 +203,7 @@
       ],
       "Switch": [
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2200,
@@ -202,7 +238,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 50,
           "memberOnly": false,
           "price": 1240,
@@ -225,6 +261,15 @@
         }
       ],
       "Switch": [
+        {
+          "checkedAt": "2026-12-05T07:16:17+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1091,
+          "regular": null,
+          "saleEnd": "2026-12-13T23:59:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 60,
@@ -265,7 +310,7 @@
     "ghost-song": {
       "Steam": [
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 1980,
@@ -290,6 +335,15 @@
     },
     "grime": {
       "Steam": [
+        {
+          "checkedAt": "2026-12-05T07:16:17+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 1028,
+          "regular": null,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 60,
@@ -317,7 +371,7 @@
     "haiku-the-robot": {
       "Steam": [
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2050,
@@ -367,6 +421,15 @@
       ],
       "Steam": [
         {
+          "checkedAt": "2026-12-04T06:52:52+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 296,
+          "regular": null,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 80,
           "memberOnly": false,
@@ -390,6 +453,15 @@
         }
       ],
       "Steam": [
+        {
+          "checkedAt": "2026-12-05T07:16:17+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 992,
+          "regular": null,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 60,
@@ -426,6 +498,15 @@
       ],
       "Steam": [
         {
+          "checkedAt": "2026-11-25T07:08:38+09:00",
+          "discount": 85,
+          "memberOnly": false,
+          "price": 345,
+          "regular": null,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 85,
           "memberOnly": false,
@@ -435,7 +516,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2300,
@@ -507,7 +588,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 67,
           "memberOnly": false,
           "price": 986,
@@ -557,6 +638,15 @@
       ],
       "Steam": [
         {
+          "checkedAt": "2026-12-03T06:52:43+09:00",
+          "discount": 80,
+          "memberOnly": false,
+          "price": 196,
+          "regular": null,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 80,
           "memberOnly": false,
@@ -605,7 +695,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 80,
           "memberOnly": false,
           "price": 440,
@@ -617,6 +707,15 @@
     },
     "perfect-pencil": {
       "Switch": [
+        {
+          "checkedAt": "2026-12-05T07:16:17+09:00",
+          "discount": 95,
+          "memberOnly": false,
+          "price": 149,
+          "regular": null,
+          "saleEnd": "2026-12-24T23:59:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 95,
@@ -664,7 +763,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 60,
           "memberOnly": false,
           "price": 1672,
@@ -689,6 +788,15 @@
     },
     "rusted-moss": {
       "Steam": [
+        {
+          "checkedAt": "2026-12-04T06:52:52+09:00",
+          "discount": 60,
+          "memberOnly": false,
+          "price": 792,
+          "regular": null,
+          "saleEnd": "2026-12-15T03:00:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 60,
@@ -725,7 +833,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2050,
@@ -764,7 +872,7 @@
     "supraland": {
       "Steam": [
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 1999,
@@ -777,7 +885,7 @@
     "supraland-six-inches-under": {
       "Steam": [
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 1999,
@@ -790,6 +898,15 @@
     "the-knight-witch": {
       "Steam": [
         {
+          "checkedAt": "2026-11-26T07:23:26+09:00",
+          "discount": 90,
+          "memberOnly": false,
+          "price": 236,
+          "regular": null,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 90,
           "memberOnly": false,
@@ -799,7 +916,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2050,
@@ -823,7 +940,7 @@
     "the-last-faith": {
       "Xbox": [
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 3200,
@@ -880,7 +997,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2300,
@@ -893,6 +1010,15 @@
     "vigil-the-longest-night": {
       "Steam": [
         {
+          "checkedAt": "2026-12-04T06:52:52+09:00",
+          "discount": 55,
+          "memberOnly": false,
+          "price": 1014,
+          "regular": null,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 55,
           "memberOnly": false,
@@ -902,7 +1028,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2255,
@@ -924,7 +1050,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 2420,
@@ -937,6 +1063,15 @@
     "yars-rising": {
       "Steam": [
         {
+          "checkedAt": "2026-12-04T06:52:52+09:00",
+          "discount": 75,
+          "memberOnly": false,
+          "price": 850,
+          "regular": null,
+          "saleEnd": "2026-12-08T03:00:00+09:00",
+          "saleStart": null
+        },
+        {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 75,
           "memberOnly": false,
@@ -946,7 +1081,7 @@
           "saleStart": null
         },
         {
-          "checkedAt": "2026-12-09T07:24:14+09:00",
+          "checkedAt": "2026-12-08T07:20:33+09:00",
           "discount": 0,
           "memberOnly": false,
           "price": 3400,
@@ -958,6 +1093,15 @@
     },
     "yohane-blaze-in-the-deepblue": {
       "Steam": [
+        {
+          "checkedAt": "2026-12-04T06:52:52+09:00",
+          "discount": 65,
+          "memberOnly": false,
+          "price": 1848,
+          "regular": null,
+          "saleEnd": "2026-12-17T03:00:00+09:00",
+          "saleStart": null
+        },
         {
           "checkedAt": "2026-12-07T07:24:13+09:00",
           "discount": 65,
