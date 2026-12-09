@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - data/games.json
-      - data/posts.json
+      - 'data/posts/*.json'
       - scripts/update-price-history.py
       - .github/workflows/price-history.yml
 
@@ -37,7 +37,7 @@ jobs:
             git reset --hard origin/main
             python3 scripts/update-price-history.py --self-test
             python3 scripts/update-price-history.py
-            git add data/price-history.json
+            git add data/price-history/
             if git diff --cached --quiet; then
               echo "No price history changes."
               exit 0

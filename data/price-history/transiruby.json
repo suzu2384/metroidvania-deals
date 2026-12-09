@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "gameId": "transiruby",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 900,
+        "discount": 40,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T12:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-09T07:24:14+09:00",
+        "price": 1500,
+        "discount": 0,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -30,19 +30,8 @@ jobs:
           node --check assets/app.js
           node --check scripts/update-igdb-covers.mjs
           node scripts/update-igdb-covers.mjs --self-test
-          python - <<'PY'
-          import json
-          import xml.etree.ElementTree as ET
-          from pathlib import Path
-          games = json.loads(Path('data/games.json').read_text())
-          posts = json.loads(Path('data/posts.json').read_text())
-          ids = {g['id'] for g in games}
-          assert len(ids) == len(games)
-          assert len({p['id'] for p in posts}) == len(posts)
-          assert all(set(p['games']) <= ids for p in posts)
-          assert all(e['gameId'] in ids for p in posts for e in p.get('entries', []))
-          ET.parse('feed.xml')
-          PY
+          python3 scripts/update-price-history.py --self-test
+          python3 scripts/validate-data.py
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "$tag already exists; no changes made."
             exit 0

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "noreya-the-gold-project",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "price": 360,
+        "discount": 70,
+        "regular": 1200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

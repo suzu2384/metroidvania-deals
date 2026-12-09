@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "momodora-moonlit-farewell",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1008,
+        "discount": 40,
+        "regular": 1680,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00"
+      }
+    ]
+  }
+}

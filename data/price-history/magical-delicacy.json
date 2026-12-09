@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "magical-delicacy",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1573,
+        "discount": 45,
+        "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ]
+  }
+}

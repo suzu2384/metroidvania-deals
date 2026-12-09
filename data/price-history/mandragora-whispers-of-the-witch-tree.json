@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "gameId": "mandragora-whispers-of-the-witch-tree",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-09T07:24:14+09:00",
+        "price": 4950,
+        "discount": 0,
+        "regular": 4950,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-09T07:24:14+09:00",
+        "price": 2200,
+        "discount": 60,
+        "regular": 5500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-17T04:59:59+09:00"
+      }
+    ]
+  }
+}

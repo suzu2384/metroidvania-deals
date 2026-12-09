@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ghost-song",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

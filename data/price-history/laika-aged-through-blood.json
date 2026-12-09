@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "gameId": "laika-aged-through-blood",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 346,
+        "discount": 85,
+        "regular": 2310,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-11-25T07:08:38+09:00",
+        "price": 345,
+        "discount": 85,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 345,
+        "discount": 85,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

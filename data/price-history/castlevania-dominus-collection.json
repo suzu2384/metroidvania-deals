@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "castlevania-dominus-collection",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1925,
+        "discount": 30,
+        "regular": 2750,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-10T03:00:00+09:00"
+      }
+    ]
+  }
+}

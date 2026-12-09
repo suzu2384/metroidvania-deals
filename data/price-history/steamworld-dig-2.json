@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "steamworld-dig-2",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 205,
+        "discount": 90,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

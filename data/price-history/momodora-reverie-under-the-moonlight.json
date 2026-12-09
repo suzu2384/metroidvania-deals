@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "gameId": "momodora-reverie-under-the-moonlight",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 588,
+        "discount": 40,
+        "regular": 980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-03T06:52:43+09:00",
+        "price": 196,
+        "discount": 80,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 196,
+        "discount": 80,
+        "regular": 980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00"
+      }
+    ]
+  }
+}

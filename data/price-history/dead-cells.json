@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "gameId": "dead-cells",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "price": 1240,
+        "discount": 50,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-18T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1240,
+        "discount": 50,
+        "regular": 2480,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-18T03:00:00+09:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "the-last-faith",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 3200,
+        "discount": 0,
+        "regular": 3200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

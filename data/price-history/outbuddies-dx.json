@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "gameId": "outbuddies-dx",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "price": 200,
+        "discount": 90,
+        "regular": 2000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "price": 440,
+        "discount": 80,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-31T23:59:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 440,
+        "discount": 80,
+        "regular": 2200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-31T23:59:59+09:00"
+      }
+    ]
+  }
+}

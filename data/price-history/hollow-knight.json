@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "hollow-knight",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 850,
+        "discount": 50,
+        "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

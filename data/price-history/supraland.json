@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "supraland",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1999,
+        "discount": 0,
+        "regular": 1999,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

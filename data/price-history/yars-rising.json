@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "gameId": "yars-rising",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-04T06:52:52+09:00",
+        "price": 850,
+        "discount": 75,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 850,
+        "discount": 75,
+        "regular": 3400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 3400,
+        "discount": 0,
+        "regular": 3400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

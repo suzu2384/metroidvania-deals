@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "gameId": "worldless",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 726,
+        "discount": 70,
+        "regular": 2420,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 2420,
+        "discount": 0,
+        "regular": 2420,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

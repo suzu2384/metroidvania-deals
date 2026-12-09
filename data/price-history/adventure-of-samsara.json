@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "gameId": "adventure-of-samsara",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-03T06:52:43+09:00",
+        "price": 1035,
+        "discount": 55,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1035,
+        "discount": 55,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

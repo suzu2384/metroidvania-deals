@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "gameId": "blast-brigade",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "price": 360,
+        "discount": 70,
+        "regular": 1200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 470,
+        "discount": 80,
+        "regular": 2350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-15T18:59:59+09:00"
+      }
+    ]
+  }
+}

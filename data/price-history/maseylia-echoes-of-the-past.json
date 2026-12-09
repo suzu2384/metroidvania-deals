@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "maseylia-echoes-of-the-past",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-09T07:24:14+09:00",
+        "price": 1075,
+        "discount": 50,
+        "regular": 2150,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

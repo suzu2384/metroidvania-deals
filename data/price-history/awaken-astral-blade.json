@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "awaken-astral-blade",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1400,
+        "discount": 50,
+        "regular": 2800,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-12T03:00:00+09:00"
+      }
+    ]
+  }
+}

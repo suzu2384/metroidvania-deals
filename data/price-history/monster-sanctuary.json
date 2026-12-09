@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "gameId": "monster-sanctuary",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 618,
+        "discount": 80,
+        "regular": 3090,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-11T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "price": 410,
+        "discount": 80,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

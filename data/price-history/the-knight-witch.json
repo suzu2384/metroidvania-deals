@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "gameId": "the-knight-witch",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-11-26T07:23:26+09:00",
+        "price": 236,
+        "discount": 90,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 236,
+        "discount": 90,
+        "regular": 2360,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-08T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 2050,
+        "discount": 0,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      },
+      {
+        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "price": 205,
+        "discount": 90,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 512,
+        "discount": 75,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-17T18:59:59+09:00"
+      }
+    ]
+  }
+}

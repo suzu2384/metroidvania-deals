@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "gestalt-steam-and-cinder",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-08T07:20:33+09:00",
+        "price": 575,
+        "discount": 75,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

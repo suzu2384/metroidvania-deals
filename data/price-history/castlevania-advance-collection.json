@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "gameId": "castlevania-advance-collection",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 1100,
+        "discount": 50,
+        "regular": 2200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-10T03:00:00+09:00"
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 2200,
+        "discount": 0,
+        "regular": 2200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

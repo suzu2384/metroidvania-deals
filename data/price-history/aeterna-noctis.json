@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "gameId": "aeterna-noctis",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 792,
+        "discount": 80,
+        "regular": 3960,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-05T07:16:17+09:00",
+        "price": 680,
+        "discount": 80,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-17T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 680,
+        "discount": 80,
+        "regular": 3400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-17T03:00:00+09:00"
+      }
+    ]
+  }
+}

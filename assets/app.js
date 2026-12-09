@@ -23,6 +23,14 @@ function bindFilterToggle(prefix){
   refreshFilterToggle(prefix);
 }
 let games=[],posts=[];
+const postMonths=new Map();
+let baseRenderToken=0;
+async function fetchJson(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json();}
+function loadPostMonth(month){
+  if(!/^\d{4}-\d{2}$/.test(month))return Promise.reject(new Error('Invalid article month'));
+  if(!postMonths.has(month)){const request=fetchJson('./data/posts/'+month+'.json').then(data=>{if(!Array.isArray(data))throw new Error('Invalid articles');return data;}).catch(e=>{postMonths.delete(month);throw e;});postMonths.set(month,request);}
+  return postMonths.get(month);
+}
 const unique=a=>[...new Set(a)].sort((a,b)=>a.localeCompare(b,'ja'));
 const search=(query,...text)=>text.flat().join(' ').normalize('NFKC').toLowerCase().includes(query.trim().normalize('NFKC').toLowerCase());
 const tags=ts=>'<div class="tags">'+ts.map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div>';
@@ -80,12 +88,21 @@ function renderGames(){const t=unique(games.flatMap(g=>g.tags));app.innerHTML='<
 bindFilterToggle('g');document.querySelector('#game-filters').addEventListener('submit',e=>e.preventDefault());for(const k of ['q','platform','discount','max','tag','sale']){const el=document.querySelector('#g-'+k);el.addEventListener(k==='q'?'input':'change',()=>{gameState[k]=k==='sale'?el.checked:el.value;gameRows();});}
 document.querySelector('#g-reset').onclick=()=>{Object.assign(gameState,{q:'',platform:'all',discount:'0',max:'',tag:'',sale:false});renderGames();};bindGameSort();gameRows();}
 const map=()=>'<div class="map" aria-hidden="true">'+['001111011100','011111111110','111001100111','011111111110','001110011100'].join('').split('').map((s,i)=>'<i class="'+(s==='0'?'off':i===15||i===45?'special':'')+'"></i>').join('')+'</div>';
-function blogRows(){refreshFilterToggle('b');const list=posts.filter(p=>search(blogState.q,p.title,p.summary,p.tags,p.body,(p.entries||[]).map(e=>e.title+' '+e.description+' '+e.offers.map(o=>o.platform).join(' ')))&&(!blogState.tag||p.tags.includes(blogState.tag))).sort((a,b)=>b.date.localeCompare(a.date));document.querySelector('#post-count').textContent=list.length+' 件';document.querySelector('#post-results').innerHTML=list.length?'<div class="posts">'+list.map(p=>'<article class="post-card"><a class="post-cover" href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.tags[0]||'記事')+' / MEVA JOURNAL</a><div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>':'<div class="empty">条件に一致する記事がありません。</div>';}
+function blogRows(){refreshFilterToggle('b');const list=posts.filter(p=>search(blogState.q,p.title,p.summary,p.tags,p.searchText)&&(!blogState.tag||p.tags.includes(blogState.tag))).sort((a,b)=>b.date.localeCompare(a.date));document.querySelector('#post-count').textContent=list.length+' 件';document.querySelector('#post-results').innerHTML=list.length?'<div class="posts">'+list.map(p=>'<article class="post-card"><a class="post-cover" href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.tags[0]||'記事')+' / MEVA JOURNAL</a><div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>':'<div class="empty">条件に一致する記事がありません。</div>';}
 function renderBlog(){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div>';
 bindFilterToggle('b');document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDefault());document.querySelector('#b-q').oninput=e=>{blogState.q=e.target.value;blogRows();};document.querySelector('#b-tag').onchange=e=>{blogState.tag=e.target.value;blogRows();};document.querySelector('#b-reset').onclick=()=>{Object.assign(blogState,{q:'',tag:''});renderBlog();};blogRows();}
 function gameLinks(ids){return ids.map(id=>games.find(g=>g.id===id)).filter(Boolean).map(g=>'<p><a href="#game/'+encodeURIComponent(g.id)+'">'+esc(g.title)+' →</a></p>').join('');}
 function saleEntries(p){return '<div class="sale-entries">'+p.entries.map(e=>'<section class="sale-entry"><div class="sale-entry-title">'+thumb(games.find(g=>g.id===e.gameId)||{})+'<h3><a href="#game/'+encodeURIComponent(e.gameId)+'">'+esc(e.title)+'</a></h3></div><p>'+esc(e.description)+'</p>'+e.offers.map(o=>'<div class="sale-entry-offer"><strong>'+esc(o.platform)+'</strong><div>'+price(o,true)+'</div></div>').join('')+'</section>').join('')+'</div>';}
-function renderPost(id){const p=posts.find(p=>p.id===id);if(!p)return missing('blog');app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
+async function renderPost(id,token){
+  const item=posts.find(p=>p.id===id);
+  if(!item)return missing('blog');
+  app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><div class="empty">記事を読み込み中…</div>';
+  let p;
+  try{p=(await loadPostMonth(item.month)).find(p=>p.id===id);}
+  catch(e){if(token!==baseRenderToken)return;app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><div class="empty">記事を読み込めませんでした。<p><button type="button" id="retry-post" class="secondary">再試行</button></p></div>';document.querySelector('#retry-post').onclick=()=>renderPost(id,token);console.error(e);return;}
+  if(token!==baseRenderToken)return;
+  if(!p)return missing('blog');
+  app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
 function detailOffer(g,p){
   const o=offer(g,p);
   if(!o)return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount"><span class="unknown">未確認</span></div><span class="detail-meta"></span></div>';
@@ -155,8 +172,9 @@ function renderBase(base){
   if(renderedBase===base.hash)return;
   hideGameDialog();
   document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===(base.page==='games'?'games':'blog');a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
-  if(base.page==='games')renderGames();else if(base.page==='post')renderPost(base.id);else renderBlog();
-  renderedBase=base.hash;window.scrollTo(0,0);
+  renderedBase=base.hash;const token=++baseRenderToken;
+  if(base.page==='games')renderGames();else if(base.page==='post')renderPost(base.id,token);else renderBlog();
+  window.scrollTo(0,0);
 }
 function route(){
   const hash=location.hash;const [page,rawId]=hash.slice(1).split('/');
@@ -169,5 +187,5 @@ function route(){
   }
   hideGameDialog();renderBase(baseRoute(hash));
 }
-async function init(){try{const results=await Promise.all(['./data/games.json','./data/posts.json'].map(async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json();}));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
+async function init(){try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
 init();

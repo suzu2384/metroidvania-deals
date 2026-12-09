@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "gameId": "perfect-pencil",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-05T07:16:17+09:00",
+        "price": 149,
+        "discount": 95,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-24T23:59:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 149,
+        "discount": 95,
+        "regular": 2980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-24T23:59:59+09:00"
+      }
+    ]
+  }
+}

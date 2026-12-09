@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "gameId": "la-mulana",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 518,
+        "discount": 65,
+        "regular": 1480,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-04T06:52:52+09:00",
+        "price": 296,
+        "discount": 80,
+        "regular": null,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 296,
+        "discount": 80,
+        "regular": 1480,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-15T03:00:00+09:00"
+      }
+    ]
+  }
+}

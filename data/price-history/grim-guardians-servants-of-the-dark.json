@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "grim-guardians-servants-of-the-dark",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "price": 2420,
+        "discount": 45,
+        "regular": 4400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-17T03:00:00+09:00"
+      }
+    ]
+  }
+}

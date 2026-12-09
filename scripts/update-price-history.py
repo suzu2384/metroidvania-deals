@@ -2,13 +2,14 @@
 """Build compact observed price histories from retained Git snapshots; no network or AI."""
 import argparse
 import json
+import re
 import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 JST = timezone(timedelta(hours=9))
 PLATFORMS = {"Switch", "PS", "Steam", "Xbox"}
-OUTPUT = Path("data/price-history.json")
+OUTPUT = Path("data/price-history")
 FIELDS = ("price", "discount", "regular", "memberOnly", "saleStart", "saleEnd")
 
 
@@ -87,28 +88,46 @@ def git(*args):
 
 def build():
     observations = {}
-    paths = ("data/games.json", "data/posts.json")
+    game_path = "data/games.json"
+    legacy_path = "data/posts.json"
+    month_pattern = re.compile(r"data/posts/\d{4}-\d{2}\.json")
+    paths = (game_path, legacy_path, "data/posts")
     commits = git("log", "--first-parent", "--reverse", "--format=%H", "HEAD", "--", *paths).splitlines()
     seen = set()
-    # Replay unique blobs chronologically. This recovers missed workflow runs and
-    # older price changes even when several updates arrived before a runner started.
+    # Replay unique source blobs; deleted legacy files remain available in Git history.
     for commit in commits:
-        for path in reversed(paths):
-            spec = f"{commit}:{path}"
-            exists = subprocess.run(["git", "cat-file", "-e", spec], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            if exists.returncode != 0:
-                continue
-            blob = git("rev-parse", spec).strip()
+        tree = git("ls-tree", "-r", commit, "--", *paths)
+        entries = []
+        for line in tree.splitlines():
+            meta, path = line.split("\t", 1)
+            if path in (game_path, legacy_path) or month_pattern.fullmatch(path):
+                entries.append((path, meta.split()[2]))
+        # Article snapshots precede current games at each revision.
+        for path, blob in sorted(entries, key=lambda item: (item[0] == game_path, item[0])):
             key = (path, blob)
             if key in seen:
                 continue
             seen.add(key)
-            data = json.loads(git("show", spec))
-            ingest(observations, data if path == paths[0] else [], data if path == paths[1] else [])
-    # A current snapshot has precedence over historical article data at the same checkedAt.
-    ingest(observations, json.loads(Path(paths[0]).read_text(encoding="utf-8")),
-           json.loads(Path(paths[1]).read_text(encoding="utf-8")))
+            data = json.loads(git("show", blob))
+            ingest(observations, data if path == game_path else [], data if path != game_path else [])
+    current_posts = []
+    for path in sorted(Path("data/posts").glob("*.json")):
+        if month_pattern.fullmatch(path.as_posix()):
+            current_posts.extend(json.loads(path.read_text(encoding="utf-8")))
+    ingest(observations, json.loads(Path(game_path).read_text(encoding="utf-8")), current_posts)
     return compact(observations)
+
+
+def write_histories(data):
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    for game_id, platforms in data["games"].items():
+        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", game_id):
+            raise ValueError(f"Invalid game ID: {game_id}")
+        path = OUTPUT / f"{game_id}.json"
+        content = json.dumps({"schemaVersion": 1, "gameId": game_id, "platforms": platforms},
+                             ensure_ascii=False, indent=2) + "\n"
+        if not path.exists() or path.read_text(encoding="utf-8") != content:
+            path.write_text(content, encoding="utf-8")
 
 
 def self_test():
@@ -136,7 +155,7 @@ def main():
         self_test()
         return
     data = build()
-    OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    write_histories(data)
     series = [points for platforms in data["games"].values() for points in platforms.values()]
     print(f"{len(data['games'])} games, {len(series)} platform histories, {sum(map(len, series))} observations")
 

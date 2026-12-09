@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "imp-of-the-sun",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "price": 205,
+        "discount": 90,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
