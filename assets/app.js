@@ -80,10 +80,27 @@ function saleDateKey(g,field){
   const values=offers(g).filter(active).map(o=>o[field]?Date.parse(o[field]):NaN).filter(Number.isFinite);
   return values.length?(field==='saleStart'?Math.max(...values):Math.min(...values)):null;
 }
+const firstSeen=new Map();
+function buildFirstSeen(){
+  firstSeen.clear();
+  for(const p of posts)for(const id of p.games||[]){
+    if(!firstSeen.has(id)||p.date<firstSeen.get(id))firstSeen.set(id,p.date);
+  }
+}
+function savingsKey(g){
+  const values=offers(g).filter(o=>active(o)&&Number.isFinite(o.regular)&&Number.isFinite(o.price)&&o.regular>=o.price).map(o=>o.regular-o.price);
+  return values.length?Math.max(...values):null;
+}
 function compareGames(a,b){
   const title=(x,y)=>x.title.localeCompare(y.title,'ja')||x.id.localeCompare(y.id);
   const direction=gameState.direction==='asc'?1:-1;
   if(gameState.sort==='title')return direction*title(a,b);
+  if(gameState.sort==='savings'||gameState.sort==='newest'){
+    const value=g=>gameState.sort==='savings'?savingsKey(g):firstSeen.has(g.id)?Date.parse(firstSeen.get(g.id)):null;
+    const av=value(a),bv=value(b);
+    if(av===null||bv===null)return av===bv?title(a,b):av===null?1:-1;
+    return direction*(av-bv)||title(a,b);
+  }
   if(gameState.sort==='saleStart'||gameState.sort==='saleEnd'){
     const av=saleDateKey(a,gameState.sort),bv=saleDateKey(b,gameState.sort);
     if(av===null||bv===null)return av===bv?title(a,b):av===null?1:-1;
@@ -98,7 +115,7 @@ function compareGames(a,b){
   return diff?direction*diff:title(a,b);
 }
 function filterGames(){return games.filter(g=>search(gameState.q,g.title,g.igdbQuery,g.description,g.tags)&&(!gameState.tags.length||(gameState.tagMode==='and'?gameState.tags.every(t=>g.tags.includes(t)):gameState.tags.some(t=>g.tags.includes(t))))&&(offers(g).length>0||(!g.offers.length&&gameState.platform==='all'&&gameState.discount==='0'&&gameState.max===''&&!gameState.sale))).sort(compareGames);}
-function sortControls(){return '<div class="sort-controls" role="group" aria-label="並び順"><label for="g-sort">並び順</label><select id="g-sort">'+opts([['discount','割引率'],['price','価格'],['title','タイトル'],['saleStart','割引開始日'],['saleEnd','割引終了日']],gameState.sort)+'</select><div class="sort-direction" role="group" aria-label="並び順の方向"><button type="button" data-sort-direction="asc" aria-pressed="'+(gameState.direction==='asc')+'">↑ 昇順</button><button type="button" data-sort-direction="desc" aria-pressed="'+(gameState.direction==='desc')+'">↓ 降順</button></div></div>';}
+function sortControls(){return '<div class="sort-controls" role="group" aria-label="並び順"><label for="g-sort">並び順</label><select id="g-sort">'+opts([['discount','割引率'],['price','価格'],['savings','値下げ額'],['newest','新着'],['title','タイトル'],['saleStart','割引開始日'],['saleEnd','割引終了日']],gameState.sort)+'</select><div class="sort-direction" role="group" aria-label="並び順の方向"><button type="button" data-sort-direction="asc" aria-pressed="'+(gameState.direction==='asc')+'">↑ 昇順</button><button type="button" data-sort-direction="desc" aria-pressed="'+(gameState.direction==='desc')+'">↓ 降順</button></div></div>';}
 function bindGameSort(){
   document.querySelector('#g-sort').addEventListener('change',e=>{gameState.sort=e.target.value;gameRows();});
   document.querySelectorAll('[data-sort-direction]').forEach(b=>b.addEventListener('click',()=>{
@@ -246,7 +263,46 @@ async function renderPost(id,token){
   if(token!==baseRenderToken)return;
   if(!p)return missing('blog');
   app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+shareBar(p.title,'#post/'+encodeURIComponent(p.id))+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p,badges):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
-function detailOffer(g,p){
+const historyCache=new Map();
+function loadPriceHistory(id){
+  if(!/^[a-z0-9][a-z0-9_-]*$/.test(id))return Promise.resolve(null);
+  if(!historyCache.has(id)){
+    const request=fetch('./data/price-history/'+id+'.json',{cache:'no-cache'}).then(async r=>{
+      if(r.status===404)return null;if(!r.ok)throw Error(r.status);
+      const h=await r.json();if(h.gameId!==id||h.schemaVersion!==1||!h.platforms)throw Error('Invalid history');
+      return h.platforms;
+    }).catch(e=>{historyCache.delete(id);console.warn('Price history unavailable',e);return null;});
+    historyCache.set(id,request);
+  }
+  return historyCache.get(id);
+}
+const jstDay=t=>Math.floor((t+9*3600000)/86400000);
+function freshness(o,now=Date.now()){
+  const at=Date.parse(o?.checkedAt);
+  if(!Number.isFinite(at)||at>now)return '確認日時不明';
+  const days=jstDay(now)-jstDay(at);
+  return '<span class="freshness'+(days>=7?' stale':'')+'">'+(days===0?'本日確認':days===1?'昨日確認':days+'日前に確認')+' <time datetime="'+esc(o.checkedAt)+'">（'+esc(jpTime(o.checkedAt))+'）</time></span>';
+}
+function historyInfo(o,points){
+  if(!o||typeof o.memberOnly!=='boolean'||!Array.isArray(points))return '';
+  const currentAt=Date.parse(o.checkedAt);
+  if(!Number.isFinite(currentAt))return '';
+  const rows=points.filter(p=>p.memberOnly===o.memberOnly&&Number.isFinite(p.price)&&p.price>=0&&Number.isFinite(Date.parse(p.checkedAt))&&Date.parse(p.checkedAt)<=currentAt);
+  if(!rows.length)return '';
+  const past=rows.filter(p=>Date.parse(p.checkedAt)<currentAt);
+  const earliest=[...rows].sort((a,b)=>Date.parse(a.checkedAt)-Date.parse(b.checkedAt))[0];
+  const minimum=[...rows].sort((a,b)=>a.price-b.price||Date.parse(a.checkedAt)-Date.parse(b.checkedAt))[0];
+  const currentComparable=!o.restoredRegular&&!expired(o)&&Number.isFinite(o.price);
+  let label='掲載履歴最安 '+money(minimum.price)+'（'+minimum.checkedAt.slice(0,10)+'）', cls='';
+  if(!past.length){label='参考価格 '+money(minimum.price)+'（比較履歴なし）';}
+  else if(currentComparable){
+    const prev=Math.min(...past.map(p=>p.price));
+    if(o.price<prev){label='掲載履歴最安更新 '+money(o.price)+'（'+money(prev-o.price)+'安）';cls=' record-low';}
+    else if(o.price===prev){label='掲載履歴最安タイ '+money(o.price);cls=' record-low';}
+  }
+  return '<span class="history-low'+cls+'">'+esc(label)+'<small>記録開始 '+esc(earliest.checkedAt.slice(0,10))+'・'+rows.length+'記録'+(o.memberOnly?'・会員限定':'')+'</small></span>';
+}
+function detailOffer(g,p,history){
   const o=offer(g,p);
   if(!o)return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount"><span class="unknown">未確認</span></div><span class="detail-meta"></span></div>';
   const ended=expired(o),discount=pct(o),isSale=active(o);
@@ -258,13 +314,13 @@ function detailOffer(g,p){
   const meta=[o.restoredRegular?'登録済み通常価格':'',o.regular!=null&&discount>0?'通常 '+money(o.regular):'',time?(ended?'終了 ':'〜 ')+shortTime:''].filter(Boolean).join('　');
   const metaTitle=[o.restoredRegular?'終了日時経過により登録済み通常価格を表示（現在価格の再確認なし）':'',o.regular!=null&&discount>0?'通常 '+money(o.regular):'',time?'終了日時 '+time:''].filter(Boolean).join(' ／ ');
   const link=storeLink(o).replace('class="store-link"','class="store-link detail-store" aria-label="'+esc(p)+'の公式ストアを開く"').replace('公式ストア ↗','ストア ↗');
-  return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'</div>';
+  return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'<div class="detail-observation">'+freshness(g.offers.find(x=>x.platform===p))+historyInfo(o,history?.[p])+'</div></div>';
 }
-function gameDetail(g){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function gameDetail(g,history){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
 const gameDialog=document.querySelector('#game-dialog');
 const dialogBody=document.querySelector('#game-dialog-body');
-let renderedBase=null, dialogGame=null, returnFocus=null;
+let renderedBase=null, dialogGame=null, returnFocus=null,dialogHistoryToken=0;
 function showGameDialog(g){
   if(gameDialog.open&&dialogGame===g.id)return;
   if(!gameDialog.open)returnFocus=document.activeElement;
@@ -272,6 +328,12 @@ function showGameDialog(g){
   dialogBody.innerHTML=gameDetail(g);
   if(!gameDialog.open){gameDialog.showModal();document.documentElement.classList.add('modal-open');}
   dialogBody.scrollTop=0;
+  const request=++dialogHistoryToken;
+  loadPriceHistory(g.id).then(history=>{
+    if(!history||!gameDialog.open||dialogGame!==g.id||request!==dialogHistoryToken)return;
+    const prices=dialogBody.querySelector('.detail-prices');
+    if(prices)prices.innerHTML=platforms.map(p=>detailOffer(g,p,history)).join('');
+  });
   gameDialog.querySelector('.dialog-close').focus({preventScroll:true});
 }
 function hideGameDialog(){
@@ -336,7 +398,7 @@ function initialSkeleton(){
   const cards=Array.from({length:isGame?4:3},()=>isGame?'<div class="game-card skeleton-card"><span class="skeleton-cover"></span><div class="skeleton-copy"><i></i><i></i><i></i><i></i><i></i></div></div>':'<div class="post-card skeleton-card"><span class="skeleton-banner"></span><div class="skeleton-copy"><i></i><i></i><i></i></div></div>').join('');
   app.innerHTML='<p class="sr-only" role="status">読み込み中…</p><div class="skeleton-heading" aria-hidden="true"></div><div class="skeleton-search" aria-hidden="true"></div><div class="'+(isGame?'game-grid':'posts')+'" aria-hidden="true">'+cards+'</div>';
 }
-async function init(){initialSkeleton();try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
+async function init(){initialSkeleton();try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;buildFirstSeen();window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
 function initTheme(){
   const select=document.querySelector('#theme-select');
   if(!select)return;
