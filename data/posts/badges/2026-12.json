@@ -331,5 +331,27 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-11-sales": {
+    "shadow-labyrinth": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "gigasword": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "touhou-luna-nights": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "blade-chimera": {
+      "Switch": {
+        "type": "new"
+      }
+    }
   }
 }

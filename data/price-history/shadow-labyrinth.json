@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "shadow-labyrinth",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-11T06:55:15+09:00",
+        "price": 1584,
+        "discount": 60,
+        "regular": 3960,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

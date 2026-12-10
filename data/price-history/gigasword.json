@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "gigasword",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-11T06:55:15+09:00",
+        "price": 1360,
+        "discount": 20,
+        "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
