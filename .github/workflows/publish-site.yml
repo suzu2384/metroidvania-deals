@@ -3,6 +3,16 @@ name: Build and publish validated site
 on:
   push:
     branches: [main]
+    paths:
+      - 'data/**'
+      - 'assets/**'
+      - 'scripts/**'
+      - index.html
+      - feed.xml
+      - VERSION
+      - robots.txt
+      - sitemap.xml
+      - '.github/workflows/publish-site.yml'
   workflow_dispatch:
 
 permissions:
@@ -38,7 +48,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard origin/main
-            git clean -fd -- data/posts/search data/price-history
+            git clean -fd -- data/posts/search data/posts/badges data/price-history
             node --check assets/app.js
             node --check scripts/update-igdb-covers.mjs
             node scripts/update-igdb-covers.mjs --self-test
@@ -54,7 +64,7 @@ jobs:
             python3 scripts/update-price-history.py
             python3 scripts/generate-site-data.py
             python3 scripts/validate-data.py
-            git add data/games.json data/posts/index.json data/posts/search/ data/price-history/ feed.xml
+            git add data/games.json data/posts/index.json data/posts/search/ data/posts/badges/ data/price-history/ feed.xml
             if git diff --cached --quiet; then
               git fetch origin main
               if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then

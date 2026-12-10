@@ -9,6 +9,7 @@ from pathlib import Path
 
 POST_DIR = Path("data/posts")
 SEARCH_DIR = POST_DIR / "search"
+BADGE_DIR = POST_DIR / "badges"
 BASE = "https://suzu2384.github.io/metroidvania-deals/"
 ATOM = "http://www.w3.org/2005/Atom"
 JST = timezone(timedelta(hours=9))
@@ -29,7 +30,7 @@ def monthly_posts():
             raise ValueError(f"Invalid article array: {path}")
         for p in posts:
             datetime.strptime(p["date"], "%Y-%m-%d")
-            if p["date"][:7] != path.stem or p["id"] != p["date"] + "-sales" or p["id"] in seen:
+            if p["date"][:7] != path.stem or not re.fullmatch(re.escape(p["date"]) + r"-[a-z0-9][a-z0-9-]*", p["id"]) or p["id"] in seen:
                 raise ValueError(f"Duplicate or mismatched article ID: {p['id']}")
             seen.add(p["id"])
         months[path.stem] = sorted(posts, key=lambda p: (p["date"], p["id"]), reverse=True)
@@ -52,6 +53,64 @@ def search_text(p):
     ])
 
 
+def article_badges(months):
+    """Compare strictly earlier articles, not current prices or other membership conditions."""
+    seen_games, seen_platforms, minima = set(), set(), {}
+    result = {month: {} for month in months}
+    by_date = {}
+    for p in ordered_posts(months):
+        by_date.setdefault(p["date"], []).append(p)
+    for date, rows in sorted(by_date.items()):
+        for p in rows:
+            labels = {}
+            for e in p.get("entries", []):
+                gid = e["gameId"]
+                for o in e.get("offers", []):
+                    platform = o["platform"]
+                    key = (gid, platform)
+                    price = o.get("price")
+                    condition = o.get("memberOnly")
+                    prev = minima.get((gid, platform, condition))
+                    badge = None
+                    if gid not in seen_games:
+                        badge = {"type": "new"}
+                    elif key not in seen_platforms:
+                        badge = {"type": "platform"}
+                    elif type(price) is int and price >= 0 and type(condition) is bool and prev is not None and price < prev:
+                        badge = {"type": "drop", "amount": prev - price}
+                    if badge:
+                        labels.setdefault(gid, {})[platform] = badge
+            result[date[:7]][p["id"]] = labels
+        for p in rows:
+            for e in p.get("entries", []):
+                gid = e["gameId"]
+                seen_games.add(gid)
+                for o in e.get("offers", []):
+                    platform = o["platform"]
+                    seen_platforms.add((gid, platform))
+                    price, condition = o.get("price"), o.get("memberOnly")
+                    if type(price) is int and price >= 0 and type(condition) is bool:
+                        k = (gid, platform, condition)
+                        minima[k] = min(price, minima.get(k, price))
+    return result
+
+
+def rss_description(p):
+    rows = []
+    for e in p.get("entries", []):
+        offers = []
+        for o in e.get("offers", []):
+            if type(o.get("price")) is not int:
+                continue
+            discount = o.get("discount")
+            off = f" {discount}%OFF" if type(discount) is int and discount > 0 else ""
+            member = "（会員限定）" if o.get("memberOnly") else ""
+            offers.append(f"{o['platform']}{off} {o['price']:,}円{member}")
+        if offers:
+            rows.append(e["title"] + "：" + " ／ ".join(offers))
+    return "\n".join([p["summary"], *rows])
+
+
 def rss(posts):
     root = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(root, "channel")
@@ -69,7 +128,7 @@ def rss(posts):
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=JST)
         ET.SubElement(item, "pubDate").text = format_datetime(dt.astimezone(timezone.utc), usegmt=True)
-        ET.SubElement(item, "description").text = p["summary"]
+        ET.SubElement(item, "description").text = rss_description(p)
         for tag in p["tags"]:
             ET.SubElement(item, "category").text = tag
     return root
@@ -89,6 +148,11 @@ def main():
     for month, rows in months.items():
         write_json(SEARCH_DIR / f"{month}.json", {p["id"]: search_text(p) for p in rows})
     for path in SEARCH_DIR.glob("*.json"):
+        if re.fullmatch(r"\d{4}-\d{2}", path.stem) and path.stem not in months:
+            path.unlink()
+    for month, labels in article_badges(months).items():
+        write_json(BADGE_DIR / f"{month}.json", labels)
+    for path in BADGE_DIR.glob("*.json"):
         if re.fullmatch(r"\d{4}-\d{2}", path.stem) and path.stem not in months:
             path.unlink()
     content = ET.tostring(rss(posts), encoding="utf-8", xml_declaration=True) + b"\n"

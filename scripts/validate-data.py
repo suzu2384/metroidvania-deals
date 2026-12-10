@@ -23,6 +23,10 @@ def main():
     assert {p.stem for p in search_dir.glob("*.json")} == set(months), "Search month mismatch"
     for month, rows in months.items():
         assert load(search_dir / f"{month}.json") == {p["id"]: generator.search_text(p) for p in rows}, month
+    badge_dir = Path("data/posts/badges")
+    assert {p.stem for p in badge_dir.glob("*.json")} == set(months), "Badge month mismatch"
+    for month, labels in generator.article_badges(months).items():
+        assert load(badge_dir / f"{month}.json") == labels, "Badge mismatch"
     for path in Path("data/price-history").glob("*.json"):
         history = load(path)
         assert history["schemaVersion"] == 1 and history["gameId"] == path.stem, path

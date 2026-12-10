@@ -1,0 +1,335 @@
+{
+  "2026-12-06-sales": {
+    "outbuddies-dx": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "axiom-verge": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "blasphemous": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "prince-of-persia-lost-crown": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "mega-man-zero-zx-legacy-collection": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "dead-cells": {
+      "Steam": {
+        "type": "new"
+      }
+    }
+  },
+  "2026-12-07-sales": {
+    "blasphemous": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "prince-of-persia-lost-crown": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "ender-lilies": {
+      "Switch": {
+        "type": "new"
+      },
+      "PS": {
+        "type": "new"
+      }
+    },
+    "castlevania-dominus-collection": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "blasphemous-2": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "laika-aged-through-blood": {
+      "Steam": {
+        "type": "new"
+      },
+      "PS": {
+        "type": "new"
+      }
+    },
+    "the-knight-witch": {
+      "Steam": {
+        "type": "new"
+      },
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "vernal-edge": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "castlevania-advance-collection": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "monster-sanctuary": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "worldless": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "awaken-astral-blade": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "souldiers": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "aeterna-noctis": {
+      "Steam": {
+        "type": "new"
+      },
+      "PS": {
+        "type": "new"
+      }
+    },
+    "la-mulana": {
+      "Steam": {
+        "type": "new"
+      },
+      "PS": {
+        "type": "new"
+      }
+    },
+    "la-mulana-2": {
+      "Steam": {
+        "type": "new"
+      },
+      "PS": {
+        "type": "new"
+      }
+    },
+    "momodora-reverie-under-the-moonlight": {
+      "Steam": {
+        "type": "new"
+      },
+      "PS": {
+        "type": "new"
+      }
+    },
+    "magical-delicacy": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "adventure-of-samsara": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "rusted-moss": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "yars-rising": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "vigil-the-longest-night": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "yohane-blaze-in-the-deepblue": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "perfect-pencil": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "grime": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "astalon": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "momodora-moonlit-farewell": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "transiruby": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "guns-of-fury": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "grim-guardians-servants-of-the-dark": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "minoria": {
+      "Steam": {
+        "type": "new"
+      }
+    }
+  },
+  "2026-12-08-sales": {
+    "steamworld-dig-2": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "steamworld-dig": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "blast-brigade": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "la-mulana-2": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "gestalt-steam-and-cinder": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "hollow-knight": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "ender-magnolia": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "never-grave": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "hollow-knight-silksong": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "queens-domain": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "silver-pines": {
+      "Steam": {
+        "type": "new"
+      }
+    }
+  },
+  "2026-12-09-sales": {
+    "ultros": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "mandragora-whispers-of-the-witch-tree": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "maseylia-echoes-of-the-past": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "pine-hearts": {
+      "Steam": {
+        "type": "new"
+      }
+    }
+  },
+  "2026-12-10-sales": {
+    "outbuddies-dx": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "the-knight-witch": {
+      "Steam": {
+        "type": "drop",
+        "amount": 31
+      }
+    },
+    "monster-sanctuary": {
+      "Steam": {
+        "type": "drop",
+        "amount": 208
+      }
+    },
+    "blast-brigade": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "yokus-island-express": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "imp-of-the-sun": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "noreya-the-gold-project": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "mega-man-zero-zx-legacy-collection": {
+      "Switch": {
+        "type": "platform"
+      }
+    }
+  }
+}
