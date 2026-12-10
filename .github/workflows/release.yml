@@ -31,6 +31,7 @@ jobs:
           node --check scripts/update-igdb-covers.mjs
           node scripts/update-igdb-covers.mjs --self-test
           python3 scripts/update-price-history.py --self-test
+          python3 scripts/generate-site-data.py
           python3 scripts/validate-data.py
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "$tag already exists; no changes made."

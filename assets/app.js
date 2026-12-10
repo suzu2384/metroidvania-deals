@@ -88,7 +88,49 @@ function renderGames(){const t=unique(games.flatMap(g=>g.tags));app.innerHTML='<
 bindFilterToggle('g');document.querySelector('#game-filters').addEventListener('submit',e=>e.preventDefault());for(const k of ['q','platform','discount','max','tag','sale']){const el=document.querySelector('#g-'+k);el.addEventListener(k==='q'?'input':'change',()=>{gameState[k]=k==='sale'?el.checked:el.value;gameRows();});}
 document.querySelector('#g-reset').onclick=()=>{Object.assign(gameState,{q:'',platform:'all',discount:'0',max:'',tag:'',sale:false});renderGames();};bindGameSort();gameRows();}
 const map=()=>'<div class="map" aria-hidden="true">'+['001111011100','011111111110','111001100111','011111111110','001110011100'].join('').split('').map((s,i)=>'<i class="'+(s==='0'?'off':i===15||i===45?'special':'')+'"></i>').join('')+'</div>';
-function blogRows(){refreshFilterToggle('b');const list=posts.filter(p=>search(blogState.q,p.title,p.summary,p.tags,p.searchText)&&(!blogState.tag||p.tags.includes(blogState.tag))).sort((a,b)=>b.date.localeCompare(a.date));document.querySelector('#post-count').textContent=list.length+' 件';document.querySelector('#post-results').innerHTML=list.length?'<div class="posts">'+list.map(p=>'<article class="post-card"><a class="post-cover" href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.tags[0]||'記事')+' / MEVA JOURNAL</a><div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>':'<div class="empty">条件に一致する記事がありません。</div>';}
+const searchMonths=new Map();
+let searchToken=0;
+function loadSearchMonth(month){
+  if(!/^\d{4}-\d{2}$/.test(month))return Promise.reject(new Error('Invalid search month'));
+  if(!searchMonths.has(month)){
+    const request=fetchJson('./data/posts/search/'+month+'.json').then(data=>{
+      if(!data||typeof data!=='object'||Array.isArray(data))throw Error('Invalid search index');
+      return data;
+    }).catch(e=>{searchMonths.delete(month);throw e;});
+    searchMonths.set(month,request);
+  }
+  return searchMonths.get(month);
+}
+async function blogRows(){
+  refreshFilterToggle('b');
+  const token=++searchToken,baseToken=baseRenderToken,target=document.querySelector('#post-results');
+  const current=()=>token===searchToken&&baseToken===baseRenderToken&&document.querySelector('#post-results')===target;
+  const q=blogState.q.trim(),tag=blogState.tag;
+  const candidates=posts.filter(p=>!tag||p.tags.includes(tag));
+  let list=candidates;
+  if(q){
+    const pending=candidates.filter(p=>!search(q,p.title,p.summary,p.tags));
+    const months=[...new Set(pending.map(p=>p.month))];
+    if(months.length){
+      document.querySelector('#post-count').textContent='検索中…';
+      target.innerHTML='<div class="empty">記事を検索中…</div>';
+      try{
+        const indexes=new Map(await Promise.all(months.map(async m=>[m,await loadSearchMonth(m)])));
+        if(!current())return;
+        for(const p of pending)if(typeof indexes.get(p.month)?.[p.id]!=='string')throw Error('Missing search entry');
+        list=candidates.filter(p=>search(q,p.title,p.summary,p.tags,indexes.get(p.month)?.[p.id]||''));
+      }catch(e){
+        if(!current())return;
+        document.querySelector('#post-count').textContent='検索失敗';
+        target.innerHTML='<div class="empty">検索データを取得できませんでした。<p><button type="button" class="secondary" id="retry-search">再試行</button></p></div>';
+        document.querySelector('#retry-search').onclick=()=>{months.forEach(m=>searchMonths.delete(m));blogRows();};
+        console.error(e);return;
+      }
+    }
+  }
+  if(!current())return;
+  list=[...list].sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id));
+  document.querySelector('#post-count').textContent=list.length+' 件';document.querySelector('#post-results').innerHTML=list.length?'<div class="posts">'+list.map(p=>'<article class="post-card"><a class="post-cover" href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.tags[0]||'記事')+' / MEVA JOURNAL</a><div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>':'<div class="empty">条件に一致する記事がありません。</div>';}
 function renderBlog(){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div>';
 bindFilterToggle('b');document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDefault());document.querySelector('#b-q').oninput=e=>{blogState.q=e.target.value;blogRows();};document.querySelector('#b-tag').onchange=e=>{blogState.tag=e.target.value;blogRows();};document.querySelector('#b-reset').onclick=()=>{Object.assign(blogState,{q:'',tag:''});renderBlog();};blogRows();}
 function gameLinks(ids){return ids.map(id=>games.find(g=>g.id===id)).filter(Boolean).map(g=>'<p><a href="#game/'+encodeURIComponent(g.id)+'">'+esc(g.title)+' →</a></p>').join('');}

@@ -1,0 +1,92 @@
+name: Build and publish validated site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: validated-site-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate and validate
+        shell: bash
+        env:
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd -- data/posts/search data/price-history
+            node --check assets/app.js
+            node --check scripts/update-igdb-covers.mjs
+            node scripts/update-igdb-covers.mjs --self-test
+            if [ -n "$IGDB_CLIENT_ID" ] && [ -n "$IGDB_CLIENT_SECRET" ]; then
+              if ! node scripts/update-igdb-covers.mjs; then
+                echo "::warning::IGDB failed; keeping existing image metadata."
+                git restore -- data/games.json
+              fi
+            else
+              echo "::warning::IGDB secrets unavailable."
+            fi
+            python3 scripts/update-price-history.py --self-test
+            python3 scripts/update-price-history.py
+            python3 scripts/generate-site-data.py
+            python3 scripts/validate-data.py
+            git add data/games.json data/posts/index.json data/posts/search/ data/price-history/ feed.xml
+            if git diff --cached --quiet; then
+              git fetch origin main
+              if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+                break
+              fi
+            else
+              git commit -m "@chatgpt" -m "索引・RSS・価格履歴・画像情報を自動更新"
+              if git push origin HEAD:main; then
+                break
+              fi
+            fi
+            if [ "$attempt" = 3 ]; then
+              echo "::error::Concurrent changes prevented a consistent build."
+              exit 1
+            fi
+          done
+          mkdir -p _site
+          cp -a index.html assets data feed.xml _site/
+          touch _site/.nojekyll
+          printf '{"commit":"%s","sourceCommit":"%s"}\n' "$(git rev-parse HEAD)" "$GITHUB_SHA" > _site/deployment.json
+      - name: Upload validated static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated site
+        id: deployment
+        uses: actions/deploy-pages@v4

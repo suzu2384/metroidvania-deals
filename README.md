@@ -2,7 +2,7 @@
 
 メトロイドヴァニア専門のゲーム紹介・セール情報・価格比較サイト。
 
-## v1.9.0 の機能
+## v1.10.0 の機能
 - ブログ一覧（最大3列、641〜800pxは2列、640px以下は1列）・記事詳細・キーワード検索・タグ絞り込み・RSS
 - コンテンツが少ないページではフッターを画面下端へ配置。長いページでは本文の後に続く通常のスクロール表示
 - ゲーム一覧・固定サイズ・4機種枠の横型カード（画面幅に応じた自動列数調整）
@@ -12,26 +12,31 @@
 - スマートフォン対応・コンテンツ優先のコンパクトなヘッダー、詳細絞り込みの折りたたみ
 
 ## 起動
-GitHub の Settings → Pages → Build and deployment → Deploy from a branch → main / (root) を指定。
+GitHub の Settings → Pages → Build and deployment → Source を **GitHub Actions** に設定する（管理者による初回設定が必要）。`Build and publish validated site` を Actions から main で手動実行して初回公開する。ブランチからの直接公開は検証前のデータも公開されるため使用しない。
 ローカルではリポジトリのルートで `python -m http.server 8000` を実行し、http://localhost:8000/ を開く。
 ビルド・外部ライブラリ・サーバー側の処理は不要です。
 
 ## データ
 - `data/games.json`: 作品ID、タイトル、タグ、紹介文、仮アイコン、ストアごとの最新確認済み価格。
 - `data/posts/YYYY-MM.json`: 月別の記事配列（本文・掲載作品・価格スナップショットを従来形式で保持）。日付を含むID（例: 2026-12-06-sales）で重複防止、1日1記事。新規記事は当月ファイルへ追加し、同日更新は同じIDを更新する。
-- `data/posts/index.json`: 全記事の軽量索引。id,date,title,tags,summary,games,checkedAt,month,searchText の順で保持。month は date の先頭7文字。searchText は body の各要素と、entries の各 title + 半角空白 + description + 半角空白 + offers の platform を半角空白連結した文字列を、順に半角空白で連結する。`scripts/validate-data.py` の index_entry が正規仕様。記事追加・更新と同じコミットで索引の該当IDを更新し、date,id の降順で並べる。初期表示は games.json と索引のみを取得し、記事詳細を開いたときに該当月だけ取得・セッション内キャッシュする。全文検索と関連記事は索引で維持する。
-- `feed.xml`: RSS。記事追加時に更新する。
+- `data/posts/index.json`: 一覧用の軽量索引（id,date,title,tags,summary,games,checkedAt,month）。初期表示時にgames.jsonとともに取得。自動生成物のため監視タスクは編集しない。
+- `data/posts/search/YYYY-MM.json`: 月別の全文検索索引（記事ID→本文・作品名・紹介・機種の検索用文字列）。キーワード検索時のみ必要な月を取得し、セッション内キャッシュする。全期間検索に対応。記事詳細は必要月の本文を取得する。
+- `feed.xml`: RSS。月別記事のタイトル・概要・タグ・確認日時から自動生成する。記事URL・GUIDは維持。
 - `data/price-history/<game-id>.json`: 作品ごとの価格履歴（schemaVersion: 1、gameId、platforms）。確認日時付きの実測価格、割引率、通常価格、会員条件、セール期間を保持する。価格や条件が同じ再確認は省略。Git履歴のgames.json・旧posts.json・月別記事を再生して差分を蓄積するため、実行の取りこぼしも次回に回復する。終了日時から推定した通常価格は実測履歴に追加しない。履歴の表示機能は未実装。
-- `scripts/update-price-history.py`: 価格履歴の生成・自己テスト。価格・記事更新時にGitHub Actions（Accumulate price history）で実行し、履歴に変更がある場合だけコミットする。外部API・AI・追加の価格調査は不要。監視タスクは履歴ファイルを取得・更新しない。
-- `scripts/validate-data.py`: 月別記事・索引・参照ID・価格履歴・RSSを検証する。旧単一ファイルは移行済みで、Git履歴にのみ残る。
+- `scripts/update-price-history.py`: 価格履歴の生成・自己テスト。GitHub Actionsで実行する。監視タスクは履歴ファイルを取得・更新しない。
+- `scripts/generate-site-data.py`: 月別記事から一覧索引・検索索引・RSSを生成する。ローカルでも `python3 scripts/generate-site-data.py` を実行可能。
+- `scripts/validate-data.py`: 月別記事・索引・参照ID・価格履歴・RSSの整合性検証。旧単一ファイルはGit履歴にのみ残る。
+
+## 日次更新と公開
+監視タスクの書き込み対象は `data/games.json` と当月の `data/posts/YYYY-MM.json` のみ。`Build and publish validated site` がmainへのpushごとに最新mainを取得し、IGDB画像・価格履歴・索引・RSSを生成、検証、変更のある生成物だけをコミットする。競合時は最新mainから再生成する。検証成功時のみ静的サイト成果物をアップロードし、後続deployジョブで公開する。GITHUB_TOKENによる生成物コミット後、同じ実行内で公開する。公開された `deployment.json` でコミットを確認できる。IGDB取得失敗は既存画像のまま続行するが、データ検証失敗時は公開しない。
 
 対象機種は Switch、PS（PS4/PS5）、Steam、Xbox（Xbox One・Series X/S）。各 offers は platform（Xbox は `Xbox`）、price（税込円）、discount（確認済みの整数%）、regular（不明なら null）、saleStart（公式等で確認できた割引開始日時、JSTのISO 8601または日付のみのYYYY-MM-DD、不明ならnullまたは省略）、saleEnd（JSTのISO 8601、不明なら null）、url（公式ストア）、checkedAt、memberOnly を持つ。未確認値を逆算や推測で補わない。saleStartにcheckedAtや記事掲載日を代用しない。日付順は開催中かつ現在の絞り込み対象のセールを使用し、全機種の場合は最新の開始日・最も近い終了日を代表値とする。日付不明・非セールは昇順・降順とも末尾に置く。開始日の取得は通常の監視時に判明した情報に限り、既存作品の開始日だけを調べる追加調査は行わない。記事の entries は掲載時点のタイトル・紹介・価格のスナップショットを保持し、最新価格に更新しても過去記事は書き換えない。
 ゲーム一覧・作品詳細では既知の終了日時を過ぎたセールをセール中・割引率の対象から外す。通常価格（regular）が確認済みなら描画時に通常価格・割引0%へ切り替え、価格の絞り込み・並び順にも反映する。通常価格が不明なら前回のセール価格を終了済みとして表示し、価格絞り込み・並び順の有効価格には含めない。元データと過去記事は保持する。終了日時が既知のセールは終了確認だけを目的とした再調査・書き換えを行わず、新セールや別途確認できた価格変更のみ更新する。価格は確認時点の値であり、リアルタイム保証はしない。未確認機種は未確認と表示する。
 
-2026-12-06朝の既存監視結果6作品を初回データとして収録。監視対象はSwitch・PS・Steam・Xboxで、2026-12-06にChatGPTの既存日次監視タスクを全割引率のサイト掲載・50%以上の新規/追加値下げのみ通知する設定へ更新。自動投稿・価格・RSS更新を同一タスクに組み込み済み（初回の定期実行による公開は未検証）。確認できた範囲のみ掲載し、全セールの網羅は保証しない。ロゴは仮素材。画像未取得の作品は代替アイコンを表示。
+2026-12-06朝の既存監視結果6作品を初回データとして収録。監視対象はSwitch・PS・Steam・Xboxで、2026-12-06にChatGPTの既存日次監視タスクを全割引率のサイト掲載・50%以上の新規/追加値下げのみ通知する設定へ更新。自動投稿・価格更新は監視タスク、RSS等の生成と公開はGitHub Actionsが担当する。確認できた範囲のみ掲載し、全セールの網羅は保証しない。ロゴは仮素材。画像未取得の作品は代替アイコンを表示。
 
 ## バージョン管理
-サイト本体のバージョンは `VERSION`（現在 1.9.0）で管理します。画面・機能・データ形式を変更した場合に更新し、`CHANGELOG.md` に日本語のリリースノートを追加します。破壊的変更はメジャー、新機能はマイナー、不具合修正はパッチ。バージョン変更時はフッター表示も更新します。
+サイト本体のバージョンは `VERSION`（現在 1.10.0）で管理します。画面・機能・データ形式を変更した場合に更新し、`CHANGELOG.md` に日本語のリリースノートを追加します。破壊的変更はメジャー、新機能はマイナー、不具合修正はパッチ。バージョン変更時はフッター表示も更新します。
 日次記事・作品情報・価格・RSSの内容更新だけでは VERSION を変更せず、リリースも作成しません。GitHub Actions は main への VERSION の変更（または手動実行）で検証し、該当タグの GitHub Release を作成します。既存リリースは上書きしません。
 タグはリポジトリのスナップショットのため、その時点のコンテンツも含まれますが、日次データはサイト本体のリリース対象外です。
 
@@ -39,6 +44,6 @@ GitHub の Settings → Pages → Build and deployment → Deploy from a branch 
 
 非商用運用を前提に、IGDB公式APIと画像CDNを使用します。Twitch開発者コンソールでConfidentialアプリを登録し、Client IDとClient SecretをリポジトリのActions Secrets `IGDB_CLIENT_ID`、`IGDB_CLIENT_SECRET` に登録してください。OAuthリダイレクトURLは `http://localhost`（IGDBでは不使用）。Twitchの二段階認証が必要です。
 
-Actionsの `Update IGDB covers` をmainで手動実行すると未取得画像を取得します。今後はgames.jsonへの通常のpushでも実行します。`igdbQuery` は任意の検索用正式タイトル、`igdbId` は取得済みのIGDB作品ID（明示的な指定にも使用可）、`igdbImageId` はカバー画像IDです。タイトルの一致する候補が一意でない場合は自動登録せず、手動でIDを確認します。`igdbDisabled: true` で取得・表示を停止できます。画像ファイルや認証情報はコミットせず、取得した画像IDだけを参照します。画像データ更新ではVERSIONを変更しません。
+Actionsの `Build and publish validated site` をmainで手動実行すると未取得画像の取得と全データ生成・検証・公開を行います。旧画像取得・価格履歴の個別ワークフローは統合済みです。`igdbQuery` は任意の検索用正式タイトル、`igdbId` は取得済みのIGDB作品ID（明示的な指定にも使用可）、`igdbImageId` はカバー画像IDです。タイトルの一致する候補が一意でない場合は自動登録せず、手動でIDを確認します。`igdbDisabled: true` で取得・表示を停止できます。画像ファイルや認証情報はコミットせず、取得した画像IDだけを参照します。画像データ更新ではVERSIONを変更しません。
 
-Actionsによるデータコミット後はPagesの再ビルドを明示的に要求します。再ビルド要求が失敗した場合は通常のpushなどで再公開してください。収益化前にはIGDBへの商用利用確認が必要です。第三者の画像権利は別途尊重し、削除要請には対象作品の画像掲載を停止して対応します。
+公開失敗時はActionsの実行結果を確認し、原因を解消して統合ワークフローをmainで再実行してください。収益化前にはIGDBへの商用利用確認が必要です。第三者の画像権利は別途尊重し、削除要請には対象作品の画像掲載を停止して対応します。
