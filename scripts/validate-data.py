@@ -33,7 +33,16 @@ def main():
         for platform, points in history["platforms"].items():
             assert platform in {"Switch", "PS", "Steam", "Xbox"}, path
             assert [p["checkedAt"] for p in points] == sorted({p["checkedAt"] for p in points}), path
-    assert ET.tostring(ET.parse("feed.xml").getroot()) == ET.tostring(generator.rss(posts)), "RSS mismatch"
+    for filename in generator.FEEDS:
+        assert ET.tostring(ET.parse(filename).getroot()) == ET.tostring(generator.rss(posts, filename)), f"RSS mismatch: {filename}"
+    manifest = load("manifest.json")
+    assert manifest["start_url"] == "./" and manifest["scope"] == "./", "Manifest scope mismatch"
+    for icon in manifest["icons"]:
+        path = Path(icon["src"])
+        assert path.is_file(), f"Missing icon: {path}"
+        data = path.read_bytes()
+        assert data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR", f"Invalid PNG: {path}"
+        assert f"{int.from_bytes(data[16:20], 'big')}x{int.from_bytes(data[20:24], 'big')}" == icon["sizes"], f"Icon size mismatch: {path}"
     assert load("data/price-record-index.json") == generator.price_record_index(), "Price record index mismatch"
     print(f"Validated {len(games)} games and {len(posts)} articles")
 

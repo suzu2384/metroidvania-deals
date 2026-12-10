@@ -106,9 +106,31 @@ def article_badges(months):
     return result
 
 
-def rss_description(p):
+FEEDS = {
+    "feed.xml": ("", None, None),
+    "feed-switch.xml": ("Switch", "Switch", None),
+    "feed-ps.xml": ("PS", "PS", None),
+    "feed-steam.xml": ("Steam", "Steam", None),
+    "feed-xbox.xml": ("Xbox", "Xbox", None),
+    "feed-50.xml": ("50%以上", None, 50),
+    "feed-75.xml": ("75%以上", None, 75),
+}
+
+
+def feed_entries(p, platform=None, minimum=None):
+    entries = []
+    for entry in p.get("entries", []):
+        offers = [o for o in entry.get("offers", [])
+                  if (platform is None or o.get("platform") == platform)
+                  and (minimum is None or (type(o.get("discount")) is int and o["discount"] >= minimum))]
+        if offers:
+            entries.append({**entry, "offers": offers})
+    return entries
+
+
+def rss_description(p, entries=None, label=""):
     rows = []
-    for e in p.get("entries", []):
+    for e in p.get("entries", []) if entries is None else entries:
         offers = []
         for o in e.get("offers", []):
             if type(o.get("price")) is not int:
@@ -119,27 +141,34 @@ def rss_description(p):
             offers.append(f"{o['platform']}{off} {o['price']:,}円{member}")
         if offers:
             rows.append(e["title"] + "：" + " ／ ".join(offers))
-    return "\n".join([p["summary"], *rows])
+    intro = p["summary"] if not label else f"{p['date']}掲載時点の{label}該当作品。現在価格は公式ストアでご確認ください。"
+    return "\n".join([intro, *rows])
 
 
-def rss(posts):
+def rss(posts, filename="feed.xml"):
+    label, platform, minimum = FEEDS[filename]
     root = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(root, "channel")
-    for key, value in (("title", "メヴァディール"), ("link", BASE),
-                       ("description", "メトロイドヴァニア専門のゲーム情報"), ("language", "ja")):
+    suffix = " | " + label if label else ""
+    for key, value in (("title", "メヴァディール" + suffix), ("link", BASE),
+                       ("description", "メトロイドヴァニア専門のゲーム情報" + suffix), ("language", "ja")):
         ET.SubElement(channel, key).text = value
-    ET.SubElement(channel, f"{{{ATOM}}}link", {"href": BASE + "feed.xml", "rel": "self", "type": "application/rss+xml"})
+    ET.SubElement(channel, f"{{{ATOM}}}link", {"href": BASE + filename, "rel": "self", "type": "application/rss+xml"})
     for p in posts:
+        entries = feed_entries(p, platform, minimum) if label else None
+        if label and not entries:
+            continue
         item = ET.SubElement(channel, "item")
         url = BASE + "#post/" + p["id"]
-        ET.SubElement(item, "title").text = p["title"]
+        title = p["title"] if not label else f"{p['date']} {label}の掲載セール {len(entries)}作品"
+        ET.SubElement(item, "title").text = title
         ET.SubElement(item, "link").text = url
         ET.SubElement(item, "guid", {"isPermaLink": "true"}).text = url
         dt = datetime.fromisoformat((p.get("checkedAt") or p["date"] + "T07:00:00+09:00").replace("Z", "+00:00"))
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=JST)
         ET.SubElement(item, "pubDate").text = format_datetime(dt.astimezone(timezone.utc), usegmt=True)
-        ET.SubElement(item, "description").text = rss_description(p)
+        ET.SubElement(item, "description").text = rss_description(p, entries, label)
         for tag in p["tags"]:
             ET.SubElement(item, "category").text = tag
     return root
@@ -191,10 +220,11 @@ def main():
     for path in BADGE_DIR.glob("*.json"):
         if re.fullmatch(r"\d{4}-\d{2}", path.stem) and path.stem not in months:
             path.unlink()
-    content = ET.tostring(rss(posts), encoding="utf-8", xml_declaration=True) + b"\n"
-    path = Path("feed.xml")
-    if not path.exists() or path.read_bytes() != content:
-        path.write_bytes(content)
+    for filename in FEEDS:
+        content = ET.tostring(rss(posts, filename), encoding="utf-8", xml_declaration=True) + b"\n"
+        path = Path(filename)
+        if not path.exists() or path.read_bytes() != content:
+            path.write_bytes(content)
     print(f"Generated indexes and RSS for {len(posts)} articles in {len(months)} months")
 
 

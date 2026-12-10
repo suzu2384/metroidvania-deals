@@ -8,7 +8,8 @@ on:
       - 'assets/**'
       - 'scripts/**'
       - index.html
-      - feed.xml
+      - 'feed*.xml'
+      - manifest.json
       - VERSION
       - robots.txt
       - sitemap.xml
@@ -64,7 +65,7 @@ jobs:
             python3 scripts/update-price-history.py
             python3 scripts/generate-site-data.py
             python3 scripts/validate-data.py
-            git add data/price-record-index.json data/games.json data/posts/index.json data/posts/search/ data/posts/badges/ data/price-history/ feed.xml
+            git add data/price-record-index.json data/games.json data/posts/index.json data/posts/search/ data/posts/badges/ data/price-history/ feed*.xml
             if git diff --cached --quiet; then
               git fetch origin main
               if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
@@ -82,7 +83,7 @@ jobs:
             fi
           done
           mkdir -p _site
-          cp -a index.html assets data feed.xml robots.txt sitemap.xml _site/
+          cp -a index.html assets data feed*.xml robots.txt sitemap.xml manifest.json _site/
           touch _site/.nojekyll
           printf '{"commit":"%s","sourceCommit":"%s"}\n' "$(git rev-parse HEAD)" "$GITHUB_SHA" > _site/deployment.json
       - name: Upload validated static site
