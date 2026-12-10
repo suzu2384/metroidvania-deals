@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://suzu2384.github.io/metroidvania-deals/sitemap.xml

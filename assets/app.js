@@ -146,6 +146,24 @@ async function blogRows(restore=false){
 }
 function renderBlog(restore=false){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div>';
 bindFilterToggle('b');document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDefault());document.querySelector('#b-q').oninput=e=>{blogState.q=e.target.value;blogLimit=12;blogScroll=0;blogRows();};document.querySelector('#b-tag').onchange=e=>{blogState.tag=e.target.value;blogLimit=12;blogScroll=0;blogRows();};document.querySelector('#b-reset').onclick=()=>{Object.assign(blogState,{q:'',tag:''});blogLimit=12;blogScroll=0;renderBlog();};blogRows(restore);}
+function shareBar(title,hash){
+  const url=new URL(hash,location.href).href;
+  const x='https://twitter.com/intent/tweet?text='+encodeURIComponent(title+' | メヴァディール')+'&url='+encodeURIComponent(url);
+  const line='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url);
+  return '<div class="share-bar" data-share-title="'+esc(title)+'" data-share-url="'+esc(url)+'"><a href="'+esc(x)+'" target="_blank" rel="noopener noreferrer">Xで共有</a><a href="'+esc(line)+'" target="_blank" rel="noopener noreferrer">LINE</a><button type="button" data-share="copy">URLコピー</button>'+(typeof navigator.share==='function'?'<button type="button" data-share="native">共有</button>':'')+'<span class="share-status" role="status"></span></div>';
+}
+document.addEventListener('click',async e=>{
+  const button=e.target.closest?.('button[data-share]');
+  if(!button)return;
+  const bar=button.closest('.share-bar'),url=bar.dataset.shareUrl,title=bar.dataset.shareTitle,status=bar.querySelector('.share-status');
+  if(button.dataset.share==='native'){
+    try{await navigator.share({title,text:title,url});}
+    catch(err){if(err.name!=='AbortError')status.textContent='共有できませんでした。URLコピーをお試しください。';}
+  }else{
+    try{await navigator.clipboard.writeText(url);status.textContent='コピーしました';}
+    catch{window.prompt('リンクをコピーしてください',url);}
+  }
+});
 function gameLinks(ids){return ids.map(id=>games.find(g=>g.id===id)).filter(Boolean).map(g=>'<p><a href="#game/'+encodeURIComponent(g.id)+'">'+esc(g.title)+' →</a></p>').join('');}
 function loadBadgeMonth(month){
   if(!/^\d{4}-\d{2}$/.test(month))return Promise.reject(Error('Invalid badge month'));
@@ -167,7 +185,7 @@ async function renderPost(id,token){
   catch(e){if(token!==baseRenderToken)return;app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><div class="empty">記事を読み込めませんでした。<p><button type="button" id="retry-post" class="secondary">再試行</button></p></div>';document.querySelector('#retry-post').onclick=()=>renderPost(id,token);console.error(e);return;}
   if(token!==baseRenderToken)return;
   if(!p)return missing('blog');
-  app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p,badges):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
+  app.innerHTML='<a class="back" href="#blog">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+shareBar(p.title,'#post/'+encodeURIComponent(p.id))+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?'<h2>今回の掲載作品（'+p.entries.length+'作品）</h2>'+saleEntries(p,badges):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';}
 function detailOffer(g,p){
   const o=offer(g,p);
   if(!o)return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount"><span class="unknown">未確認</span></div><span class="detail-meta"></span></div>';
@@ -182,7 +200,7 @@ function detailOffer(g,p){
   const link=storeLink(o).replace('class="store-link"','class="store-link detail-store" aria-label="'+esc(p)+'の公式ストアを開く"').replace('公式ストア ↗','ストア ↗');
   return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'</div>';
 }
-function gameDetail(g){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function gameDetail(g){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
 const gameDialog=document.querySelector('#game-dialog');
 const dialogBody=document.querySelector('#game-dialog-body');

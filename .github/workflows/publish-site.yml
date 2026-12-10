@@ -82,7 +82,7 @@ jobs:
             fi
           done
           mkdir -p _site
-          cp -a index.html assets data feed.xml _site/
+          cp -a index.html assets data feed.xml robots.txt sitemap.xml _site/
           touch _site/.nojekyll
           printf '{"commit":"%s","sourceCommit":"%s"}\n' "$(git rev-parse HEAD)" "$GITHUB_SHA" > _site/deployment.json
       - name: Upload validated static site
