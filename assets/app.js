@@ -6,6 +6,7 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const pct=o=>Number.isFinite(o.discount)?o.discount:o.regular>0?Math.max(0,Math.round((o.regular-o.price)*100/o.regular)):0;
 const expired=o=>Boolean(o.saleEnd&&Number.isFinite(Date.parse(o.saleEnd))&&Date.now()>=Date.parse(o.saleEnd));
 const active=o=>pct(o)>0&&!expired(o);
+const heat=o=>pct(o)>=90?'heat-90':pct(o)>=75?'heat-75':pct(o)>=50?'heat-50':'heat-10';
 const jpTime=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(s)):'不明';
 const storeLink=o=>typeof o.url==='string'&&/^https:\/\/(store-jp\.nintendo\.com|store\.steampowered\.com|store\.playstation\.com|(?:www\.)?xbox\.com|(?:www\.)?microsoft\.com)\//.test(o.url)?'<a class="store-link" href="'+esc(o.url)+'" target="_blank" rel="noopener noreferrer">公式ストア ↗</a>':'';
 const gameState={q:'',platform:'all',discount:'0',max:'',tags:[],tagMode:'and',sale:false,sort:'discount',direction:'desc'};
@@ -39,7 +40,7 @@ const select=(id,label,items,value)=>'<div class="field"><label for="'+id+'">'+l
 const input=(id,value,placeholder)=>'<div class="field search"><label for="'+id+'">キーワード</label><input id="'+id+'" type="search" value="'+esc(value)+'" placeholder="'+placeholder+'"></div>';
 const thumb=g=>{const id=g.igdbImageId;const image=!g.igdbDisabled&&typeof id==='string'&&/^[a-zA-Z0-9_-]+$/.test(id)?'<img class="thumb-image" src="https://images.igdb.com/igdb/image/upload/t_cover_big/'+esc(id)+'.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'';return '<div class="thumb" style="--thumb:'+esc(/^#[0-9a-f]{6}$/i.test(g.color)?g.color:'#578a89')+'" aria-hidden="true"><span class="thumb-symbol">'+esc(g.symbol||'◇')+'</span>'+image+'</div>';};
 app.addEventListener('error',e=>{if(e.target.matches?.('.thumb-image'))e.target.remove();},true);
-const price=(o,snapshot=false)=>{if(!o)return '<span class="unknown">未確認</span>';const ended=expired(o);return '<span class="price '+(active(o)?'sale':'')+'">'+money(o.price)+'</span>'+ (pct(o)>0?' <span class="discount">−'+pct(o)+'%</span>':'')+(ended?'<span class="regular">'+(snapshot?'終了日時経過':'終了日時経過・前回価格')+'</span>':'')+(o.regular!=null&&pct(o)>0?'<span class="regular">通常 '+money(o.regular)+'</span>':'')+(o.saleEnd?'<span class="regular">〜 '+esc(jpTime(o.saleEnd))+'</span>':'')+(o.memberOnly?'<span class="regular">会員限定</span>':'')+storeLink(o);};
+const price=(o,snapshot=false)=>{if(!o)return '<span class="unknown">未確認</span>';const ended=expired(o);return '<span class="price '+(active(o)?'sale':'')+'">'+money(o.price)+'</span>'+ (pct(o)>0?' <span class="discount '+heat(o)+'">−'+pct(o)+'%</span>':'')+(ended?'<span class="regular">'+(snapshot?'終了日時経過':'終了日時経過・前回価格')+'</span>':'')+(o.regular!=null&&pct(o)>0?'<span class="regular">通常 '+money(o.regular)+'</span>':'')+(o.saleEnd?'<span class="regular">〜 '+esc(jpTime(o.saleEnd))+'</span>':'')+(o.memberOnly?'<span class="regular">会員限定</span>':'')+storeLink(o);};
 // 表示時だけ終了済みセールを登録済み通常価格に戻す。元データ・記事スナップショットは変更しない。
 const currentOffer=(o,now=Date.now())=>o&&o.saleEnd&&Number.isFinite(Date.parse(o.saleEnd))&&now>=Date.parse(o.saleEnd)&&pct(o)>0&&Number.isFinite(o.regular)&&o.regular>0
   ?{...o,price:o.regular,discount:0,saleEnd:null,memberOnly:false,restoredRegular:true}:o;
@@ -87,7 +88,28 @@ function urgentEnd(o,now=Date.now()){
   const day=t=>Math.floor((t+9*3600000)/86400000);
   return day(end)===day(now)?'本日終了':day(end)===day(now)+1?'明日終了':'48h以内';
 }
-function cardOffer(g,p){const o=offer(g,p);const ended=o&&expired(o);const urgent=urgentEnd(o);const status=o?(ended?'終了':active(o)?urgent||'−'+pct(o)+'%':''):'';const hint=o?(o.restoredRegular?'登録済み通常価格（終了日時経過）：':ended?'終了日時経過・前回価格：':'確認価格：')+money(o.price)+(o.saleEnd?' ／ 終了 '+jpTime(o.saleEnd):'')+(o.memberOnly?' ／ 会員限定':''):'価格未確認';return '<div class="card-offer" title="'+esc(hint)+'"><span class="card-platform">'+esc(p)+'</span><span class="card-price '+(!o?'unknown':active(o)?'sale':'')+'">'+(o?money(o.price):'未確認')+'</span><span class="card-status '+(urgent?'card-urgent':o&&active(o)?'card-discount':'')+(o?.memberOnly?' card-member':'')+'">'+esc(status)+(o?.memberOnly?'<small>会員</small>':'')+'</span></div>';}
+// Compare confirmed public prices across all platforms. Membership prices have a separate minimum.
+function cheapestPlatforms(g){
+  const candidates=platforms.map(p=>offer(g,p)).filter(o=>o&&!expired(o)&&Number.isFinite(o.price)&&o.price>=0);
+  const result=new Set();
+  for(const member of [false,true]){
+    const group=candidates.filter(o=>o.memberOnly===member);
+    if(!group.length)continue;
+    // Show public minimum first; only mark membership minimum when no public offer is known.
+    if(member&&candidates.some(o=>o.memberOnly===false))continue;
+    const min=Math.min(...group.map(o=>o.price));
+    for(const o of group)if(o.price===min)result.add(o.platform);
+  }
+  return result;
+}
+function cardOffer(g,p,best=cheapestPlatforms(g)){
+  const o=offer(g,p),ended=o&&expired(o),urgent=urgentEnd(o),lowest=best.has(p);
+  const status=o?(ended?'終了':active(o)?urgent||'−'+pct(o)+'%':''):'';
+  const hint=o?(lowest?(o.memberOnly?'確認済み会員限定価格の最安：':'確認済み一般価格の最安：'):'')+(o.restoredRegular?'登録済み通常価格（終了日時経過）：':ended?'終了日時経過・前回価格：':'確認価格：')+money(o.price)+(active(o)?' ／ −'+pct(o)+'%':'')+(o.saleEnd?' ／ 終了 '+jpTime(o.saleEnd):'')+(o.memberOnly?' ／ 会員限定':''):'価格未確認';
+  const rowClass=['card-offer',lowest?'card-lowest':'',!o||ended?'card-inactive':'',urgent?'card-ending':''].filter(Boolean).join(' ');
+  const statusClass=['card-status',urgent?'card-urgent':o&&active(o)?'card-discount '+heat(o):'',o?.memberOnly?'card-member':''].filter(Boolean).join(' ');
+  return '<div class="'+rowClass+'" title="'+esc(hint)+'"><span class="card-platform">'+esc(p)+'</span><span class="card-price '+(!o?'unknown':active(o)?'sale':'')+'">'+(o?money(o.price):'未確認')+'</span><span class="'+statusClass+'">'+esc(status)+(o?.memberOnly?'<small>会員</small>':'')+'</span></div>';
+}
 function gameRows(){refreshFilterToggle('g');const filtered=filterGames();document.querySelector('#game-count').textContent=filtered.length+' / '+games.length+' 作品';const list=document.querySelector('#game-results');if(!filtered.length){list.innerHTML='<div class="empty">条件に一致するゲームがありません。</div>';return;}
 list.innerHTML='<div class="game-grid">'+filtered.map(g=>'<article class="game-card"><a href="#game/'+encodeURIComponent(g.id)+'" aria-label="'+esc(g.title)+'">'+thumb(g)+'</a><div class="card-body"><h3><a href="#game/'+encodeURIComponent(g.id)+'" title="'+esc(g.title)+'">'+esc(g.title)+'</a></h3><div class="card-prices">'+platforms.map(p=>cardOffer(g,p)).join('')+'</div></div></article>').join('')+'</div>';
 }
@@ -203,7 +225,7 @@ function detailOffer(g,p){
   if(!o)return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount"><span class="unknown">未確認</span></div><span class="detail-meta"></span></div>';
   const ended=expired(o),discount=pct(o),isSale=active(o);
   const value='<span class="detail-price'+(isSale?' sale':'')+'">'+money(o.price)+'</span>';
-  const state=ended?'<span class="detail-ended">終了・前回価格</span>':isSale?'<span class="detail-discount">−'+discount+'%</span>':'';
+  const state=ended?'<span class="detail-ended">終了・前回価格</span>':isSale?'<span class="detail-discount '+heat(o)+'">−'+discount+'%</span>':'';
   const member=o.memberOnly?'<span class="detail-member" title="会員限定価格">会員</span>':'';
   const time=o.saleEnd&&Number.isFinite(Date.parse(o.saleEnd))?jpTime(o.saleEnd):'';
   const shortTime=time.replace(/^\d{4}\//,'');
