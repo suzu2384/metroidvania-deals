@@ -306,4 +306,22 @@ function route(){
   hideGameDialog();renderBase(baseRoute(hash));
 }
 async function init(){try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
+function initTheme(){
+  const select=document.querySelector('#theme-select');
+  if(!select)return;
+  const root=document.documentElement,query=matchMedia('(prefers-color-scheme: dark)');
+  const apply=()=>{
+    const mode=select.value;
+    if(mode==='auto')delete root.dataset.theme;else root.dataset.theme=mode;
+    const dark=mode==='dark'||(mode==='auto'&&query.matches);
+    document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{
+      if(mode==='auto'){m.content=m.media.includes('dark')?'#0e1a19':'#087f78';}
+      else m.content=dark?'#0e1a19':'#087f78';
+    });
+  };
+  select.value=root.dataset.theme==='dark'||root.dataset.theme==='light'?root.dataset.theme:'auto';
+  select.addEventListener('change',()=>{try{localStorage.setItem('meva-theme',select.value);}catch(e){}apply();});
+  query.addEventListener?.('change',apply);apply();
+}
+initTheme();
 init();
