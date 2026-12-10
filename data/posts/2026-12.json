@@ -1,5 +1,101 @@
 [
   {
+    "id": "2026-12-11-sales",
+    "date": "2026-12-11",
+    "title": "【12月11日】シャドウラビリンス60%OFF・Touhou Luna Nights50%OFFなど4作品",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam"
+    ],
+    "summary": "Steam版シャドウラビリンスは1,584円、Switch版Touhou Luna Nightsは920円。ブレードキメラ30%OFF、GIGASWORD20%OFFも掲載。",
+    "body": [
+      "2026年12月11日に確認した、記事未掲載の開催中セール4作品です。掲載日はセール開始日とは限りません。",
+      "価格は税込・会員加入不要のゲーム本編価格です。Steamは日本向け公式APIと購入ページを照合。終了日は表示されていますが、時刻・タイムゾーンを確定できないため終了日時は未確認としています。",
+      "Switchの2作品は任天堂公式価格データで12月10日3時開始、2027年1月5日2時59分59秒終了（日本時間）を確認し、開始・終了日時を記録しました。",
+      "Steamのメトロイドヴァニア分類のセール50件と、Switch・PS・Xboxの検索候補を調査しました。PS・Xboxでは今回確認した候補に新規掲載対象はありませんでした。全ストアの完全網羅ではありません。"
+    ],
+    "games": [
+      "shadow-labyrinth",
+      "gigasword",
+      "touhou-luna-nights",
+      "blade-chimera"
+    ],
+    "entries": [
+      {
+        "gameId": "shadow-labyrinth",
+        "title": "シャドウラビリンス",
+        "description": "パックマンの要素を取り入れた異世界探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1584,
+            "discount": 60,
+            "regular": 3960,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1859430/?cc=jp",
+            "checkedAt": "2026-12-11T06:55:15+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "gigasword",
+        "title": "GIGASWORD",
+        "description": "大剣の重さを謎解きに利用し、グラップリングフックなどの能力で塔を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1360,
+            "discount": 20,
+            "regular": 1700,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1885930/?cc=jp",
+            "checkedAt": "2026-12-11T06:55:15+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "touhou-luna-nights",
+        "title": "Touhou Luna Nights",
+        "description": "時間操作と新たな能力を使い、ルナナイツの世界を探索する2Dアクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 920,
+            "discount": 50,
+            "regular": 1840,
+            "saleStart": "2026-12-10T03:00:00+09:00",
+            "saleEnd": "2027-01-05T02:59:59+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000034660",
+            "checkedAt": "2026-12-11T06:55:15+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blade-chimera",
+        "title": "Blade Chimera - ブレードキメラ -",
+        "description": "魔剣で物体を復元し、二段ジャンプなどのスキルを獲得してオオサカの探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1309,
+            "discount": 30,
+            "regular": 1870,
+            "saleStart": "2026-12-10T03:00:00+09:00",
+            "saleEnd": "2027-01-05T02:59:59+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000072398",
+            "checkedAt": "2026-12-11T06:55:15+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-11T06:55:15+09:00"
+  },
+  {
     "id": "2026-12-10-sales",
     "date": "2026-12-10",
     "title": "【12月10日】新規掲載・追加値下げ8作品、最大90%OFF",

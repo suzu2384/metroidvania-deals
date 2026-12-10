@@ -825,7 +825,18 @@
     "description": "パックマンの要素を取り入れた異世界探索アクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1584,
+        "discount": 60,
+        "regular": 3960,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1859430/?cc=jp",
+        "checkedAt": "2026-12-11T06:55:15+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Shadow Labyrinth"
   },
   {
@@ -2422,5 +2433,79 @@
     ],
     "igdbId": 211738,
     "igdbImageId": "co6x2z"
+  },
+  {
+    "id": "gigasword",
+    "title": "GIGASWORD",
+    "description": "大剣の重さを謎解きに利用し、グラップリングフックなどの能力で塔を探索する。",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "color": "#547d91",
+    "symbol": "剣",
+    "igdbQuery": "Gigasword",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1360,
+        "discount": 20,
+        "regular": 1700,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1885930/?cc=jp",
+        "checkedAt": "2026-12-11T06:55:15+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "touhou-luna-nights",
+    "title": "Touhou Luna Nights",
+    "description": "時間操作と新たな能力を使い、ルナナイツの世界を探索する2Dアクション。",
+    "tags": [
+      "探索重視",
+      "ドット絵"
+    ],
+    "color": "#547d91",
+    "symbol": "時",
+    "igdbQuery": "Touhou Luna Nights",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 920,
+        "discount": 50,
+        "regular": 1840,
+        "saleStart": "2026-12-10T03:00:00+09:00",
+        "saleEnd": "2027-01-05T02:59:59+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000034660",
+        "checkedAt": "2026-12-11T06:55:15+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "blade-chimera",
+    "title": "Blade Chimera - ブレードキメラ -",
+    "description": "魔剣で物体を復元し、二段ジャンプなどのスキルを獲得してオオサカの探索範囲を広げる。",
+    "tags": [
+      "探索重視",
+      "ドット絵"
+    ],
+    "color": "#547d91",
+    "symbol": "剣",
+    "igdbQuery": "Blade Chimera",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 1309,
+        "discount": 30,
+        "regular": 1870,
+        "saleStart": "2026-12-10T03:00:00+09:00",
+        "saleEnd": "2027-01-05T02:59:59+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000072398",
+        "checkedAt": "2026-12-11T06:55:15+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]
