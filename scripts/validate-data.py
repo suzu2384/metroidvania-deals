@@ -34,6 +34,7 @@ def main():
             assert platform in {"Switch", "PS", "Steam", "Xbox"}, path
             assert [p["checkedAt"] for p in points] == sorted({p["checkedAt"] for p in points}), path
     assert ET.tostring(ET.parse("feed.xml").getroot()) == ET.tostring(generator.rss(posts)), "RSS mismatch"
+    assert load("data/price-record-index.json") == generator.price_record_index(), "Price record index mismatch"
     print(f"Validated {len(games)} games and {len(posts)} articles")
 
 

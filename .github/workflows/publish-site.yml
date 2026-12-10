@@ -64,7 +64,7 @@ jobs:
             python3 scripts/update-price-history.py
             python3 scripts/generate-site-data.py
             python3 scripts/validate-data.py
-            git add data/games.json data/posts/index.json data/posts/search/ data/posts/badges/ data/price-history/ feed.xml
+            git add data/price-record-index.json data/games.json data/posts/index.json data/posts/search/ data/posts/badges/ data/price-history/ feed.xml
             if git diff --cached --quiet; then
               git fetch origin main
               if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then

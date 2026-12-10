@@ -152,7 +152,32 @@ def write_json(path, value):
         path.write_text(content, encoding="utf-8")
 
 
+def price_record_index():
+    games = read_json(Path("data/games.json"))
+    result = {}
+    for g in games:
+        path = Path("data/price-history") / (g["id"] + ".json")
+        if not path.is_file():
+            continue
+        history = read_json(path).get("platforms", {})
+        records = []
+        for o in g.get("offers", []):
+            if type(o.get("memberOnly")) is not bool or type(o.get("price")) is not int or not o.get("checkedAt"):
+                continue
+            try:
+                at = datetime.fromisoformat(o["checkedAt"])
+                past = [p["price"] for p in history.get(o["platform"], []) if p.get("memberOnly") is o["memberOnly"] and type(p.get("price")) is int and datetime.fromisoformat(p["checkedAt"]) < at]
+            except (ValueError, TypeError, KeyError):
+                continue
+            if past and o["price"] < min(past):
+                records.append(o["platform"])
+        if records:
+            result[g["id"]] = records
+    return result
+
+
 def main():
+    write_json(Path("data/price-record-index.json"), price_record_index())
     months = monthly_posts()
     posts = ordered_posts(months)
     write_json(POST_DIR / "index.json", [index_entry(p) for p in posts])
