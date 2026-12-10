@@ -13,14 +13,40 @@ const gameState={q:'',platform:'all',discount:'0',max:'',tags:[],tagMode:'and',s
 const blogState={q:'',tag:''};
 let gameFiltersOpen=false,blogFiltersOpen=false;
 const filterToggle=(prefix,open)=>'<button type="button" class="filter-toggle" id="'+prefix+'-toggle" aria-controls="'+prefix+'-options" aria-expanded="'+open+'">絞り込み</button>';
+function selectedConditions(prefix){
+  if(prefix==='b')return blogState.tag?[blogState.tag]:[];
+  const s=gameState;
+  return [s.platform!=='all'?s.platform:'',s.discount!=='0'?s.discount+'%以上':'',s.max!==''?money(Number(s.max))+'以下':'',s.sale?'セール中のみ':'',...s.tags.map((t,i)=>i===0&&s.tags.length>1?(s.tagMode==='and'?'AND: ':'OR: ')+t:t)].filter(Boolean);
+}
 function refreshFilterToggle(prefix){
-  const count=prefix==='g'?Number(gameState.platform!=='all')+Number(gameState.discount!=='0')+Number(gameState.max!=='')+gameState.tags.length+Number(gameState.sale):Number(blogState.tag!=='');
+  const conditions=selectedConditions(prefix),count=conditions.length;
   const button=document.querySelector('#'+prefix+'-toggle');
   if(button){button.textContent='絞り込み'+(count?' ('+count+')':'');button.classList.toggle('has-filters',count>0);}
+  const summary=document.querySelector('#'+prefix+'-conditions');
+  if(summary){
+    summary.hidden=!count||(prefix==='g'?gameFiltersOpen:blogFiltersOpen);
+    summary.innerHTML=conditions.map(t=>'<span class="tag">'+esc(t)+'</span>').join('');
+    summary.title=conditions.join(' ／ ');
+  }
 }
 function bindFilterToggle(prefix){
   const button=document.querySelector('#'+prefix+'-toggle'),panel=document.querySelector('#'+prefix+'-options');
-  button.addEventListener('click',()=>{const open=panel.hidden;panel.hidden=!open;button.setAttribute('aria-expanded',String(open));if(prefix==='g')gameFiltersOpen=open;else blogFiltersOpen=open;});
+  const form=panel.closest('form'),top=form.querySelector('.filter-top');
+  const sticky=document.createElement('div');sticky.className='sticky-search';
+  const summary=document.createElement('div');summary.id=prefix+'-conditions';summary.className='selected-conditions';summary.hidden=true;summary.setAttribute('aria-label','選択中の絞り込み条件');
+  form.before(sticky);sticky.append(top,summary);
+  top.querySelector('input').setAttribute('form',form.id);
+  button.addEventListener('click',()=>{
+    const open=panel.hidden;panel.hidden=!open;button.setAttribute('aria-expanded',String(open));
+    if(prefix==='g')gameFiltersOpen=open;else blogFiltersOpen=open;
+    refreshFilterToggle(prefix);
+    if(open){
+      const rect=panel.getBoundingClientRect(),height=sticky.getBoundingClientRect().height;
+      if(rect.top<height||rect.top>window.innerHeight-height){
+        window.scrollTo({top:Math.max(0,window.scrollY+rect.top-height-8),behavior:'instant'});
+      }
+    }
+  });
   refreshFilterToggle(prefix);
 }
 let games=[],posts=[];
@@ -305,7 +331,12 @@ function route(){
   }
   hideGameDialog();renderBase(baseRoute(hash));
 }
-async function init(){try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
+function initialSkeleton(){
+  const isGame=location.hash.startsWith('#game');
+  const cards=Array.from({length:isGame?4:3},()=>isGame?'<div class="game-card skeleton-card"><span class="skeleton-cover"></span><div class="skeleton-copy"><i></i><i></i><i></i><i></i><i></i></div></div>':'<div class="post-card skeleton-card"><span class="skeleton-banner"></span><div class="skeleton-copy"><i></i><i></i><i></i></div></div>').join('');
+  app.innerHTML='<p class="sr-only" role="status">読み込み中…</p><div class="skeleton-heading" aria-hidden="true"></div><div class="skeleton-search" aria-hidden="true"></div><div class="'+(isGame?'game-grid':'posts')+'" aria-hidden="true">'+cards+'</div>';
+}
+async function init(){initialSkeleton();try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
 function initTheme(){
   const select=document.querySelector('#theme-select');
   if(!select)return;
