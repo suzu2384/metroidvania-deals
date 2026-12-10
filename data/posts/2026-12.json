@@ -2,24 +2,26 @@
   {
     "id": "2026-12-11-sales",
     "date": "2026-12-11",
-    "title": "【12月11日】シャドウラビリンス60%OFF・Touhou Luna Nights50%OFFなど4作品",
+    "title": "【12月11日】Blasphemous75%OFF・シャドウラビリンス60%OFFなど5作品",
     "tags": [
       "セール情報",
       "Switch",
-      "Steam"
+      "Steam",
+      "PS"
     ],
-    "summary": "Steam版シャドウラビリンスは1,584円、Switch版Touhou Luna Nightsは920円。ブレードキメラ30%OFF、GIGASWORD20%OFFも掲載。",
+    "summary": "PS4版Blasphemousは687円、Steam版シャドウラビリンスは1,584円、Switch版Touhou Luna Nightsは920円。30%OFF・20%OFFの作品も掲載。",
     "body": [
-      "2026年12月11日に確認した、記事未掲載の開催中セール4作品です。掲載日はセール開始日とは限りません。",
+      "2026年12月11日に確認した、記事未掲載の開催中セール5作品です。掲載日はセール開始日とは限りません。",
       "価格は税込・会員加入不要のゲーム本編価格です。Steamは日本向け公式APIと購入ページを照合。終了日は表示されていますが、時刻・タイムゾーンを確定できないため終了日時は未確認としています。",
       "Switchの2作品は任天堂公式価格データで12月10日3時開始、2027年1月5日2時59分59秒終了（日本時間）を確認し、開始・終了日時を記録しました。",
-      "Steamのメトロイドヴァニア分類のセール50件と、Switch・PS・Xboxの検索候補を調査しました。PS・Xboxでは今回確認した候補に新規掲載対象はありませんでした。全ストアの完全網羅ではありません。"
+      "Steamのメトロイドヴァニア分類のセール50件と、Switch・PS・Xboxの検索候補を調査しました。追加確認でPS4版Blasphemousの75%OFF・687円を掲載。終了は12月21日23時59分（日本時間）です。Xboxでは今回確認した候補に新規掲載対象はありませんでした。全ストアの完全網羅ではありません。"
     ],
     "games": [
       "shadow-labyrinth",
       "gigasword",
       "touhou-luna-nights",
-      "blade-chimera"
+      "blade-chimera",
+      "blasphemous"
     ],
     "entries": [
       {
@@ -91,9 +93,26 @@
             "memberOnly": false
           }
         ]
+      },
+      {
+        "gameId": "blasphemous",
+        "title": "Blasphemous",
+        "description": "不気味な宗教世界を巡り、遺物や能力で探索範囲を広げる高難度アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 687,
+            "discount": 75,
+            "regular": 2750,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP4875-CUSA17502_00-BLASPHEMOUS00000",
+            "checkedAt": "2026-12-11T07:01:04+09:00",
+            "memberOnly": false
+          }
+        ]
       }
     ],
-    "checkedAt": "2026-12-11T06:55:15+09:00"
+    "checkedAt": "2026-12-11T07:01:04+09:00"
   },
   {
     "id": "2026-12-10-sales",

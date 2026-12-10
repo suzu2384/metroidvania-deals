@@ -93,6 +93,16 @@
         "url": "https://store-jp.nintendo.com/item/software/D70010000023532",
         "checkedAt": "2026-12-09T07:24:14+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 687,
+        "discount": 75,
+        "regular": 2750,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP4875-CUSA17502_00-BLASPHEMOUS00000",
+        "checkedAt": "2026-12-11T07:01:04+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Blasphemous",
