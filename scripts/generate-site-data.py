@@ -41,9 +41,20 @@ def ordered_posts(months):
     return sorted((p for rows in months.values() for p in rows), key=lambda p: (p["date"], p["id"]), reverse=True)
 
 
+def cover_game_ids(p):
+    # Rank by the maximum documented discount in this article, not current prices.
+    scores = {}
+    for entry in p.get("entries", []):
+        gid = entry["gameId"]
+        best = max((o["discount"] for o in entry.get("offers", [])
+                    if type(o.get("discount")) is int), default=-1)
+        scores[gid] = max(scores.get(gid, -1), best)
+    return sorted(scores, key=lambda gid: (-scores[gid], gid))[:3]
+
+
 def index_entry(p):
     return {**{k: p[k] for k in ("id", "date", "title", "tags", "summary", "games")},
-            "checkedAt": p.get("checkedAt"), "month": p["date"][:7]}
+            "checkedAt": p.get("checkedAt"), "month": p["date"][:7], "coverGameIds": cover_game_ids(p)}
 
 
 def search_text(p):
