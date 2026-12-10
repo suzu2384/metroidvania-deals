@@ -352,6 +352,11 @@
       "Switch": {
         "type": "new"
       }
+    },
+    "blasphemous": {
+      "PS": {
+        "type": "platform"
+      }
     }
   }
 }

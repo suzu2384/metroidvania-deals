@@ -2,25 +2,27 @@
   {
     "id": "2026-12-11-sales",
     "date": "2026-12-11",
-    "title": "【12月11日】シャドウラビリンス60%OFF・Touhou Luna Nights50%OFFなど4作品",
+    "title": "【12月11日】Blasphemous75%OFF・シャドウラビリンス60%OFFなど5作品",
     "tags": [
       "セール情報",
       "Switch",
-      "Steam"
+      "Steam",
+      "PS"
     ],
-    "summary": "Steam版シャドウラビリンスは1,584円、Switch版Touhou Luna Nightsは920円。ブレードキメラ30%OFF、GIGASWORD20%OFFも掲載。",
+    "summary": "PS4版Blasphemousは687円、Steam版シャドウラビリンスは1,584円、Switch版Touhou Luna Nightsは920円。30%OFF・20%OFFの作品も掲載。",
     "games": [
       "shadow-labyrinth",
       "gigasword",
       "touhou-luna-nights",
-      "blade-chimera"
+      "blade-chimera",
+      "blasphemous"
     ],
-    "checkedAt": "2026-12-11T06:55:15+09:00",
+    "checkedAt": "2026-12-11T07:01:04+09:00",
     "month": "2026-12",
     "coverGameIds": [
+      "blasphemous",
       "shadow-labyrinth",
-      "touhou-luna-nights",
-      "blade-chimera"
+      "touhou-luna-nights"
     ]
   },
   {
