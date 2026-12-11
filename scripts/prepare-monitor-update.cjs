@@ -59,8 +59,8 @@ function latestListings(monthPosts,history,date){
 }
 function newCycle(old,o,explicit=false){
   if(!old||!sale(old)||old.memberOnly!==o.memberOnly)return false;
+  if(old.saleStart&&o.saleStart&&sameStart(old.saleStart,o.saleStart))return false; // an extended end does not create a new sale
   if(ended(old,checked(o)))return true;
-  if(old.saleStart&&o.saleStart&&sameStart(old.saleStart,o.saleStart))return false;
   if(o.saleStart&&startTime(o.saleStart)>checked(old))return true;
   return explicit&&checked(o)>checked(old)&&(!sameState(old,o)||!old.saleStart&&!old.saleEnd);
 }
@@ -85,11 +85,12 @@ function prepareMonitorUpdate({games,monthPosts,history,date,observations}){
   requireThat(new Set(games.map(g=>g.id)).size===games.length,'duplicate existing game ID');
   requireThat(new Set(monthPosts.map(p=>p.id)).size===monthPosts.length,'duplicate article ID');
   const outputGames=clone(games),outputPosts=clone(monthPosts),byId=new Map(outputGames.map(g=>[g.id,g]));
-  const listed=latestListings(monthPosts,history,date),byKey=new Map(),issues=[],notifications=[],published=[];
+  const listed=latestListings(monthPosts,history,date),byKey=new Map(),metadataById=new Map(),issues=[],notifications=[],published=[];
   for(const raw of observations){
     requireThat(raw&&typeof raw.gameId==='string'&&/^[a-z0-9][a-z0-9_-]*$/.test(raw.gameId),'invalid game ID');
     const o=validateOffer(raw.offer,date),id=raw.gameId,k=id+'|'+o.platform;
     requireThat(!raw.newSale||typeof raw.newSaleEvidence==='string'&&raw.newSaleEvidence.trim(),'new sale requires verified evidence');
+    if(raw.newGame){const m=validateNewGame(raw.newGame,id),prior=metadataById.get(id);requireThat(!prior||JSON.stringify(prior)===JSON.stringify(m),'conflicting new game metadata '+id);metadataById.set(id,m);}
     const item={id,o,metadata:raw.newGame,explicit:raw.newSale===true};
     const prev=byKey.get(k);
     if(!prev){byKey.set(k,item);continue;}
@@ -101,7 +102,7 @@ function prepareMonitorUpdate({games,monthPosts,history,date,observations}){
   let gameChanges=0;
   for(const item of [...byKey.values()].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:PLATFORMS.indexOf(a.o.platform)-PLATFORMS.indexOf(b.o.platform))){
     const {id,o,metadata,explicit}=item;let g=byId.get(id);
-    if(!g){g=validateNewGame(metadata,id);outputGames.push(g);byId.set(id,g);}
+    if(!g){g=validateNewGame(metadataById.get(id)||metadata,id);outputGames.push(g);byId.set(id,g);}
     requireThat(Array.isArray(g.offers)&&new Set(g.offers.map(x=>x.platform)).size===g.offers.length,'invalid existing offers '+id);
     const i=g.offers.findIndex(x=>x.platform===o.platform),old=g.offers[i],at=checked(o);
     if(old&&checked(old)>at){issues.push({gameId:id,platform:o.platform,reason:'stale observation; recheck'});continue;}
@@ -109,7 +110,7 @@ function prepareMonitorUpdate({games,monthPosts,history,date,observations}){
       issues.push({gameId:id,platform:o.platform,reason:'member-only observation would replace active general price; confirm general offer'});continue;
     }
     const cycle=newCycle(old,o,explicit);
-    const comparable=old&&sale(old)&&sale(o)&&old.memberOnly===o.memberOnly&&!cycle&&!ended(old,at);
+    const comparable=old&&sale(old)&&sale(o)&&old.memberOnly===o.memberOnly&&!cycle&&!ended(old,at)&&(!old.saleStart||!o.saleStart||sameStart(old.saleStart,o.saleStart));
     if(comparable){
       if(!o.saleStart&&old.saleStart)o.saleStart=old.saleStart;
       if(!o.saleEnd&&old.saleEnd)o.saleEnd=old.saleEnd;
@@ -121,15 +122,17 @@ function prepareMonitorUpdate({games,monthPosts,history,date,observations}){
       if(i>=0&&o.saleStart==null)delete g.offers[i].saleStart;
       gameChanges++;
     }
-    const current=g.offers.find(x=>x.platform===o.platform);
     if(!sale(o))continue;
     const prior=listed.get(key(id,o.platform,o.memberOnly));
     const past=prior?.offer;
     // A confirmed return from normal price is a new cycle only after the earlier listing.
     const normalBetween=old&&!sale(old)&&past&&checked(old)>checked(past)&&at>checked(old);
-    const freshCycle=past&&(newCycle(past,o,explicit)||normalBetween);
+    // If a later observation still before the listed end confirmed its extension, do not relist just because the original end passed.
+    const continued=!!(past&&old&&comparable&&checked(old)>checked(past)&&dateTime(past.saleEnd)&&checked(old)<Date.parse(past.saleEnd)&&dateTime(old.saleEnd)&&Date.parse(old.saleEnd)>at&&(!past.saleStart||!o.saleStart||sameStart(past.saleStart,o.saleStart))&&!explicit);
+    const freshCycle=past&&((!continued&&newCycle(past,o,explicit))||normalBetween);
     const eligible=!past||freshCycle||o.price<past.price;
     if(!eligible)continue;
+    if(old&&sameState(old,o)&&checked(old)<at){g.offers[i]={...old,...o};gameChanges++;}
     const reason=!past?'new':freshCycle?'new-sale':'price-drop';
     const record={gameId:id,title:g.title,description:g.description,offer:clone(o),reason};
     published.push(record);

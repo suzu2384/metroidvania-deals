@@ -41,4 +41,13 @@ assert.throws(()=>run(input([obs(offer({saleEnd:'2026-12-11T00:00:00+09:00'}))])
 assert.throws(()=>run(input([obs(offer({price:400})),obs(offer({price:450}))])),/conflicting/);
 assert.throws(()=>run(input([],{history:null})),/history/);
 assert.deepEqual(game.offers,[prev]);assert.equal(post.title,'旧記事');
+
+const oldEnd='2026-12-11T23:59:00+09:00',extendedEnd='2026-12-20T00:00:00+09:00';
+const priorOffer={...prev,saleEnd:oldEnd},extended={...prev,saleEnd:extendedEnd,checkedAt:'2026-12-11T07:00:00+09:00'};
+r=run(input([obs(offer({saleEnd:extendedEnd}))],{games:[{...game,offers:[extended]}],monthPosts:[{...post,entries:[{...post.entries[0],offers:[priorOffer]}]}]}));
+assert.equal(r.articleChanged,false);
+r=run(input([{gameId:'new-game',newGame,offer:offer()},{gameId:'new-game',offer:offer({platform:'Switch',url:'https://store-jp.nintendo.com/item/software/test'})}]));
+assert.equal(r.games.find(g=>g.id==='new-game').offers.length,2);
+r=run(input([obs(offer())],{monthPosts:[]}));
+assert.equal(r.articleChanged,true);assert.equal(r.games[0].offers[0].checkedAt,offer().checkedAt);
 console.log('Monitor update self-tests passed');
