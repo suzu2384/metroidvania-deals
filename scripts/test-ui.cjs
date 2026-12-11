@@ -107,7 +107,7 @@ async function main(){
   await waitFor('document.querySelector("#game-dialog").open&&document.querySelectorAll(".detail-offer").length===4');
   await waitFor('document.querySelectorAll(".history-low").length>0');
   assert.ok(await evaluate('document.querySelector("#game-dialog .game-profile").textContent.includes("The Game Kitchen")'));
-  assert.ok(await evaluate('document.querySelector("#game-dialog .profile-source a").href.includes("/app/774361/"))'));
+  assert.ok(await evaluate('document.querySelector("#game-dialog .profile-source a").href.includes("/app/774361/")'));
   for(const width of [1280,768,641,640,375,320]){
     await viewport(width,900);await delay(100);
     const layout=await evaluate(String.raw`

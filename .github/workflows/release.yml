@@ -43,6 +43,7 @@ jobs:
           python3 scripts/generate-seo.py
           python3 scripts/generate-seo.py --validate
           node --check scripts/test-ui.cjs
+          # Verify the editorial metadata rendering and browser navigation.
           node scripts/test-ui.cjs
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "$tag already exists; no changes made."
