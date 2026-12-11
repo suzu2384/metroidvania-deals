@@ -16,6 +16,7 @@ def main():
     assert len(ids) == len(games), "Duplicate game IDs"
     months = generator.monthly_posts()
     posts = generator.ordered_posts(months)
+    assert load("data/posts/monitor-listing-index.json") == generator.monitor_listing_index(posts), "Monitor listing index mismatch"
     assert all(set(p["games"]) <= ids for p in posts), "Unknown game reference"
     assert all(e["gameId"] in ids for p in posts for e in p.get("entries", [])), "Unknown entry game"
     assert load("data/posts/index.json") == [generator.index_entry(p) for p in posts], "Post index mismatch"

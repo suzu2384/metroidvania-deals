@@ -75,3 +75,11 @@ Actionsの `Build and publish validated site` をmainで手動実行すると未
 
 ## RSS・ホーム画面
 全記事のfeed.xmlに加え機種別4本と50%以上・75%以上のRSSを公開時に自動生成する。判定は掲載時のスナップショットで、全フィードのGUIDは元の記事URLと同一。フッターから購読可能。manifestと192/512pxのアイコンでホーム画面追加に対応（対応ブラウザのみ）。Service Workerは設置せず、オフライン対応・データキャッシュは行わない。
+
+## 日次監視の内部処理（省AI化）
+- 外部ストアの価格確認・作品同定・新規発見は従来どおり。非公式APIやスクレイピングの新規導入は行わない。
+- `scripts/prepare-monitor-update.cjs` は副作用のない純粋なデータ処理関数。確認済み観測、最新ゲームデータ、当月記事、生成済みの掲載索引、JST日付を受け取り、差分更新・新規記事の定型生成・同日統合・50%以上通知候補・要確認事項を返す。既存ゲーム情報・他機種・過去日付記事を保持し、会員条件を分離する。確認できていない数値や期間を作らない。
+- `data/posts/monitor-listing-index.json` は全月の記事から作品・機種・会員条件ごとの直近掲載価格を生成する軽量索引。過去月のみ索引を使用、当月は正規データを優先。索引が取得できない場合は従来手順へフォールバックし、未掲載と断定しない。生成物は監視タスクから編集しない。
+- `prepareMonitorUpdate({games,monthPosts,history,date,observations})`。観測は `{gameId,offer,newGame?,newSale?,newSaleEvidence?}`。offerは既存形式、全必須項目を明示。未登録作品のみnewGame（id,title,tags,description,color,symbol,igdbQuery任意）。新規セールの明示指定は公式情報で別セールと確認でき、根拠を記載できる場合のみ。issuesは省略せず再調査し解消する。
+- 返却値はgames/monthPosts/gameChanges/articleChanged/published/notifications/issues。差分がなければコミットしない。最新mainのSHAを基に同じ関数で処理し、競合時は再取得して再計算する。検証・読み戻し・公開確認は維持。
+- `node scripts/test-monitor-update.cjs` で回帰テスト。公開・リリースワークフローで実行する。内部ツール追加のみのためサイト本体VERSIONは変更しない。

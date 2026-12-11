@@ -205,10 +205,32 @@ def price_record_index():
     return result
 
 
+def monitor_listing_index(posts):
+    """Latest published offer per game, platform, and explicit membership condition."""
+    result = {}
+    for p in posts:
+        for e in p.get("entries", []):
+            for o in e.get("offers", []):
+                if type(o.get("memberOnly")) is not bool or type(o.get("price")) is not int or type(o.get("discount")) is not int or o["discount"] <= 0 or not o.get("checkedAt"):
+                    continue
+                try:
+                    at = datetime.fromisoformat(o["checkedAt"])
+                    if at.tzinfo is None:
+                        continue
+                except (ValueError, TypeError):
+                    continue
+                key = (e["gameId"], o["platform"], o["memberOnly"])
+                previous = result.get(key)
+                if previous is None or at > previous[0]:
+                    result[key] = (at, {"gameId": e["gameId"], "date": p["date"], "offer": o})
+    return {"schemaVersion": 1, "entries": [result[k][1] for k in sorted(result)]}
+
+
 def main():
     write_json(Path("data/price-record-index.json"), price_record_index())
     months = monthly_posts()
     posts = ordered_posts(months)
+    write_json(POST_DIR / "monitor-listing-index.json", monitor_listing_index(posts))
     write_json(POST_DIR / "index.json", [index_entry(p) for p in posts])
     for month, rows in months.items():
         write_json(SEARCH_DIR / f"{month}.json", {p["id"]: search_text(p) for p in rows})
