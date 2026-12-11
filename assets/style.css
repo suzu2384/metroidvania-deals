@@ -243,3 +243,12 @@ footer:before{content:"";display:block;height:8px;background:repeating-linear-gr
 .filter-top .save-query{white-space:nowrap}
 @media(max-width:640px){.my-grid{grid-template-columns:minmax(0,1fr)}.my-card{grid-template-columns:68px minmax(0,1fr);gap:6px;padding:6px}.my-card-cover .thumb{height:96px}.my-tabs button{font-size:11px;padding:7px 2px}.my-filter{grid-template-columns:minmax(0,1fr) 78px 82px;gap:4px}.my-filter>*{font-size:11px;padding-left:4px;padding-right:4px}.header-inner nav a{padding:5px 6px;font-size:12px}.seo-page .header-inner nav{width:100%}.seo-page .header-inner nav a{font-size:12px}.filter-top{flex-wrap:wrap}.filter-top .field.search{flex:1 1 130px;min-width:0}.filter-top .list-copy{font-size:10px;padding-left:5px;padding-right:5px}}
 @media(max-width:350px){.header-inner nav a{padding-left:4px;padding-right:4px}}
+
+/* v1.24.1: frequent filters are directly accessible, without a second landing page. */
+.list-quick{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0 0 4px}
+.list-quick .check{padding:3px 0;font-size:12px}
+.settings-page{max-width:680px;margin:0 auto}
+.settings-page .my-section[hidden]{display:none}
+.settings-page .my-section h3{font-size:13px;margin-top:8px}
+.settings-page .my-section .secondary{margin-top:6px}
+@media(max-width:640px){.list-quick{gap:4px 12px}.list-quick .check{font-size:11px}}

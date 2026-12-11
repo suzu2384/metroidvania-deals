@@ -98,8 +98,7 @@ def document(title, description, canonical, image, kind, body, schema, depth, ve
         '<meta name="viewport" content="width=device-width,initial-scale=1">' + head + '</head><body>'
         '<header class="site-header"><div class="header-inner"><a class="brand" href="' + prefix +
         '"><span><strong>メヴァ<span class="accent">ディール</span></strong><small>METROIDVANIA DEALS</small></span></a>'
-        '<nav aria-label="メインメニュー"><a href="' + prefix + '">ホーム</a><a href="' + prefix +
-        'games/">ゲーム一覧</a><a href="' + prefix + 'articles/">ブログ</a><a href="' + prefix + '#my">マイページ</a></nav></div></header>'
+        '<nav aria-label="メインメニュー"><a href="' + prefix + '">ゲーム一覧</a><a href="' + prefix + 'articles/">ブログ</a></nav></div></header>'
         '<main class="container seo-page" id="main">' + body + '</main><footer><div class="container footer-inner">'
         '<div><strong>メヴァディール</strong><small>METROIDVANIA DEALS · v' + esc(version) +
         '</small></div><p>掲載価格は確認時点の情報です。最新価格は公式ストアをご確認ください。</p>'
