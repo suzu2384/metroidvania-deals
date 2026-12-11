@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "games": {
+    "hollow-knight": {
+      "editions": [
+        {
+          "platform": "Steam",
+          "releaseDate": "2017-02-24",
+          "developers": [
+            "Team Cherry"
+          ],
+          "publishers": [
+            "Team Cherry"
+          ],
+          "source": {
+            "label": "Steam公式商品ページ",
+            "url": "https://store.steampowered.com/app/367520/",
+            "checkedOn": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "blasphemous": {
+      "editions": [
+        {
+          "platform": "Steam",
+          "releaseDate": "2019-09-10",
+          "developers": [
+            "The Game Kitchen"
+          ],
+          "publishers": [
+            "Team17"
+          ],
+          "source": {
+            "label": "Steam公式商品ページ",
+            "url": "https://store.steampowered.com/app/774361/",
+            "checkedOn": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "axiom-verge": {
+      "editions": [
+        {
+          "platform": "Steam",
+          "releaseDate": "2015-05-14",
+          "developers": [
+            "Thomas Happ Games LLC"
+          ],
+          "publishers": [
+            "Thomas Happ Games LLC"
+          ],
+          "source": {
+            "label": "Steam公式商品ページ",
+            "url": "https://store.steampowered.com/app/332200/",
+            "checkedOn": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "ender-lilies": {
+      "editions": [
+        {
+          "platform": "Steam",
+          "releaseDate": "2021-06-21",
+          "developers": [
+            "Live Wire",
+            "Adglobe"
+          ],
+          "publishers": [
+            "Binary Haze Interactive"
+          ],
+          "source": {
+            "label": "Steam公式商品ページ",
+            "url": "https://store.steampowered.com/app/1369630/",
+            "checkedOn": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "ori-and-the-will-of-the-wisps": {
+      "editions": [
+        {
+          "platform": "Steam",
+          "releaseDate": "2020-03-10",
+          "developers": [
+            "Moon Studios GmbH"
+          ],
+          "publishers": [
+            "Xbox Game Studios"
+          ],
+          "source": {
+            "label": "Steam公式商品ページ",
+            "url": "https://store.steampowered.com/app/1057090/",
+            "checkedOn": "2026-12-12"
+          }
+        }
+      ]
+    },
+    "dead-cells": {
+      "editions": [
+        {
+          "platform": "Steam",
+          "releaseDate": "2018-08-06",
+          "developers": [
+            "Motion Twin"
+          ],
+          "publishers": [
+            "Motion Twin"
+          ],
+          "source": {
+            "label": "Steam公式商品ページ",
+            "url": "https://store.steampowered.com/app/588650/",
+            "checkedOn": "2026-12-12"
+          }
+        }
+      ]
+    }
+  }
+}

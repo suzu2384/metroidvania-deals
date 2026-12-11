@@ -252,3 +252,13 @@ footer:before{content:"";display:block;height:8px;background:repeating-linear-gr
 .settings-page .my-section h3{font-size:13px;margin-top:8px}
 .settings-page .my-section .secondary{margin-top:6px}
 @media(max-width:640px){.list-quick{gap:4px 12px}.list-quick .check{font-size:11px}}
+
+/* Editorial facts, not additional navigation. */
+.game-profile{margin:16px 0}
+.profile-edition{border:1px solid var(--line);border-radius:7px;padding:8px 10px;margin:6px 0;background:var(--paper)}
+.profile-edition h3{font-size:13px;margin:0 0 6px;color:var(--muted)}
+.profile-facts{display:grid;grid-template-columns:minmax(104px,auto) minmax(0,1fr);gap:4px 10px;font-size:13px;margin:0}
+.profile-facts dt{font-weight:700;color:var(--muted)}
+.profile-facts dd{margin:0;overflow-wrap:anywhere}
+.profile-source{font-size:11px;color:var(--muted);margin:8px 0 0}
+@media(max-width:640px){.profile-facts{font-size:12px;grid-template-columns:minmax(94px,auto) minmax(0,1fr);gap:4px 6px}}

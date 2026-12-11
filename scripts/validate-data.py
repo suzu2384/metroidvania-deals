@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate canonical and generated site data."""
 import importlib.util
+from game_profiles import load_profiles
 import re
 import unicodedata
 import xml.etree.ElementTree as ET
@@ -51,6 +52,8 @@ def validate_taxonomy(games):
 def main():
     games = load("data/games.json")
     validate_taxonomy(games)
+    profiles = load_profiles(games)
+    print(f"Validated {len(profiles)} editorial game profiles")
     ids = {g["id"] for g in games}
     assert len(ids) == len(games), "Duplicate game IDs"
     months = generator.monthly_posts()

@@ -3,6 +3,7 @@
 Generated pages live in _seo; publish copies them into the site artifact.
 """
 import argparse
+from game_profiles import load_profiles
 import html
 import importlib.util
 import json
@@ -150,7 +151,22 @@ def price_table(offers, all_platforms=False):
             '<th>確認日時・セール終了</th><th>購入先</th></tr></thead><tbody>' + rows + '</tbody></table></div>')
 
 
-def game_page(g, posts, version):
+def profile_html(profile):
+    if not profile:
+        return ""
+    editions = []
+    for e in profile["editions"]:
+        pairs = [("発売日（" + e["platform"] + "）", e.get("releaseDate")),
+                 ("開発元", "、".join(e.get("developers", []))),
+                 ("販売元", "、".join(e.get("publishers", [])))]
+        rows = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in pairs if v)
+        source = e["source"]
+        editions.append(f'<div class="profile-edition"><h3>{esc(e["platform"])}版</h3><dl class="profile-facts">{rows}</dl>'
+                        f'<p class="profile-source">出典：<a href="{esc(source["url"])}" rel="noopener noreferrer">{esc(source["label"])}</a>（確認日 {esc(source["checkedOn"])}）</p></div>')
+    return '<section class="game-profile"><h2>作品の基本情報</h2>' + "".join(editions) + '<p class="note">発売日・販売元などは記載機種のストア情報です。未掲載機種の情報は未確認です。</p></section>'
+
+
+def game_page(g, posts, version, profile=None):
     gid = valid_id(g["id"])
     url = page_url("games", gid)
     image = cover(g)
@@ -165,7 +181,7 @@ def game_page(g, posts, version):
             f'<div class="seo-intro">{picture}<div><h1>{esc(title)}</h1>{tag_html(g["tags"])}<p>{esc(description)}</p></div></div>'
             f'<p><a class="primary" href="../../#game/{quote(gid, safe="")}">価格比較・お気に入りなどの詳細機能を開く</a></p>'
             '<h2>機種別の最終確認価格</h2><p class="note">以下は確認時点の記録です。終了済みのセールを含む場合があります。現在価格は公式ストアをご確認ください。未確認は非対応を意味しません。</p>'
-            + price_table(g.get("offers", []), True) + '<h2>関連する記事</h2>' +
+            + price_table(g.get("offers", []), True) + profile_html(profile) + '<h2>関連する記事</h2>' +
             (f"<ul>{related_html}</ul>" if related_html else "<p>関連記事はまだありません。</p>") + "</article>")
     # Do not assert product availability, ratings, or offer prices as live rich-result data.
     schema = graph({"@type": "WebPage", "name": title, "url": url, "description": description,
@@ -220,6 +236,7 @@ def expected():
     posts = generator.ordered_posts(generator.monthly_posts())
     version = (ROOT / "VERSION").read_text().strip()
     by_id = {valid_id(g["id"]): g for g in games}
+    profiles = load_profiles(games)
     if len(by_id) != len(games):
         raise ValueError("Duplicate game IDs")
     files = {
@@ -227,7 +244,7 @@ def expected():
         "articles/index.html": directory_page("articles", posts, version),
     }
     for g in games:
-        files[f'games/{valid_id(g["id"])}/index.html'] = game_page(g, posts, version)
+        files[f'games/{valid_id(g["id"])}/index.html'] = game_page(g, posts, version, profiles.get(g['id']))
     for p in posts:
         files[f'articles/{valid_id(p["id"])}/index.html'] = article_page(p, by_id, version)
     sitemap = ET.Element("urlset", xmlns=SITEMAP_NS)

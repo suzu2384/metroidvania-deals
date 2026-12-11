@@ -40,6 +40,7 @@ async function main(){
   assert.equal(staticGame.status,200);
   const gameHtml=await staticGame.text();
   assert.ok(gameHtml.includes('rel="canonical"')&&gameHtml.includes('機種別の最終確認価格')&&gameHtml.includes('og:title'));
+  assert.ok(gameHtml.includes('The Game Kitchen')&&gameHtml.includes('2019-09-10')&&gameHtml.includes('Steam公式商品ページ'));
   assert.equal((await fetch(origin+'games/')).status,200);
   assert.equal((await fetch(origin+'articles/')).status,200);
   const sitemap=await (await fetch(origin+'sitemap.xml')).text();
@@ -105,6 +106,8 @@ async function main(){
   await evaluate('location.hash="#game/blasphemous"');
   await waitFor('document.querySelector("#game-dialog").open&&document.querySelectorAll(".detail-offer").length===4');
   await waitFor('document.querySelectorAll(".history-low").length>0');
+  assert.ok(await evaluate('document.querySelector("#game-dialog .game-profile").textContent.includes("The Game Kitchen")'));
+  assert.ok(await evaluate('document.querySelector("#game-dialog .profile-source a").href.includes("/app/774361/"))'));
   for(const width of [1280,768,641,640,375,320]){
     await viewport(width,900);await delay(100);
     const layout=await evaluate(String.raw`
@@ -136,6 +139,8 @@ async function main(){
   await evaluate('document.querySelector("#legacy-settings .my-query-list a").click()');
   await waitFor('document.querySelector("#g-discount")?.value==="50"');
   assert.equal(await evaluate('document.querySelectorAll("[data-save-query]").length'),0);
+  await evaluate('location.hash="#games?q="+encodeURIComponent("Thomas Happ Games LLC")');
+  await waitFor('document.querySelectorAll(".game-card").length===1&&document.querySelector(".game-card h3").textContent.includes("Axiom Verge")');
   console.log('Browser UI tests passed: compact list, legacy routes, favorites, settings, price history and static SEO.');
 }
 main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{socket?.close();chrome?.kill();server.close();await delay(250);try{fs.rmSync(profile,{recursive:true,force:true});}catch{}});
