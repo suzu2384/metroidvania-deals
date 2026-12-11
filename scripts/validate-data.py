@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Validate canonical and generated site data."""
 import importlib.util
+import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -10,8 +12,41 @@ spec.loader.exec_module(generator)
 load = generator.read_json
 
 
+def tag_key(value):
+    return unicodedata.normalize("NFKC", value).strip().lower()
+
+
+def validate_taxonomy(games):
+    taxonomy = load("data/taxonomy.json")
+    assert taxonomy["schemaVersion"] == 1, "Unsupported taxonomy schema"
+    categories = taxonomy["categories"]
+    category_ids = {c["id"] for c in categories}
+    assert len(category_ids) == len(categories), "Duplicate taxonomy category"
+    assert all(re.fullmatch(r"[a-z][a-z0-9-]*", c["id"]) and c["label"].strip() for c in categories)
+    tag_ids, labels, lookup = set(), set(), {}
+    for tag in taxonomy["tags"]:
+        assert re.fullmatch(r"[a-z][a-z0-9-]*", tag["id"]) and tag["id"] not in tag_ids, "Duplicate or invalid tag ID"
+        assert tag["category"] in category_ids and tag["label"].strip() and tag["criteria"].strip(), "Incomplete tag definition"
+        assert tag["label"] not in labels and isinstance(tag["aliases"], list), "Invalid tag label or aliases"
+        assert tag.get("status", "active") in {"active", "legacy"}, "Invalid tag status"
+        tag_ids.add(tag["id"])
+        labels.add(tag["label"])
+        for name in [tag["label"], *tag["aliases"]]:
+            assert isinstance(name, str) and name.strip(), "Empty tag name"
+            key = tag_key(name)
+            assert key not in lookup or lookup[key] == tag["id"], f"Ambiguous tag alias: {name}"
+            lookup[key] = tag["id"]
+    for game in games:
+        for name in game["tags"]:
+            if tag_key(name) not in lookup:
+                print(f"WARNING: Unknown game tag: {game['id']}: {name}")
+            elif name not in labels:
+                print(f"WARNING: Noncanonical game tag: {game['id']}: {name}")
+
+
 def main():
     games = load("data/games.json")
+    validate_taxonomy(games)
     ids = {g["id"] for g in games}
     assert len(ids) == len(games), "Duplicate game IDs"
     months = generator.monthly_posts()

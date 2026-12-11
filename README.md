@@ -55,6 +55,13 @@ Actionsの `Build and publish validated site` をmainで手動実行すると未
 ## タグと記事カード
 ゲーム一覧の特徴タグは複数選択・AND/OR切り替え（既定AND）。ブログのタグは従来の単一絞り込み。記事カードには記事の価格スナップショットにおける最大割引率の上位3作品をカバー候補として生成済み一覧索引のcoverGameIdsへ保存する。同率は作品ID順、未確認画像は代替アイコン。現在価格によって過去記事の代表作品は変化しない。
 
+### 特徴タグ辞書（v1.21 準備）
+- `data/taxonomy.json` は作品特徴タグの正規辞書。固定ID、表示名、カテゴリ、付与基準、旧名称・別表記（aliases）を保持する。IDは表示名変更時も再利用・変更しない。
+- 既存の `games.json` は表示名の配列を維持し、今回の辞書導入では再分類・表示・共有URLを変更しない。記事タグは別体系のため対象外。
+- 新規作品は確認済みの特徴だけを付与する。辞書を根拠とし、一般的なジャンル属性を機械的に全作品へ付与しない。legacyタグは既存互換のため残すが原則新規付与しない。
+- 日次監視の新規作品登録時にNFKC・前後空白・英字大小文字と明示aliasesを使って正規表示名に変換し、重複を除去する。未知タグは保持し、`tagWarnings` に出力する（価格確認のissuesとは分離し、掲載を停止しない）。未知タグは勝手に新しい辞書項目として登録せず、後で付与基準とともに見直す。
+- 公開前検証は辞書自体の構造と別名の衝突を検証し、作品の未知・非正規タグは警告のみ。既存作品の再分類、UIのカテゴリ表示、IDへの移行は後続工程とする。
+
 ## 価格の視認性
 割引率50/75/90%で配色を段階化。全機種の確認済み一般価格（セール・通常価格）から最安を強調し、一般価格がない場合に限り会員限定価格の最安を強調。同額は全て対象。終了済み前回価格と未確認は除外。終了間近は該当行のアクセントで示す。
 
@@ -81,7 +88,7 @@ Actionsの `Build and publish validated site` をmainで手動実行すると未
 - `scripts/prepare-monitor-update.cjs` は副作用のない純粋なデータ処理関数。確認済み観測、最新ゲームデータ、当月記事、生成済みの掲載索引、JST日付を受け取り、差分更新・新規記事の定型生成・同日統合・50%以上通知候補・要確認事項を返す。既存ゲーム情報・他機種・過去日付記事を保持し、会員条件を分離する。確認できていない数値や期間を作らない。
 - `data/posts/monitor-listing-index.json` は全月の記事から作品・機種・会員条件ごとの直近掲載価格を生成する軽量索引。過去月のみ索引を使用、当月は正規データを優先。索引が取得できない場合は従来手順へフォールバックし、未掲載と断定しない。生成物は監視タスクから編集しない。
 - `prepareMonitorUpdate({games,monthPosts,history,date,observations})`。観測は `{gameId,offer,newGame?,newSale?,newSaleEvidence?}`。offerは既存形式、全必須項目を明示。未登録作品のみnewGame（id,title,tags,description,color,symbol,igdbQuery任意）。新規セールの明示指定は公式情報で別セールと確認でき、根拠を記載できる場合のみ。issuesは省略せず再調査し解消する。
-- 返却値はgames/monthPosts/gameChanges/articleChanged/published/notifications/issues。差分がなければコミットしない。最新mainのSHAを基に同じ関数で処理し、競合時は再取得して再計算する。検証・読み戻し・公開確認は維持。
+- 返却値はgames/monthPosts/gameChanges/articleChanged/published/notifications/issues/tagWarnings。差分がなければコミットしない。最新mainのSHAを基に同じ関数で処理し、競合時は再取得して再計算する。検証・読み戻し・公開確認は維持。
 - `node scripts/test-monitor-update.cjs` で回帰テスト。公開・リリースワークフローで実行する。内部ツール追加のみのためサイト本体VERSIONは変更しない。
 
 ## 日本語作品名の扱い

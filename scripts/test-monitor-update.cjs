@@ -50,4 +50,10 @@ r=run(input([{gameId:'new-game',newGame,offer:offer()},{gameId:'new-game',offer:
 assert.equal(r.games.find(g=>g.id==='new-game').offers.length,2);
 r=run(input([obs(offer())],{monthPosts:[]}));
 assert.equal(r.articleChanged,true);assert.equal(r.games[0].offers[0].checkedAt,offer().checkedAt);
+const tagged={...newGame,tags:['ＳＦ','SF','高難易度','未登録の特徴']};
+r=run(input([{gameId:'new-game',newGame:tagged,offer:offer()}]));
+assert.deepEqual(r.games.find(g=>g.id==='new-game').tags,['SF','高難度','未登録の特徴']);
+assert.deepEqual(r.tagWarnings,[{gameId:'new-game',tag:'未登録の特徴',reason:'unknown tag; review taxonomy'}]);
+assert.equal(r.issues.length,0);
+assert.deepEqual(r.games.find(g=>g.id===game.id).tags,game.tags);
 console.log('Monitor update self-tests passed');

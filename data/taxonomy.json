@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "gameplay",
+      "label": "ゲーム性"
+    },
+    {
+      "id": "progression",
+      "label": "成長・強化"
+    },
+    {
+      "id": "difficulty",
+      "label": "難易度・戦闘傾向"
+    },
+    {
+      "id": "world",
+      "label": "世界観・舞台"
+    },
+    {
+      "id": "visual",
+      "label": "グラフィック"
+    },
+    {
+      "id": "mode",
+      "label": "プレイ形態"
+    },
+    {
+      "id": "format",
+      "label": "作品形式"
+    }
+  ],
+  "tags": [
+    {
+      "id": "exploration-focused",
+      "label": "探索重視",
+      "category": "gameplay",
+      "criteria": "地図の探索、隠しエリアや任意ルートの発見が作品の主要な遊びとして明示され、単にメトロイドヴァニアであること以上の特徴と確認できる。",
+      "aliases": []
+    },
+    {
+      "id": "exploration-elements",
+      "label": "探索要素",
+      "category": "gameplay",
+      "criteria": "別ジャンルや複数収録作品の一部に探索・能力獲得による進行がある。探索重視とは区別する。",
+      "aliases": [
+        "探索"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "アクション",
+      "category": "gameplay",
+      "criteria": "既存の広義の分類。単にアクション作品であることを理由に新規付与しない。",
+      "aliases": [],
+      "status": "legacy"
+    },
+    {
+      "id": "platforming",
+      "label": "足場アクション",
+      "category": "gameplay",
+      "criteria": "精密なジャンプ、足場移動や空中操作が主要な攻略要素である。",
+      "aliases": [
+        "プラットフォーミング"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "label": "パズル",
+      "category": "gameplay",
+      "criteria": "仕掛けや論理的な謎解きが独立した主要な攻略要素である。",
+      "aliases": [
+        "謎解き"
+      ]
+    },
+    {
+      "id": "stealth",
+      "label": "ステルス",
+      "category": "gameplay",
+      "criteria": "敵から隠れる、発見を回避する仕組みが主要な攻略手段である。",
+      "aliases": []
+    },
+    {
+      "id": "shooting",
+      "label": "シューティング",
+      "category": "gameplay",
+      "criteria": "射撃が主要な攻撃・攻略手段である。単発の遠距離武器の存在だけでは付与しない。",
+      "aliases": []
+    },
+    {
+      "id": "cooking",
+      "label": "料理",
+      "category": "gameplay",
+      "criteria": "調理や料理の組み合わせがゲーム進行・成長に継続的に関わる。",
+      "aliases": []
+    },
+    {
+      "id": "roguelite",
+      "label": "ローグライト",
+      "category": "gameplay",
+      "criteria": "反復プレイとランごとの変化に加え、ランを越えた解放や成長を持つ。",
+      "aliases": [
+        "ローグライト系"
+      ]
+    },
+    {
+      "id": "rpg",
+      "label": "RPG",
+      "category": "progression",
+      "criteria": "レベルや能力値、装備などRPGの成長要素が攻略の主要部分を占める。",
+      "aliases": [
+        "ロールプレイング"
+      ]
+    },
+    {
+      "id": "character-growth",
+      "label": "育成",
+      "category": "progression",
+      "criteria": "能力値・スキル・装備などの選択や強化でプレイスタイルを形成できる。通常の移動能力解放だけでは付与しない。",
+      "aliases": []
+    },
+    {
+      "id": "high-difficulty",
+      "label": "高難度",
+      "category": "difficulty",
+      "criteria": "高い操作精度や反復練習を要求する設計が作品の特徴として確認できる。個人の感想だけで付与しない。",
+      "aliases": [
+        "高難易度"
+      ]
+    },
+    {
+      "id": "soulslike",
+      "label": "ソウルライク",
+      "category": "difficulty",
+      "criteria": "チェックポイントによる敵復活、死亡時の損失・回収、戦闘資源管理など複数の特徴を備え、ソウルライクとして確認できる。",
+      "aliases": [
+        "ソウルライク系"
+      ]
+    },
+    {
+      "id": "fantasy",
+      "label": "ファンタジー",
+      "category": "world",
+      "criteria": "魔法、幻想的な生物や架空世界が主要な舞台設定である。ダークファンタジーとの併用は特徴を明示する必要がある場合のみ。",
+      "aliases": []
+    },
+    {
+      "id": "dark-fantasy",
+      "label": "ダークファンタジー",
+      "category": "world",
+      "criteria": "幻想的な世界設定に、恐怖、退廃、悲劇などの暗い主題が継続的に組み込まれている。",
+      "aliases": [
+        "ダーク・ファンタジー"
+      ]
+    },
+    {
+      "id": "sci-fi",
+      "label": "SF",
+      "category": "world",
+      "criteria": "科学技術、宇宙、機械文明などが主要な世界設定である。",
+      "aliases": [
+        "サイエンスフィクション",
+        "サイエンス・フィクション"
+      ]
+    },
+    {
+      "id": "underwater",
+      "label": "海底",
+      "category": "world",
+      "criteria": "海中や海底が主要な探索舞台である。水中エリアが一部あるだけでは付与しない。",
+      "aliases": []
+    },
+    {
+      "id": "japanese-style",
+      "label": "和風",
+      "category": "world",
+      "criteria": "日本の文化・伝承・建築・意匠が作品全体の主要な表現である。",
+      "aliases": []
+    },
+    {
+      "id": "bright-world",
+      "label": "明るい世界",
+      "category": "world",
+      "criteria": "明るい色調や軽快な世界表現が作品の主要な特徴として確認できる。難易度とは独立して扱う。",
+      "aliases": []
+    },
+    {
+      "id": "pixel-art",
+      "label": "ドット絵",
+      "category": "visual",
+      "criteria": "主要な画面表現にピクセルアートを採用している。",
+      "aliases": [
+        "ピクセルアート"
+      ]
+    },
+    {
+      "id": "hand-drawn",
+      "label": "手描き",
+      "category": "visual",
+      "criteria": "手描きイラストや手描きアニメーションが主要なビジュアル表現である。",
+      "aliases": [
+        "手書き",
+        "手描きイラスト"
+      ]
+    },
+    {
+      "id": "three-dimensional",
+      "label": "3D",
+      "category": "visual",
+      "criteria": "主要な探索・操作空間が三次元である。横スクロールの3Dモデル描画だけでは付与しない。",
+      "aliases": [
+        "３Ｄ"
+      ]
+    },
+    {
+      "id": "co-op",
+      "label": "協力プレイ",
+      "category": "mode",
+      "criteria": "複数のプレイヤーが共同で攻略するモードがある。対戦のみは対象外。",
+      "aliases": [
+        "協力マルチプレイ",
+        "Co-op"
+      ]
+    },
+    {
+      "id": "collection",
+      "label": "コレクション",
+      "category": "format",
+      "criteria": "複数の独立したゲーム本編を一つの商品に収録している。",
+      "aliases": []
+    }
+  ]
+}

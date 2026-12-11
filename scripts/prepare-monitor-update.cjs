@@ -1,5 +1,11 @@
 'use strict';
-// Pure data transformation. No network, credentials, file I/O or GitHub calls.
+// Pure data transformation. No network, credentials, writes or GitHub calls.
+const taxonomy=require('../data/taxonomy.json');
+const tagKey=t=>t.normalize('NFKC').trim().toLowerCase();
+const tagLookup=new Map(taxonomy.tags.flatMap(t=>[t.label,...t.aliases].map(v=>[tagKey(v),t.label])));
+function normalizeTags(tags){
+  return [...new Set(tags.map(t=>tagLookup.get(tagKey(t))??t.trim()))];
+}
 // Input facts must already be verified; this module never discovers or estimates prices.
 const PLATFORMS=['Switch','PS','Steam','Xbox'];
 const HOSTS={Switch:['store-jp.nintendo.com'],PS:['store.playstation.com'],Steam:['store.steampowered.com'],Xbox:['xbox.com','www.xbox.com','microsoft.com','www.microsoft.com']};
@@ -41,7 +47,7 @@ function validateNewGame(g,id){
   requireThat(g&&g.id===id&&typeof g.title==='string'&&g.title.trim()&&typeof g.description==='string'&&g.description.trim(),'new game metadata required');
   requireThat(Array.isArray(g.tags)&&g.tags.every(t=>typeof t==='string'&&t.trim())&&new Set(g.tags).size===g.tags.length,'invalid new game tags');
   requireThat(/^#[0-9a-f]{6}$/i.test(g.color)&&typeof g.symbol==='string'&&g.symbol.trim(),'invalid placeholder');
-  const result={id,title:g.title,tags:[...g.tags],description:g.description,color:g.color,symbol:g.symbol,offers:[]};
+  const result={id,title:g.title,tags:normalizeTags(g.tags),description:g.description,color:g.color,symbol:g.symbol,offers:[]};
   if(typeof g.igdbQuery==='string'&&g.igdbQuery.trim())result.igdbQuery=g.igdbQuery;
   return result;
 }
@@ -153,6 +159,7 @@ function prepareMonitorUpdate({games,monthPosts,history,date,observations}){
     if(i<0)outputPosts.unshift(post);else outputPosts[i]=post;
   }
   requireThat(new Set(outputGames.map(g=>g.id)).size===outputGames.length,'duplicate output games');
-  return {games:outputGames,monthPosts:outputPosts,gameChanges,articleChanged:published.length>0,published,notifications,issues};
+  const tagWarnings=[...metadataById.values()].filter(g=>!games.some(old=>old.id===g.id)).flatMap(g=>g.tags.filter(t=>!tagLookup.has(tagKey(t))).map(tag=>({gameId:g.id,tag,reason:'unknown tag; review taxonomy'})));
+  return {games:outputGames,monthPosts:outputPosts,gameChanges,articleChanged:published.length>0,published,notifications,issues,tagWarnings};
 }
 if(typeof module!=='undefined')module.exports={prepareMonitorUpdate};
