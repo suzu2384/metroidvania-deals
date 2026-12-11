@@ -1,0 +1,406 @@
+{
+  "outbuddies-dx": [
+    {
+      "platform": "Switch",
+      "price": 440,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "axiom-verge": [
+    {
+      "platform": "Steam",
+      "price": 495,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "blasphemous": [
+    {
+      "platform": "Steam",
+      "price": 257,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 275,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "prince-of-persia-lost-crown": [
+    {
+      "platform": "Steam",
+      "price": 1672,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1672,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "mega-man-zero-zx-legacy-collection": [
+    {
+      "platform": "Steam",
+      "price": 986,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "dead-cells": [
+    {
+      "platform": "Steam",
+      "price": 1240,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "hollow-knight": [
+    {
+      "platform": "Steam",
+      "price": 850,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "hollow-knight-silksong": [
+    {
+      "platform": "Steam",
+      "price": 1725,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "ender-lilies": [
+    {
+      "platform": "Switch",
+      "price": 1091,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1091,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "ender-magnolia": [
+    {
+      "platform": "Switch",
+      "price": 1802,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "castlevania-dominus-collection": [
+    {
+      "platform": "Steam",
+      "price": 1925,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "blasphemous-2": [
+    {
+      "platform": "Steam",
+      "price": 874,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "the-last-faith": [
+    {
+      "platform": "Xbox",
+      "price": 3200,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "supraland": [
+    {
+      "platform": "Steam",
+      "price": 1999,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "supraland-six-inches-under": [
+    {
+      "platform": "Steam",
+      "price": 1999,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "laika-aged-through-blood": [
+    {
+      "platform": "PS",
+      "price": 346,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "the-knight-witch": [
+    {
+      "platform": "Steam",
+      "price": 205,
+      "memberOnly": false,
+      "checkedAt": "2026-12-10T07:21:23+09:00"
+    },
+    {
+      "platform": "Xbox",
+      "price": 512,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "castlevania-advance-collection": [
+    {
+      "platform": "Steam",
+      "price": 1100,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 2200,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "monster-sanctuary": [
+    {
+      "platform": "Steam",
+      "price": 410,
+      "memberOnly": false,
+      "checkedAt": "2026-12-10T07:21:23+09:00"
+    }
+  ],
+  "awaken-astral-blade": [
+    {
+      "platform": "Steam",
+      "price": 1400,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "haiku-the-robot": [
+    {
+      "platform": "Steam",
+      "price": 2050,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "ghost-song": [
+    {
+      "platform": "Steam",
+      "price": 1980,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "aeterna-noctis": [
+    {
+      "platform": "Steam",
+      "price": 680,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 792,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "la-mulana": [
+    {
+      "platform": "Steam",
+      "price": 296,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 518,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "la-mulana-2": [
+    {
+      "platform": "Steam",
+      "price": 992,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1287,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "Xbox",
+      "price": 643,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "momodora-reverie-under-the-moonlight": [
+    {
+      "platform": "Steam",
+      "price": 196,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 588,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "magical-delicacy": [
+    {
+      "platform": "PS",
+      "price": 1573,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "rusted-moss": [
+    {
+      "platform": "Steam",
+      "price": 792,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "yohane-blaze-in-the-deepblue": [
+    {
+      "platform": "Steam",
+      "price": 1848,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "perfect-pencil": [
+    {
+      "platform": "Switch",
+      "price": 149,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "grime": [
+    {
+      "platform": "Steam",
+      "price": 1028,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "astalon": [
+    {
+      "platform": "Steam",
+      "price": 920,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "momodora-moonlit-farewell": [
+    {
+      "platform": "Steam",
+      "price": 1008,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "guns-of-fury": [
+    {
+      "platform": "Steam",
+      "price": 935,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "grim-guardians-servants-of-the-dark": [
+    {
+      "platform": "Steam",
+      "price": 2420,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "minoria": [
+    {
+      "platform": "Steam",
+      "price": 920,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "blast-brigade": [
+    {
+      "platform": "Xbox",
+      "price": 470,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "steamworld-dig-2": [
+    {
+      "platform": "Steam",
+      "price": 205,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "steamworld-dig": [
+    {
+      "platform": "Steam",
+      "price": 101,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "gestalt-steam-and-cinder": [
+    {
+      "platform": "Steam",
+      "price": 575,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "queens-domain": [
+    {
+      "platform": "Steam",
+      "price": 2240,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "silver-pines": [
+    {
+      "platform": "Steam",
+      "price": 2000,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "never-grave": [
+    {
+      "platform": "Steam",
+      "price": 1386,
+      "memberOnly": false,
+      "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ]
+}
