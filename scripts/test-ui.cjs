@@ -102,6 +102,17 @@ async function main(){
   await evaluate('document.querySelector("[data-tag-groups=games] .feature-group[open] .feature-definitions summary").click()');
   assert.ok(await evaluate('!!document.querySelector("[data-tag-groups=games] .feature-definitions[open] dd")'));
   await evaluate('document.querySelector("#g-toggle").click()');
+  await evaluate('location.hash="#games?generalOnly=1&minSavings=500&endingSoon=1&historyLow=1&sort=price&direction=asc"');
+  await waitFor('document.querySelector("#g-generalOnly")?.checked&&document.querySelector("#g-historyLow")?.checked&&document.querySelector("#g-endingSoon")?.checked&&document.querySelector("#g-minSavings")?.value==="500"');
+  await waitFor('!document.querySelector("#game-results").textContent.includes("読み込み中")');
+  assert.ok(await evaluate('!document.querySelector("#retry-lows")&&document.querySelector("#g-sort").value==="price"'));
+  assert.ok(await evaluate('document.querySelector("#g-toggle").textContent.includes("(4)")'));
+  assert.ok(await evaluate('Array.from(document.querySelectorAll(".game-card")).every(c=>c.querySelector(".card-offer[data-matches=true]"))'));
+  await evaluate('document.querySelector("#g-reset").click()');
+  await waitFor('document.querySelectorAll(".game-card").length>10&&!document.querySelector("#g-historyLow").checked');
+  assert.ok(await evaluate('!new URLSearchParams(location.hash.split("?")[1]).has("minSavings")&&document.querySelector("#g-sort").value==="price"'));
+  await evaluate('location.hash="#games"');
+  await waitFor('document.querySelector("#g-sort").value==="discount"');
   await evaluate('location.hash="#blog"');
   await waitFor('document.querySelectorAll(".blog-rss .feed-links a").length===7');
   await evaluate('location.hash="#home"');

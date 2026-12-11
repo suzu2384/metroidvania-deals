@@ -87,6 +87,7 @@ def main():
         assert data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR", f"Invalid PNG: {path}"
         assert f"{int.from_bytes(data[16:20], 'big')}x{int.from_bytes(data[20:24], 'big')}" == icon["sizes"], f"Icon size mismatch: {path}"
     assert load("data/price-record-index.json") == generator.price_record_index(), "Price record index mismatch"
+    assert load("data/price-low-index.json") == generator.price_record_index(True), "Price low index mismatch"
     print(f"Validated {len(games)} games and {len(posts)} articles")
 
 

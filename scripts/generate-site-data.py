@@ -181,7 +181,20 @@ def write_json(path, value):
         path.write_text(content, encoding="utf-8")
 
 
-def price_record_index():
+def comparable_low(offer, points, allow_tie=False):
+    if type(offer.get("memberOnly")) is not bool or type(offer.get("price")) is not int or offer["price"] < 0 or not offer.get("checkedAt"):
+        return False
+    try:
+        at = datetime.fromisoformat(offer["checkedAt"])
+        if at.tzinfo is None:
+            return False
+        past = [p["price"] for p in points if p.get("memberOnly") is offer["memberOnly"] and type(p.get("price")) is int and p["price"] >= 0 and datetime.fromisoformat(p["checkedAt"]) < at]
+    except (ValueError, TypeError, KeyError):
+        return False
+    return bool(past) and (offer["price"] <= min(past) if allow_tie else offer["price"] < min(past))
+
+
+def price_record_index(allow_tie=False):
     games = read_json(Path("data/games.json"))
     result = {}
     for g in games:
@@ -189,20 +202,24 @@ def price_record_index():
         if not path.is_file():
             continue
         history = read_json(path).get("platforms", {})
-        records = []
-        for o in g.get("offers", []):
-            if type(o.get("memberOnly")) is not bool or type(o.get("price")) is not int or not o.get("checkedAt"):
-                continue
-            try:
-                at = datetime.fromisoformat(o["checkedAt"])
-                past = [p["price"] for p in history.get(o["platform"], []) if p.get("memberOnly") is o["memberOnly"] and type(p.get("price")) is int and datetime.fromisoformat(p["checkedAt"]) < at]
-            except (ValueError, TypeError, KeyError):
-                continue
-            if past and o["price"] < min(past):
-                records.append(o["platform"])
+        records = [o for o in g.get("offers", []) if comparable_low(o, history.get(o["platform"], []), allow_tie)]
         if records:
-            result[g["id"]] = records
+            result[g["id"]] = ([{"platform": o["platform"], "price": o["price"], "memberOnly": o["memberOnly"], "checkedAt": o["checkedAt"]} for o in records]
+                               if allow_tie else [o["platform"] for o in records])
     return result
+
+
+def test_comparable_low():
+    offer = {"price": 500, "memberOnly": False, "checkedAt": "2026-12-11T07:00:00+09:00"}
+    past = [{"price": 500, "memberOnly": False, "checkedAt": "2026-12-10T07:00:00+09:00"},
+            {"price": 100, "memberOnly": True, "checkedAt": "2026-12-10T07:00:00+09:00"},
+            {"price": 10, "memberOnly": False, "checkedAt": "2026-12-12T07:00:00+09:00"}]
+    assert not comparable_low(offer, past)
+    assert comparable_low(offer, past, True)
+    assert comparable_low({**offer, "price": 400}, past)
+    assert not comparable_low({**offer, "price": 600}, past, True)
+    assert not comparable_low(offer, [offer], True)
+    assert not comparable_low({**offer, "memberOnly": None}, past, True)
 
 
 def monitor_listing_index(posts):
@@ -227,7 +244,9 @@ def monitor_listing_index(posts):
 
 
 def main():
+    test_comparable_low()
     write_json(Path("data/price-record-index.json"), price_record_index())
+    write_json(Path("data/price-low-index.json"), price_record_index(True))
     months = monthly_posts()
     posts = ordered_posts(months)
     write_json(POST_DIR / "monitor-listing-index.json", monitor_listing_index(posts))

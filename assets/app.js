@@ -9,11 +9,12 @@ const active=o=>MevaPricing.active(o);
 const heat=o=>pct(o)>=90?'heat-90':pct(o)>=75?'heat-75':pct(o)>=50?'heat-50':'heat-10';
 const jpTime=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(s)):'不明';
 const storeLink=o=>typeof o.url==='string'&&/^https:\/\/(store-jp\.nintendo\.com|store\.steampowered\.com|store\.playstation\.com|(?:www\.)?xbox\.com|(?:www\.)?microsoft\.com)\//.test(o.url)?'<a class="store-link" href="'+esc(o.url)+'" target="_blank" rel="noopener noreferrer">公式ストア ↗</a>':'';
-const defaultGames=()=>({q:'',platform:'all',discount:'0',max:'',tags:[],tagMode:'and',sale:false,favoriteOnly:false,hideOwned:false,sort:'discount',direction:'desc'});
+const defaultGames=()=>({q:'',platform:'all',discount:'0',max:'',tags:[],tagMode:'and',sale:false,favoriteOnly:false,hideOwned:false,generalOnly:false,historyLow:false,endingSoon:false,minSavings:'',sort:'discount',direction:'desc'});
 const gameState=defaultGames();
 const gameSorts=['discount','price','savings','newest','title','saleStart','saleEnd'];
 const discountOptions=['0','10','20','30','40','50','60','70','75','80','90'];
 const maxOptions=['','500','1000','1500','2000','3000','5000'];
+const savingsOptions=['','500','1000','1500','2000','3000','5000'];
 function listHash(page){
   const params=new URLSearchParams();
   const s=page==='games'?gameState:blogState;
@@ -22,8 +23,9 @@ function listHash(page){
     if(s.platform!=='all')params.set('platform',s.platform);
     if(s.discount!=='0')params.set('discount',s.discount);
     if(s.max)params.set('max',s.max);
+    if(s.minSavings)params.set('minSavings',s.minSavings);
     if(s.tags.length){for(const t of s.tags)params.append('tags',t);if(s.tagMode==='or')params.set('tagMode','or');}
-    for(const key of ['sale','favoriteOnly','hideOwned'])if(s[key])params.set(key,'1');
+    for(const key of ['sale','favoriteOnly','hideOwned','generalOnly','historyLow','endingSoon'])if(s[key])params.set(key,'1');
     if(s.sort!=='discount')params.set('sort',s.sort);
     if(s.direction!=='desc')params.set('direction',s.direction);
   }else if(s.tag)params.set('tag',s.tag);
@@ -38,9 +40,10 @@ function restoreListState(page,query){
     if(['all',...platforms].includes(p.get('platform')))s.platform=p.get('platform');
     if(discountOptions.includes(p.get('discount')))s.discount=p.get('discount');
     if(maxOptions.includes(p.get('max')))s.max=p.get('max');
+    if(savingsOptions.includes(p.get('minSavings')))s.minSavings=p.get('minSavings');
     s.tags=[...new Set(p.getAll('tags').flatMap(t=>t.split(',')))].filter(t=>knownTags.has(t));
     if(p.get('tagMode')==='or')s.tagMode='or';
-    for(const k of ['sale','favoriteOnly','hideOwned'])s[k]=p.get(k)==='1';
+    for(const k of ['sale','favoriteOnly','hideOwned','generalOnly','historyLow','endingSoon'])s[k]=p.get(k)==='1';
     if(gameSorts.includes(p.get('sort')))s.sort=p.get('sort');
     if(p.get('direction')==='asc')s.direction='asc';
     Object.assign(gameState,s);
@@ -73,7 +76,23 @@ const ownedKey=MevaLibrary.key;
 const isOwned=(id,p)=>personal.owned.has(ownedKey(id,p));
 const savePersonal=()=>{try{localStorage.setItem('meva-library',JSON.stringify(MevaLibrary.serialize(personal)));return true;}catch{return false;}};
 function saveLibraryOrWarn(){if(!savePersonal())window.alert('端末に保存できませんでした。この閲覧中のみ反映します。');}
-const recordIndex=new Map();
+const recordIndex=new Map(), lowIndex=new Map();
+let lowStatus='idle';
+function isHistoryLow(g,o){
+  return (lowIndex.get(g.id)||[]).some(x=>x.platform===o.platform&&x.price===o.price&&x.checkedAt===o.checkedAt&&x.memberOnly===o.memberOnly);
+}
+function loadLowIndex(){
+  if(lowStatus==='loading'||lowStatus==='ready')return;
+  lowStatus='loading';
+  fetchJson('./data/price-low-index.json').then(data=>{
+    if(!data||Array.isArray(data)||typeof data!=='object')throw Error('Invalid price low index');
+    lowIndex.clear();
+    for(const [id,rows] of Object.entries(data))if(Array.isArray(rows))lowIndex.set(id,rows);
+    lowStatus='ready';
+  }).catch(e=>{lowStatus='error';console.warn('Price low index unavailable',e);}).finally(()=>{
+    if(document.querySelector('#game-results')&&gameState.historyLow)gameRows();
+  });
+}
 let recordRequest=null;
 function loadRecordIndex(){
   if(!personal.favorites.size||recordRequest)return;
@@ -118,7 +137,7 @@ const filterToggle=(prefix,open)=>'<button type="button" class="filter-toggle" i
 function selectedConditions(prefix){
   if(prefix==='b')return blogState.tag?[blogState.tag]:[];
   const s=gameState;
-  return [s.platform!=='all'?s.platform:'',s.discount!=='0'?s.discount+'%以上':'',s.max!==''?money(Number(s.max))+'以下':'',s.hideOwned?'購入済み除外':'',...s.tags.map((t,i)=>i===0&&s.tags.length>1?(s.tagMode==='and'?'AND: ':'OR: ')+t:t)].filter(Boolean);
+  return [s.platform!=='all'?s.platform:'',s.discount!=='0'?s.discount+'%以上':'',s.max!==''?money(Number(s.max))+'以下':'',s.hideOwned?'購入済み除外':'',s.generalOnly?'一般価格のみ':'',s.historyLow?'掲載履歴最安':'',s.endingSoon?'48時間以内に終了':'',s.minSavings?money(Number(s.minSavings))+'以上値下げ':'',...s.tags.map((t,i)=>i===0&&s.tags.length>1?(s.tagMode==='and'?'AND: ':'OR: ')+t:t)].filter(Boolean);
 }
 function refreshFilterToggle(prefix){
   const conditions=selectedConditions(prefix),count=conditions.length;
@@ -171,7 +190,7 @@ app.addEventListener('error',e=>{if(e.target.matches?.('.thumb-image'))e.target.
 const price=(o,snapshot=false)=>{if(!o)return '<span class="unknown">未確認</span>';const ended=expired(o);return '<span class="price '+(active(o)?'sale':'')+'">'+money(o.price)+'</span>'+ (pct(o)>0?' <span class="discount '+heat(o)+'">−'+pct(o)+'%</span>':'')+(ended?'<span class="regular">'+(snapshot?'終了日時経過':'終了日時経過・前回価格')+'</span>':'')+(o.regular!=null&&pct(o)>0?'<span class="regular">通常 '+money(o.regular)+'</span>':'')+(o.saleEnd?'<span class="regular">〜 '+esc(jpTime(o.saleEnd))+'</span>':'')+(o.memberOnly?'<span class="regular">会員限定</span>':'')+storeLink(o);};
 // 表示時だけ終了済みセールを登録済み通常価格に戻す。元データ・記事スナップショットは変更しない。
 const offer=(g,p)=>currentOffer(g.offers.find(o=>o.platform===p));
-const priceSummary=(g,now=Date.now())=>aggregatePrices(g.offers,gameState,p=>isOwned(g.id,p),now);
+const priceSummary=(g,now=Date.now())=>aggregatePrices(g.offers,gameState,p=>isOwned(g.id,p),now,o=>isHistoryLow(g,o));
 const offers=g=>priceSummary(g).matching;
 const best=g=>priceSummary(g).discount??0;
 const cheapest=g=>priceSummary(g).price??Infinity;
@@ -207,7 +226,7 @@ function compareGames(a,b){
   const diff=value(a)-value(b);
   return diff?direction*diff:title(a,b);
 }
-function filterGames(){return games.filter(g=>(!gameState.favoriteOnly||personal.favorites.has(g.id))&&search(gameState.q,g.title,g.igdbQuery,g.description,g.tags,...(gameProfiles[g.id]?.editions||[]).flatMap(e=>[e.developers||[],e.publishers||[]]).flat())&&(!gameState.tags.length||(gameState.tagMode==='and'?gameState.tags.every(t=>g.tags.includes(t)||g.legacyTags?.includes(t)):gameState.tags.some(t=>g.tags.includes(t)||g.legacyTags?.includes(t))))&&(offers(g).length>0||(!g.offers.length&&gameState.platform==='all'&&gameState.discount==='0'&&gameState.max===''&&!gameState.sale&&(!gameState.hideOwned||platforms.some(p=>!isOwned(g.id,p)))))).sort(compareGames);}
+function filterGames(){return games.filter(g=>(!gameState.favoriteOnly||personal.favorites.has(g.id))&&search(gameState.q,g.title,g.igdbQuery,g.description,g.tags,...(gameProfiles[g.id]?.editions||[]).flatMap(e=>[e.developers||[],e.publishers||[]]).flat())&&(!gameState.tags.length||(gameState.tagMode==='and'?gameState.tags.every(t=>g.tags.includes(t)||g.legacyTags?.includes(t)):gameState.tags.some(t=>g.tags.includes(t)||g.legacyTags?.includes(t))))&&(offers(g).length>0||(!g.offers.length&&gameState.platform==='all'&&!MevaPricing.priceRequired(gameState)&&(!gameState.hideOwned||platforms.some(p=>!isOwned(g.id,p)))))).sort(compareGames);}
 function sortControls(){return '<div class="sort-controls" role="group" aria-label="並び順"><label for="g-sort">並び順</label><select id="g-sort">'+opts([['discount','割引率'],['price','価格'],['savings','値下げ額'],['newest','新着'],['title','タイトル'],['saleStart','割引開始日'],['saleEnd','割引終了日']],gameState.sort)+'</select><div class="sort-direction" role="group" aria-label="並び順の方向"><button type="button" data-sort-direction="asc" aria-pressed="'+(gameState.direction==='asc')+'">↑ 昇順</button><button type="button" data-sort-direction="desc" aria-pressed="'+(gameState.direction==='desc')+'">↓ 降順</button></div></div>';}
 function bindGameSort(){
   document.querySelector('#g-sort').addEventListener('change',e=>{gameState.sort=e.target.value;gameRows();});
@@ -218,23 +237,29 @@ function bindGameSort(){
   }));
 }
 function urgentEnd(o,now=Date.now()){
-  if(!o||pct(o)<=0||!o.saleEnd)return '';
+  if(!MevaPricing.endingSoon(o,now))return '';
   const end=Date.parse(o.saleEnd),remaining=end-now;
   if(!Number.isFinite(end)||remaining<=0||remaining>48*3600000)return '';
   const day=t=>Math.floor((t+9*3600000)/86400000);
   return day(end)===day(now)?'本日終了':day(end)===day(now)+1?'明日終了':'48h以内';
 }
-// Compare confirmed public prices across all platforms. Membership prices have a separate minimum.
+// Compare eligible prices only; general prices take precedence over membership prices.
 const cheapestPlatforms=g=>priceSummary(g).cheapestPlatforms;
-function cardOffer(g,p,best=cheapestPlatforms(g)){
+function cardOffer(g,p,summary=priceSummary(g)){
+  const best=summary.cheapestPlatforms, constrained=gameState.platform!=='all'||gameState.hideOwned||MevaPricing.priceRequired(gameState);
+  const matches=summary.matching.some(o=>o.platform===p);
   const o=offer(g,p),ended=o&&expired(o),urgent=urgentEnd(o),lowest=best.has(p);
   const status=o?(ended?'終了':active(o)?urgent||'−'+pct(o)+'%':''):'';
-  const hint=o?(lowest?(o.memberOnly?'確認済み会員限定価格の最安：':'確認済み一般価格の最安：'):'')+(o.restoredRegular?'登録済み通常価格（終了日時経過）：':ended?'終了日時経過・前回価格：':'確認価格：')+money(o.price)+(active(o)?' ／ −'+pct(o)+'%':'')+(o.saleEnd?' ／ 終了 '+jpTime(o.saleEnd):'')+(o.memberOnly?' ／ 会員限定':''):'価格未確認';
-  const rowClass=['card-offer',lowest?'card-lowest':'',!o||ended?'card-inactive':'',urgent?'card-ending':''].filter(Boolean).join(' ');
+  const hint=o?(lowest?(o.memberOnly?'条件内の会員限定最安：':'条件内の一般価格最安：'):'')+(o.restoredRegular?'登録済み通常価格（終了日時経過）：':ended?'終了日時経過・前回価格：':'確認価格：')+money(o.price)+(active(o)?' ／ −'+pct(o)+'%':'')+(o.saleEnd?' ／ 終了 '+jpTime(o.saleEnd):'')+(o.memberOnly?' ／ 会員限定':''):'価格未確認';
+  const rowClass=['card-offer',constrained&&!matches?'card-filtered-out':'',lowest?'card-lowest':'',!o||ended?'card-inactive':'',urgent?'card-ending':''].filter(Boolean).join(' ');
   const statusClass=['card-status',urgent?'card-urgent':o&&active(o)?'card-discount '+heat(o):'',o?.memberOnly?'card-member':''].filter(Boolean).join(' ');
-  return '<div class="'+rowClass+'" title="'+esc(hint)+'"><span class="card-platform">'+esc(p)+'</span><span class="card-price '+(!o?'unknown':active(o)?'sale':'')+'">'+(o?money(o.price):'未確認')+'</span><span class="'+statusClass+'">'+esc(status)+(o?.memberOnly?'<small>会員</small>':'')+'</span></div>';
+  return '<div class="'+rowClass+'" data-platform="'+esc(p)+'" data-matches="'+matches+'" title="'+esc((constrained&&!matches?'絞り込み条件外 ／ ':'')+hint)+'"><span class="card-platform">'+esc(p)+'</span><span class="card-price '+(!o?'unknown':active(o)?'sale':'')+'">'+(o?money(o.price):'未確認')+'</span><span class="'+statusClass+'">'+esc(status)+(o?.memberOnly?'<small>会員</small>':'')+'</span></div>';
 }
-function gameRows(){syncListUrl('games');refreshFilterToggle('g');const filtered=filterGames();document.querySelector('#game-count').textContent=filtered.length+' / '+games.length+' 作品';const list=document.querySelector('#game-results');if(!filtered.length){list.innerHTML='<div class="empty">条件に一致するゲームがありません。</div>';return;}
+function gameRows(){syncListUrl('games');refreshFilterToggle('g');if(gameState.historyLow&&lowStatus!=='ready'){
+  const list=document.querySelector('#game-results');document.querySelector('#game-count').textContent=lowStatus==='error'?'取得失敗':'読み込み中…';
+  if(lowStatus==='error'){list.innerHTML='<div class="empty">掲載履歴最安のデータを取得できませんでした。<p><button type="button" class="secondary" id="retry-lows">再試行</button></p></div>';document.querySelector('#retry-lows').onclick=()=>{lowStatus='idle';gameRows();};}
+  else{list.innerHTML='<div class="empty">掲載履歴最安のデータを読み込み中…</div>';loadLowIndex();}return;
+}const filtered=filterGames();document.querySelector('#game-count').textContent=filtered.length+' / '+games.length+' 作品';const list=document.querySelector('#game-results');if(!filtered.length){list.innerHTML='<div class="empty">条件に一致するゲームがありません。</div>';return;}
 list.innerHTML='<div class="game-grid">'+filtered.map(g=>'<article class="game-card"><div class="game-cover-wrap"><a href="./games/'+encodeURIComponent(g.id)+'/" aria-label="'+esc(g.title)+'">'+thumb(g)+'</a>'+coverPersonal(g)+'</div><div class="card-body"><h3><a href="./games/'+encodeURIComponent(g.id)+'/" title="'+esc(g.title)+'">'+esc(g.title)+'</a></h3><div class="card-prices">'+platforms.map(p=>cardOffer(g,p)).join('')+'</div></div></article>').join('')+'</div>';
 }
 
@@ -258,13 +283,13 @@ function syncTagGroupCounts(){
 function gameTagFilter(){
   return '<fieldset class="multi-tags"><legend>特徴タグ</legend><div class="tag-filter-top"><span class="muted" id="g-tag-count">'+gameState.tags.length+'件選択中</span><div class="tag-mode" aria-label="タグの一致条件"><label><input type="radio" name="g-tag-mode" value="and" '+(gameState.tagMode==='and'?'checked':'')+'>すべて（AND）</label><label><input type="radio" name="g-tag-mode" value="or" '+(gameState.tagMode==='or'?'checked':'')+'>いずれか（OR）</label></div><button type="button" id="g-clear-tags" class="reset">タグ解除</button></div>'+groupedTags(gameState.tags)+'</fieldset>';
 }
-function renderGames(){app.innerHTML='<div class="section-head compact-head"><h1>ゲーム一覧</h1><div class="compact-counts"><span id="game-count" class="muted" role="status"></span><span class="muted">セール中 <strong>'+games.filter(g=>priceSummary(g).hasActiveSale).length+'</strong></span></div></div><form class="filters compact-filters" id="game-filters"><div class="filter-top">'+input('g-q',gameState.q,'タイトル・特徴・開発元を検索')+filterToggle('g',gameFiltersOpen)+copyListButton('games')+'</div><div class="filter-options" id="g-options"'+(gameFiltersOpen?'':' hidden')+'>'+select('g-platform','機種',[['all','全機種'],...platforms.map(p=>[p,p])],gameState.platform)+select('g-discount','割引率',[['0','指定なし'],...[10,20,30,40,50,60,70,75,80,90].map(n=>[n,n+'%以上'])],gameState.discount)+select('g-max','価格上限',[['','指定なし'],...[500,1000,1500,2000,3000,5000].map(n=>[n,money(n)+'以下'])],gameState.max)+gameTagFilter()+'<label class="check"><input id="g-hideOwned" type="checkbox" '+(gameState.hideOwned?'checked':'')+'>購入済みを除外</label><button class="reset" type="button" id="g-reset">リセット</button></div></form><div class="list-quick" aria-label="よく使う絞り込み"><label class="check"><input id="g-sale" type="checkbox" '+(gameState.sale?'checked':'')+'>セール中のみ</label><label class="check"><input id="g-favoriteOnly" type="checkbox" '+(gameState.favoriteOnly?'checked':'')+'>お気に入りのみ</label></div>'+sortControls()+'<div id="game-results"></div><p class="note">※価格は各ストアの最終確認時点の情報です。リアルタイムの価格を保証するものではありません。「未確認」は非対応を意味しません。画像未取得の作品には代替アイコンを表示します。カードには価格・割引率の概要を表示します。終了日時や公式ストアなどは作品詳細で確認できます。終了日時を過ぎたセールは通常価格が登録済みならその価格に切り替え、未登録なら前回価格として表示します。</p>';
-bindFilterToggle('g');document.querySelector('#game-filters').addEventListener('submit',e=>e.preventDefault());for(const k of ['q','platform','discount','max','sale','favoriteOnly','hideOwned']){const el=document.querySelector('#g-'+k);el.addEventListener(k==='q'?'input':'change',()=>{gameState[k]=el.type==='checkbox'?el.checked:el.value;gameRows();});}
+function renderGames(){app.innerHTML='<div class="section-head compact-head"><h1>ゲーム一覧</h1><div class="compact-counts"><span id="game-count" class="muted" role="status"></span><span class="muted">セール中 <strong>'+games.filter(g=>priceSummary(g).hasActiveSale).length+'</strong></span></div></div><form class="filters compact-filters" id="game-filters"><div class="filter-top">'+input('g-q',gameState.q,'タイトル・特徴・開発元を検索')+filterToggle('g',gameFiltersOpen)+copyListButton('games')+'</div><div class="filter-options" id="g-options"'+(gameFiltersOpen?'':' hidden')+'>'+select('g-platform','機種',[['all','全機種'],...platforms.map(p=>[p,p])],gameState.platform)+select('g-discount','割引率',[['0','指定なし'],...[10,20,30,40,50,60,70,75,80,90].map(n=>[n,n+'%以上'])],gameState.discount)+select('g-max','価格上限',[['','指定なし'],...[500,1000,1500,2000,3000,5000].map(n=>[n,money(n)+'以下'])],gameState.max) +select('g-minSavings','値下げ額',[['','指定なし'],...savingsOptions.slice(1).map(n=>[n,money(Number(n))+'以上'])],gameState.minSavings)+'<fieldset class="sale-filter-group"><legend>価格・セール条件</legend>'+[['generalOnly','一般価格のみ（会員限定・条件不明を除外）'],['historyLow','掲載履歴最安（更新・同額）'],['endingSoon','48時間以内に終了']].map(([k,label])=>'<label class="check"><input id="g-'+k+'" type="checkbox" '+(gameState[k]?'checked':'')+'>'+label+'</label>').join('')+'<p class="note">掲載履歴最安は同じ機種・会員条件で過去の比較記録があるセールのみ。条件に合わない機種は薄く表示します。</p></fieldset>'+gameTagFilter()+'<label class="check"><input id="g-hideOwned" type="checkbox" '+(gameState.hideOwned?'checked':'')+'>購入済みを除外</label><button class="reset" type="button" id="g-reset">リセット</button></div></form><div class="list-quick" aria-label="よく使う絞り込み"><label class="check"><input id="g-sale" type="checkbox" '+(gameState.sale?'checked':'')+'>セール中のみ</label><label class="check"><input id="g-favoriteOnly" type="checkbox" '+(gameState.favoriteOnly?'checked':'')+'>お気に入りのみ</label></div>'+sortControls()+'<div id="game-results"></div><p class="note">※価格は各ストアの最終確認時点の情報です。リアルタイムの価格を保証するものではありません。「未確認」は非対応を意味しません。画像未取得の作品には代替アイコンを表示します。カードには価格・割引率の概要を表示します。終了日時や公式ストアなどは作品詳細で確認できます。終了日時を過ぎたセールは通常価格が登録済みならその価格に切り替え、未登録なら前回価格として表示します。</p>';
+bindFilterToggle('g');document.querySelector('#game-filters').addEventListener('submit',e=>e.preventDefault());for(const k of ['q','platform','discount','max','sale','favoriteOnly','hideOwned','generalOnly','historyLow','endingSoon','minSavings']){const el=document.querySelector('#g-'+k);el.addEventListener(k==='q'?'input':'change',()=>{gameState[k]=el.type==='checkbox'?el.checked:el.value;gameRows();});}
 const syncTags=()=>{gameState.tags=[...document.querySelectorAll('input[name="g-tags"]:checked')].map(el=>el.value);document.querySelector('#g-tag-count').textContent=gameState.tags.length+'件選択中';syncTagGroupCounts();gameRows();};
 document.querySelectorAll('input[name="g-tags"]').forEach(el=>el.addEventListener('change',syncTags));
 document.querySelectorAll('input[name="g-tag-mode"]').forEach(el=>el.addEventListener('change',()=>{if(el.checked){gameState.tagMode=el.value;gameRows();}}));
 document.querySelector('#g-clear-tags').onclick=()=>{document.querySelectorAll('input[name="g-tags"]').forEach(el=>el.checked=false);syncTags();};
-document.querySelector('#g-reset').onclick=()=>{Object.assign(gameState,{q:'',platform:'all',discount:'0',max:'',tags:[],tagMode:'and',sale:false,favoriteOnly:false,hideOwned:false});renderGames();};bindGameSort();gameRows();}
+document.querySelector('#g-reset').onclick=()=>{Object.assign(gameState,{q:'',platform:'all',discount:'0',max:'',tags:[],tagMode:'and',sale:false,favoriteOnly:false,hideOwned:false,generalOnly:false,historyLow:false,endingSoon:false,minSavings:''});renderGames();};bindGameSort();gameRows();}
 const map=()=>'<div class="map" aria-hidden="true">'+['001111011100','011111111110','111001100111','011111111110','001110011100'].join('').split('').map((s,i)=>'<i class="'+(s==='0'?'off':i===15||i===45?'special':'')+'"></i>').join('')+'</div>';
 const searchMonths=new Map(),badgeMonths=new Map();
 let blogLimit=12,blogScroll=0;

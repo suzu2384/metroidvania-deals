@@ -284,3 +284,11 @@ footer:before{content:"";display:block;height:8px;background:repeating-linear-gr
 .history-records th,.history-records td{padding:4px;border-bottom:1px solid var(--line);text-align:left}
 .history-records td:nth-child(n+2){text-align:right;white-space:nowrap}
 @media(max-width:400px){.price-history-panel{padding:6px}.history-toolbar{gap:4px}.history-toolbar select{font-size:12px}.history-stats strong{font-size:13px}.history-stats small{font-size:9px}}
+
+/* v1.27: price conditions stay inside the existing collapsible filter. */
+.sale-filter-group{flex:1 1 100%;min-width:0;border:1px solid var(--line);border-radius:7px;margin:0;padding:6px 9px;display:flex;flex-wrap:wrap;gap:6px 14px}
+.sale-filter-group legend{font-size:12px;font-weight:700;color:var(--muted);padding:0 4px}
+.sale-filter-group .check{font-size:12px;white-space:normal;min-width:0}
+.sale-filter-group .note{flex-basis:100%;margin:0;font-size:10px}
+.card-filtered-out .card-platform,.card-filtered-out .card-price,.card-filtered-out .card-status{color:var(--muted);font-weight:400;background:transparent}
+.card-filtered-out{box-shadow:none;background:transparent}
