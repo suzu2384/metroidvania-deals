@@ -30,6 +30,8 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    outputs:
+      manifest_sha: ${{ steps.generate.outputs.manifest_sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,6 +41,7 @@ jobs:
         with:
           node-version: '22'
       - name: Generate and validate
+        id: generate
         shell: bash
         env:
           IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
@@ -100,7 +103,9 @@ jobs:
             cp -a googleae80838755ae8e00.html _site/
           fi
           touch _site/.nojekyll
-          printf '{"commit":"%s","sourceCommit":"%s"}\n' "$(git rev-parse HEAD)" "$GITHUB_SHA" > _site/deployment.json
+          python3 scripts/verify-publish.py --self-test
+          python3 scripts/verify-publish.py --manifest _site --commit "$(git rev-parse HEAD)" --source-commit "$GITHUB_SHA"
+          echo "manifest_sha=$(sha256sum _site/deployment.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Upload validated static site
         uses: actions/upload-pages-artifact@v3
         with:
@@ -109,10 +114,37 @@ jobs:
     if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: https://suzu2384.github.io/metroidvania-deals/
     steps:
-      - name: Deploy validated site
-        id: deployment
+      - name: Deploy validated site (attempt 1)
+        id: deployment1
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+      - name: Backoff before second attempt
+        if: steps.deployment1.outcome != 'success'
+        run: sleep 20
+      - name: Deploy validated site (attempt 2)
+        id: deployment2
+        if: steps.deployment1.outcome != 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Backoff before final attempt
+        if: steps.deployment1.outcome != 'success' && steps.deployment2.outcome != 'success'
+        run: sleep 40
+      - name: Deploy validated site (attempt 3)
+        id: deployment3
+        if: steps.deployment1.outcome != 'success' && steps.deployment2.outcome != 'success'
+        uses: actions/deploy-pages@v4
+      - name: Check out verification script
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify public article and data
+        env:
+          EXPECTED_MANIFEST_SHA: ${{ needs.build.outputs.manifest_sha }}
+        run: |
+          python3 scripts/verify-publish.py --verify "$EXPECTED_MANIFEST_SHA"

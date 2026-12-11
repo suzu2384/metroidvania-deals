@@ -50,7 +50,7 @@ GitHub の Settings → Pages → Build and deployment → Source を **GitHub A
 - `scripts/validate-data.py`: 月別記事・索引・参照ID・価格履歴・RSSの整合性検証。旧単一ファイルはGit履歴にのみ残る。
 
 ## 日次更新と公開
-監視タスクの書き込み対象は `data/games.json` と当月の `data/posts/YYYY-MM.json` のみ。`Build and publish validated site` がmainのサイト関連ファイルへのpushごとに最新mainを取得し、IGDB画像・価格履歴・索引・RSSを生成、検証、変更のある生成物だけをコミットする。競合時は最新mainから再生成する。検証成功時のみ静的サイト成果物をアップロードし、後続deployジョブで公開する。GITHUB_TOKENによる生成物コミット後、同じ実行内で公開する。公開された `deployment.json` でコミットを確認できる。IGDB取得失敗は既存画像のまま続行するが、データ検証失敗時は公開しない。
+監視タスクの書き込み対象は `data/games.json` と当月の `data/posts/YYYY-MM.json` のみ。`Build and publish validated site` がmainのサイト関連ファイルへのpushごとに最新mainを取得し、IGDB画像・価格履歴・索引・RSSを生成、検証、変更のある生成物だけをコミットする。競合時は最新mainから再生成する。検証成功時のみ静的サイト成果物をアップロードし、後続deployジョブで公開する。GITHUB_TOKENによる生成物コミット後、同じ実行内で公開する。公開された `deployment.json` でコミット・最新記事ID・検証対象ファイルのSHA-256を確認できる。IGDB取得失敗は既存画像のまま続行するが、データ検証失敗時は公開しない。
 
 対象機種は Switch、PS（PS4/PS5）、Steam、Xbox（Xbox One・Series X/S）。各 offers は platform（Xbox は `Xbox`）、price（税込円）、discount（確認済みの整数%）、regular（不明なら null）、saleStart（公式等で確認できた割引開始日時、JSTのISO 8601または日付のみのYYYY-MM-DD、不明ならnullまたは省略）、saleEnd（JSTのISO 8601、不明なら null）、url（公式ストア）、checkedAt、memberOnly を持つ。未確認値を逆算や推測で補わない。saleStartにcheckedAtや記事掲載日を代用しない。日付順は開催中かつ現在の絞り込み対象のセールを使用し、全機種の場合は最新の開始日・最も近い終了日を代表値とする。日付不明・非セールは昇順・降順とも末尾に置く。開始日の取得は通常の監視時に判明した情報に限り、既存作品の開始日だけを調べる追加調査は行わない。記事の entries は掲載時点のタイトル・紹介・価格のスナップショットを保持し、最新価格に更新しても過去記事は書き換えない。
 ゲーム一覧・作品詳細では既知の終了日時を過ぎたセールをセール中・割引率の対象から外す。通常価格（regular）が確認済みなら描画時に通常価格・割引0%へ切り替え、価格の絞り込み・並び順にも反映する。通常価格が不明なら前回のセール価格を終了済みとして表示し、価格絞り込み・並び順の有効価格には含めない。元データと過去記事は保持する。終了日時が既知のセールは終了確認だけを目的とした再調査・書き換えを行わず、新セールや別途確認できた価格変更のみ更新する。価格は確認時点の値であり、リアルタイム保証はしない。未確認機種は未確認と表示する。
@@ -68,7 +68,7 @@ GitHub の Settings → Pages → Build and deployment → Source を **GitHub A
 
 Actionsの `Build and publish validated site` をmainで手動実行すると未取得画像の取得と全データ生成・検証・公開を行います。旧画像取得・価格履歴の個別ワークフローは統合済みです。`igdbQuery` は任意の検索用正式タイトル、`igdbId` は取得済みのIGDB作品ID（明示的な指定にも使用可）、`igdbImageId` はカバー画像IDです。タイトルの一致する候補が一意でない場合は自動登録せず、手動でIDを確認します。`igdbDisabled: true` で取得・表示を停止できます。画像ファイルや認証情報はコミットせず、取得した画像IDだけを参照します。画像データ更新ではVERSIONを変更しません。
 
-公開失敗時はActionsの実行結果を確認し、原因を解消して統合ワークフローをmainで再実行してください。収益化前にはIGDBへの商用利用確認が必要です。第三者の画像権利は別途尊重し、削除要請には対象作品の画像掲載を停止して対応します。
+デプロイが一時的に失敗した場合は同じ検証済み成果物を最大3回（初回＋再試行2回、20秒・40秒の間隔）公開する。成功後は公開サイトの `deployment.json` がビルド時のハッシュと一致することを確認し、トップHTML・ゲーム一覧データ・記事索引・全記事RSS・最新記事の月別データと個別HTMLを取得して内容ハッシュを検証する。反映遅延は最大12回・約4分の再確認で吸収し、一致しなければActionsを失敗扱いにする。日次監視の再調査は不要。データ検証自体が失敗した場合は公開しない。すべての再試行が失敗した場合はActionsの実行結果を確認し、原因を解消して統合ワークフローをmainで再実行してください。収益化前にはIGDBへの商用利用確認が必要です。第三者の画像権利は別途尊重し、削除要請には対象作品の画像掲載を停止して対応します。
 
 ## SEO・共有
 共通OGP（1200×630 PNG）、favicon、canonical、WebSite JSON-LD、robots.txt、ルートのsitemap.xmlを公開。記事・作品詳細の共有はXの投稿画面・LINE・URLコピー・対応端末のWeb Share APIを使う。API課金や自動投稿は不要。v1.23では作品・記事別の静的HTMLと個別title/description/canonical/OGP/JSON-LDを公開する。画像は既存IGDBカバー（未取得時は共通OGP）を使い、画像の新規生成・API追加はしない。Google Search Consoleに送信済みのsitemap.xmlは同じURLで自動更新する。
