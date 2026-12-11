@@ -1,0 +1,66 @@
+'use strict';
+// Run actual Chromium layout and pointer tests against the repository, without external requests.
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http=require('node:http'),{spawn,spawnSync}=require('node:child_process'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),profile=fs.mkdtempSync(path.join(os.tmpdir(),'meva-ui-'));
+const browser=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(x=>spawnSync('which',[x]).status===0);
+if(!browser)throw Error('Chromium/Chrome required');
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+const server=http.createServer((req,res)=>{
+  const file=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));
+  if(!file.startsWith(root+path.sep)){res.writeHead(404).end();return;}
+  if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return;}
+  const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.png':'image/png','.svg':'image/svg+xml'};
+  res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
+});
+let chrome,socket;
+async function main(){
+  await new Promise(r=>server.listen(0,'127.0.0.1',r));
+  chrome=spawn(browser,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
+  const portFile=path.join(profile,'DevToolsActivePort');
+  for(let i=0;i<100&&!fs.existsSync(portFile);i++)await delay(100);
+  const port=fs.readFileSync(portFile,'utf8').split('\n')[0];
+  const pages=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+  socket=new WebSocket(pages.find(p=>p.type==='page').webSocketDebuggerUrl);
+  await new Promise((r,j)=>{socket.addEventListener('open',r,{once:true});socket.addEventListener('error',j,{once:true});});
+  let seq=0;const pending=new Map();
+  socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(!m.id||!pending.has(m.id))return;const [r,j]=pending.get(m.id);pending.delete(m.id);m.error?j(Error(m.error.message)):r(m.result);});
+  const call=(method,params={})=>new Promise((r,j)=>{const id=++seq;pending.set(id,[r,j]);socket.send(JSON.stringify({id,method,params}));});
+  const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value;};
+  const waitFor=async expression=>{for(let i=0;i<100;i++){if(await evaluate(expression))return;await delay(100);}throw Error('Timed out: '+expression);};
+  await call('Network.enable');
+  await call('Network.setBlockedURLs',{urls:['https://*','http://images.igdb.com/*']});
+  await call('Page.enable');
+  const viewport=(width,height)=>call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
+  const base='http://127.0.0.1:'+server.address().port+'/index.html';
+  await viewport(1280,900);
+  await call('Page.navigate',{url:base+'#games'});
+  await waitFor('document.querySelectorAll(".game-card").length>10');
+  const favorite=await evaluate(String.raw`
+    (()=>{const c=document.querySelector('.game-card'),b=c.querySelector('.favorite-toggle'),thumb=c.querySelector('.thumb');
+      let img=thumb.querySelector('.thumb-image');if(!img){img=document.createElement('img');img.className='thumb-image';thumb.append(img);}
+      img.src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="150"><rect width="100" height="150" fill="red"/></svg>';
+      b.scrollIntoView({block:'center'});const r=b.getBoundingClientRect();return {id:b.dataset.favorite,x:r.x+r.width/2,y:r.y+r.height/2,hit:document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)===b};})()
+  `);
+  assert.equal(favorite.hit,true,'favorite button covered by image');
+  await call('Input.dispatchMouseEvent',{type:'mousePressed',x:favorite.x,y:favorite.y,button:'left',clickCount:1});
+  await call('Input.dispatchMouseEvent',{type:'mouseReleased',x:favorite.x,y:favorite.y,button:'left',clickCount:1});
+  await waitFor('document.querySelector("[data-favorite=\\"'+favorite.id+'\\"]")?.getAttribute("aria-pressed")==="true"');
+  assert.equal(await evaluate('document.querySelector("#game-dialog").open'),false,'favorite must not open modal');
+  await evaluate('location.hash="#game/blasphemous"');
+  await waitFor('document.querySelector("#game-dialog").open&&document.querySelectorAll(".detail-offer").length===4');
+  await waitFor('document.querySelectorAll(".history-low").length>0');
+  for(const width of [1280,768,641,640,375,320]){
+    await viewport(width,900);await delay(100);
+    const layout=await evaluate(String.raw`
+      (()=>{const rows=[...document.querySelectorAll('.detail-offer')],rect=e=>e.getBoundingClientRect(),dialog=document.querySelector('#game-dialog'),hero=document.querySelector('.detail-hero'),cover=rect(hero.querySelector('.thumb')),intro=rect(hero.querySelector('.detail-intro')),prices=rect(document.querySelector('.detail-prices')),body=document.querySelector('.dialog-body'),header=document.querySelector('.header-inner'),theme=rect(document.querySelector('.theme-control')),nav=rect(header.querySelector('nav')),brand=rect(header.querySelector('.brand'));
+      const overlaps=rows.flatMap((r,i)=>{const a=rect(r);return [...r.children].filter(e=>{const b=rect(e);return b.width>0&&b.height>0&&(b.bottom>a.bottom+1||b.top<a.top-1||b.right>a.right+1||b.left<a.left-1);}).map(e=>i+':'+e.className);});
+      return {overlaps,heights:rows.map(r=>rect(r).height),heroOk:cover.right<=intro.left+1&&Math.max(cover.bottom,intro.bottom)<=prices.top+1,bodyOk:body.scrollWidth<=body.clientWidth+1,modalOk:rect(dialog).width<=innerWidth,headerOk:innerWidth>640?theme.left>=nav.right-1:theme.left>=brand.right-1&&nav.top>=theme.bottom-1,headerFits:header.scrollWidth<=header.clientWidth+1};})()
+    `);
+    assert.deepEqual(layout.overlaps,[],width+'px price cells overflow '+JSON.stringify(layout));
+    assert.ok(Math.max(...layout.heights)-Math.min(...layout.heights)<=1,width+'px price row heights');
+    assert.ok(layout.heroOk&&layout.bodyOk&&layout.modalOk&&layout.headerOk&&layout.headerFits,width+'px '+JSON.stringify(layout));
+  }
+  console.log('Browser UI tests passed: 1280/768/641/640/375/320px, cover favorite, price history, header.');
+}
+main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{socket?.close();chrome?.kill();server.close();await delay(250);try{fs.rmSync(profile,{recursive:true,force:true});}catch{}});
+setTimeout(()=>{if(server.listening){console.error('UI tests timed out');chrome?.kill();process.exit(1);}},60000).unref();

@@ -66,6 +66,7 @@ jobs:
             python3 scripts/update-price-history.py
             python3 scripts/generate-site-data.py
             python3 scripts/validate-data.py
+            node scripts/test-ui.cjs
             git add data/price-record-index.json data/games.json data/posts/index.json data/posts/monitor-listing-index.json data/posts/search/ data/posts/badges/ data/price-history/ feed*.xml
             if git diff --cached --quiet; then
               git fetch origin main
