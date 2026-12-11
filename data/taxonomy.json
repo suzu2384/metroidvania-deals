@@ -228,6 +228,62 @@
       "category": "format",
       "criteria": "複数の独立したゲーム本編を一つの商品に収録している。",
       "aliases": []
+    },
+    {
+      "id": "movement",
+      "label": "移動アクション",
+      "category": "gameplay",
+      "criteria": "移動そのものに固有の操作・仕組みがあり、ルート攻略の主要な特徴となる。一般的な二段ジャンプだけでは付与しない。",
+      "aliases": []
+    },
+    {
+      "id": "transformation",
+      "label": "変身・能力切替",
+      "category": "gameplay",
+      "criteria": "変身や異なるキャラクター・形態の切替が探索や戦闘の主要な攻略手段となる。",
+      "aliases": []
+    },
+    {
+      "id": "combo-combat",
+      "label": "コンボ戦闘",
+      "category": "difficulty",
+      "criteria": "技の連係・コンボを組み立てる戦闘が主要な遊びとして確認できる。",
+      "aliases": []
+    },
+    {
+      "id": "mining",
+      "label": "採掘",
+      "category": "gameplay",
+      "criteria": "地形を掘ることや資源採掘が探索・成長の中心となる。",
+      "aliases": []
+    },
+    {
+      "id": "horror",
+      "label": "ホラー",
+      "category": "world",
+      "criteria": "恐怖やサバイバルホラーを主要なテーマ・ゲーム性として掲げている。",
+      "aliases": []
+    },
+    {
+      "id": "time-manipulation",
+      "label": "時間操作",
+      "category": "gameplay",
+      "criteria": "時間の停止・巻き戻しなど時間操作そのものが主要な攻略手段である。",
+      "aliases": []
+    },
+    {
+      "id": "parry",
+      "label": "パリィ",
+      "category": "difficulty",
+      "criteria": "敵の攻撃にタイミングを合わせて受け流す戦闘が主要な特徴として確認できる。",
+      "aliases": []
+    },
+    {
+      "id": "creature-collection",
+      "label": "モンスター育成",
+      "category": "progression",
+      "criteria": "モンスターを集め育成し、戦闘や探索に活用することが主要な遊びである。",
+      "aliases": []
     }
   ]
 }

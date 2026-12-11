@@ -37,6 +37,10 @@ def validate_taxonomy(games):
             assert key not in lookup or lookup[key] == tag["id"], f"Ambiguous tag alias: {name}"
             lookup[key] = tag["id"]
     for game in games:
+        assert isinstance(game["tags"], list) and all(isinstance(t, str) and t.strip() for t in game["tags"]), f"Invalid game tags: {game['id']}"
+        assert len(game["tags"]) == len(set(game["tags"])), f"Duplicate game tags: {game['id']}"
+        assert isinstance(game["description"], str) and game["description"].strip(), f"Missing description: {game['id']}"
+        assert all(t in labels for t in game.get("legacyTags", [])), f"Invalid legacy tag: {game['id']}"
         for name in game["tags"]:
             if tag_key(name) not in lookup:
                 print(f"WARNING: Unknown game tag: {game['id']}: {name}")

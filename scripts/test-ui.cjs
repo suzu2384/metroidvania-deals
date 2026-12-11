@@ -35,6 +35,13 @@ async function main(){
   await viewport(1280,900);
   await call('Page.navigate',{url:base+'#games'});
   await waitFor('document.querySelectorAll(".game-card").length>10');
+  const filterCheck=await evaluate(`(()=>{const p=MevaPricing.aggregate([{platform:'Steam',price:100,regular:200,discount:50,memberOnly:false,saleEnd:null}]);return p.price===100&&p.discount===50&&p.cheapestPlatforms.has('Steam');})()`);
+  assert.equal(filterCheck,true,'pricing module must load before app');
+  await evaluate('location.hash="#games?tags="+encodeURIComponent("アクション")');
+  await waitFor('document.querySelector("input[name=\\'g-tags\\'][value=\\'アクション\\']")?.checked===true');
+  assert.ok(await evaluate('document.querySelectorAll(".game-card").length>0'),'legacy tag URL must remain usable');
+  await evaluate('location.hash="#games"');
+  await waitFor('document.querySelectorAll(".game-card").length>10');
   const favorite=await evaluate(String.raw`
     (()=>{const c=document.querySelector('.game-card'),b=c.querySelector('.favorite-toggle'),thumb=c.querySelector('.thumb');
       let img=thumb.querySelector('.thumb-image');if(!img){img=document.createElement('img');img.className='thumb-image';thumb.append(img);}

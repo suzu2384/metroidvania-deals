@@ -28,12 +28,15 @@ jobs:
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
           tag="v$version"
           node --check assets/app.js
+          node --check assets/pricing.js
+          node scripts/test-pricing.cjs
           node scripts/test-monitor-update.cjs
           node --check scripts/update-igdb-covers.mjs
           node scripts/update-igdb-covers.mjs --self-test
           python3 scripts/update-price-history.py --self-test
           python3 scripts/generate-site-data.py
           python3 scripts/validate-data.py
+          node scripts/test-ui.cjs
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "$tag already exists; no changes made."
             exit 0

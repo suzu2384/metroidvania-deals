@@ -3,7 +3,6 @@
     "id": "outbuddies-dx",
     "title": "アウトバディーズDX",
     "tags": [
-      "探索重視",
       "協力プレイ",
       "海底"
     ],
@@ -40,7 +39,6 @@
     "id": "axiom-verge",
     "title": "Axiom Verge",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "異星世界を探索するSF作品。武器や環境を書き換える能力で道を開く。",
@@ -66,7 +64,6 @@
     "id": "blasphemous",
     "title": "Blasphemous（ブラスフェマス）",
     "tags": [
-      "探索重視",
       "高難度",
       "ダークファンタジー"
     ],
@@ -113,8 +110,8 @@
     "id": "prince-of-persia-lost-crown",
     "title": "プリンス オブ ペルシャ 失われた王冠",
     "tags": [
-      "探索重視",
-      "アクション"
+      "足場アクション",
+      "時間操作"
     ],
     "description": "時間・空間を操る能力で探索。軽快な戦闘と足場アクションが特徴。",
     "color": "#b48950",
@@ -143,7 +140,10 @@
     ],
     "igdbQuery": "Prince of Persia: The Lost Crown",
     "igdbId": 252476,
-    "igdbImageId": "co6lli"
+    "igdbImageId": "co6lli",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "mega-man-zero-zx-legacy-collection",
@@ -215,7 +215,8 @@
     "tags": [
       "探索重視",
       "高難度",
-      "ダークファンタジー"
+      "ダークファンタジー",
+      "育成"
     ],
     "description": "地下王国ハロウネストを探索し、能力やチャームを獲得して行動範囲を広げる。",
     "color": "#536583",
@@ -240,7 +241,6 @@
     "id": "hollow-knight-silksong",
     "title": "Hollow Knight: Silksong（ホロウナイト: シルクソング）",
     "tags": [
-      "探索重視",
       "高難度",
       "ダークファンタジー"
     ],
@@ -267,7 +267,6 @@
     "id": "ori-and-the-blind-forest",
     "title": "Ori and the Blind Forest",
     "tags": [
-      "探索重視",
       "足場アクション",
       "ファンタジー"
     ],
@@ -299,9 +298,7 @@
     "id": "metroid-dread",
     "title": "メトロイド ドレッド",
     "tags": [
-      "探索重視",
-      "SF",
-      "アクション"
+      "SF"
     ],
     "description": "サムスが惑星ZDRを探索し、装備や能力を獲得しながら脅威に立ち向かう。",
     "color": "#485e7f",
@@ -309,13 +306,15 @@
     "offers": [],
     "igdbQuery": "Metroid Dread",
     "igdbId": 15698,
-    "igdbImageId": "coba9g"
+    "igdbImageId": "coba9g",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "bloodstained-ritual-of-the-night",
     "title": "Bloodstained: Ritual of the Night（ブラッドステインド: リチュアル・オブ・ザ・ナイト）",
     "tags": [
-      "探索重視",
       "ダークファンタジー",
       "育成"
     ],
@@ -331,7 +330,6 @@
     "id": "ender-lilies",
     "title": "ENDER LILIES: Quietus of the Knights",
     "tags": [
-      "探索重視",
       "高難度",
       "ダークファンタジー"
     ],
@@ -368,7 +366,6 @@
     "id": "ender-magnolia",
     "title": "ENDER MAGNOLIA: Bloom in the Mist",
     "tags": [
-      "探索重視",
       "ダークファンタジー",
       "育成"
     ],
@@ -397,7 +394,8 @@
     "tags": [
       "探索重視",
       "ファンタジー",
-      "育成"
+      "育成",
+      "手描き"
     ],
     "description": "手描きの広大な世界を探索し、武器や移動能力を獲得しながら物語を進める。",
     "color": "#528aa6",
@@ -412,7 +410,6 @@
     "title": "悪魔城ドラキュラ Dominus Collection",
     "tags": [
       "コレクション",
-      "探索重視",
       "ダークファンタジー"
     ],
     "description": "探索型の悪魔城ドラキュラシリーズ3作品を中心に収録したコレクション。",
@@ -438,8 +435,8 @@
     "id": "bo-path-of-the-teal-lotus",
     "title": "ボウと月夜の碧い花",
     "tags": [
-      "探索重視",
-      "和風"
+      "和風",
+      "移動アクション"
     ],
     "description": "妖怪や伝承をモチーフにした世界を、空中アクションを駆使して探索する。",
     "color": "#578a89",
@@ -453,7 +450,6 @@
     "id": "voidwrought",
     "title": "Voidwrought",
     "tags": [
-      "探索重視",
       "ダークファンタジー"
     ],
     "description": "異形の世界を探索し、遺物と能力を集める。",
@@ -468,8 +464,9 @@
     "id": "blasphemous-2",
     "title": "ブラスフェマス 2",
     "tags": [
-      "探索重視",
-      "高難度"
+      "高難度",
+      "ダークファンタジー",
+      "変身・能力切替"
     ],
     "description": "多彩な武器と能力を使い分け、宗教的な幻想世界を探索する。",
     "color": "#578a89",
@@ -494,8 +491,9 @@
     "id": "deaths-gambit",
     "title": "Death's Gambit: Afterlife",
     "tags": [
-      "探索重視",
-      "高難度"
+      "高難度",
+      "ダークファンタジー",
+      "RPG"
     ],
     "description": "死と不死をめぐるダークファンタジーの探索型アクションRPG。",
     "color": "#578a89",
@@ -509,7 +507,6 @@
     "id": "ultros",
     "title": "ULTROS",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "サイケデリックな宇宙世界で戦闘と植物育成を組み合わせる。",
@@ -535,7 +532,6 @@
     "id": "beholgar-2",
     "title": "Beholgar 2",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "剣と魔法を使うレトロ風の探索型アクション。",
@@ -550,7 +546,6 @@
     "id": "cosmos-bit",
     "title": "Cosmos Bit",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "宇宙を舞台としたレトロ風の探索アクション。",
@@ -565,7 +560,6 @@
     "id": "zapling-bygone",
     "title": "Zapling Bygone",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "異星の生物を操作し、倒した敵の能力を活用する。",
@@ -579,24 +573,24 @@
   {
     "id": "plus-ultra-legado",
     "title": "Plus Ultra: Legado",
-    "tags": [
-      "探索重視",
-      "アクション"
-    ],
+    "tags": [],
     "description": "コミック風の表現が特徴の探索型アクション。",
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
     "igdbQuery": "Plus Ultra: Legado",
     "igdbId": 276828,
-    "igdbImageId": "coae9i"
+    "igdbImageId": "coae9i",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "wonder-boy-dragons-trap",
     "title": "Wonder Boy: The Dragon's Trap",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "変身・能力切替"
     ],
     "description": "異なる姿への変身能力を使って探索する名作のリメイク。",
     "color": "#578a89",
@@ -608,7 +602,6 @@
     "id": "islets",
     "title": "Islets",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "空に浮かぶ島々をつなぎながら世界を探索する。",
@@ -623,7 +616,6 @@
     "id": "isles-of-sea-and-sky",
     "title": "Isles of Sea and Sky",
     "tags": [
-      "探索重視",
       "パズル"
     ],
     "description": "島々で新たな仕掛けを解く探索型パズルアドベンチャー。",
@@ -638,8 +630,7 @@
     "id": "and-all-would-cry-beware",
     "title": "And All Would Cry Beware!",
     "tags": [
-      "探索重視",
-      "アクション"
+      "3D"
     ],
     "description": "一人称視点で未知のエリアを探索するアクション。",
     "color": "#578a89",
@@ -647,14 +638,18 @@
     "offers": [],
     "igdbQuery": "And All Would Cry Beware!",
     "igdbId": 117627,
-    "igdbImageId": "co2csr"
+    "igdbImageId": "co2csr",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "sundered",
     "title": "Sundered: エルドリッチエディション",
     "tags": [
-      "探索重視",
-      "ダークファンタジー"
+      "ダークファンタジー",
+      "手描き",
+      "育成"
     ],
     "description": "手描きの異形世界で能力を強化しながら探索する。",
     "color": "#578a89",
@@ -668,8 +663,8 @@
     "id": "blaster-master-zero",
     "title": "ブラスターマスター ゼロ",
     "tags": [
-      "探索重視",
-      "SF"
+      "SF",
+      "変身・能力切替"
     ],
     "description": "戦車と主人公を使い分けて地下世界を探索する。",
     "color": "#578a89",
@@ -683,8 +678,8 @@
     "id": "blaster-master-zero-2",
     "title": "ブラスターマスター ゼロ2",
     "tags": [
-      "探索重視",
-      "SF"
+      "SF",
+      "変身・能力切替"
     ],
     "description": "戦車と生身のアクションを切り替え、さまざまな惑星を巡る。",
     "color": "#578a89",
@@ -698,7 +693,6 @@
     "id": "blaster-master-zero-3",
     "title": "ブラスターマスター ゼロ3",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "次元を越える仕掛けを活用する探索アクション。",
@@ -713,7 +707,6 @@
     "id": "ebenezer-and-the-invisible-world",
     "title": "Ebenezer and the Invisible World",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "幽霊の力を借りながらヴィクトリア朝のロンドンを探索する。",
@@ -728,7 +721,6 @@
     "id": "unworthy",
     "title": "Unworthy",
     "tags": [
-      "探索重視",
       "高難度"
     ],
     "description": "ジャンプを使わない戦闘と探索が特徴の暗い世界のアクション。",
@@ -743,7 +735,6 @@
     "id": "stardust-demon",
     "title": "Stardust Demon",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "異星の世界を巡るレトロ風の探索アクション。",
@@ -758,7 +749,6 @@
     "id": "awita-journey-of-hope",
     "title": "Awita: Journey of Hope",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "少女の冒険を描く横スクロール探索アクション。",
@@ -773,8 +763,8 @@
     "id": "the-last-faith",
     "title": "The Last Faith",
     "tags": [
-      "探索重視",
-      "高難度"
+      "高難度",
+      "ダークファンタジー"
     ],
     "description": "ゴシック調の世界で武器や魔法を使い分ける探索型アクション。",
     "color": "#578a89",
@@ -799,7 +789,6 @@
     "id": "catmaze",
     "title": "Catmaze",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "スラヴの伝承をモチーフにした魔法と探索の冒険。",
@@ -814,7 +803,6 @@
     "id": "aggelos",
     "title": "Aggelos",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "レトロ風の世界で剣や魔法を使いながら探索する。",
@@ -829,7 +817,6 @@
     "id": "shadow-labyrinth",
     "title": "シャドウラビリンス",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "パックマンの要素を取り入れた異世界探索アクション。",
@@ -853,7 +840,6 @@
     "id": "8doors",
     "title": "8Doors: Arum's Afterlife Adventure",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "死後の世界を巡る韓国の伝承を題材とした探索アクション。",
@@ -868,7 +854,6 @@
     "id": "witch-and-66-mushrooms",
     "title": "魔女と66のキノコ",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "魔女を操作してキノコを集めながら探索する。",
@@ -882,24 +867,24 @@
   {
     "id": "fist-forged-in-shadow-torch",
     "title": "フィスト 紅蓮城の闇",
-    "tags": [
-      "探索重視",
-      "アクション"
-    ],
+    "tags": [],
     "description": "動物たちの都市を舞台に機械の拳や武器を駆使する。",
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
     "igdbQuery": "F.I.S.T.: Forged In Shadow Torch",
     "igdbId": 115851,
-    "igdbImageId": "co3ua0"
+    "igdbImageId": "co3ua0",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "twilight-monk",
     "title": "Twilight Monk",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "RPG"
     ],
     "description": "武術を使いながら幻想世界を巡る探索型アクションRPG。",
     "color": "#578a89",
@@ -913,7 +898,6 @@
     "id": "the-siege-and-the-sandfox",
     "title": "The Siege and the Sandfox",
     "tags": [
-      "探索重視",
       "ステルス"
     ],
     "description": "潜入と移動能力を組み合わせる探索型アクション。",
@@ -928,8 +912,8 @@
     "id": "zau",
     "title": "ザァオ：ケンゼラの物語",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "変身・能力切替"
     ],
     "description": "アフリカの伝承に着想を得た世界で、仮面の力を使い分ける。",
     "color": "#578a89",
@@ -943,7 +927,6 @@
     "id": "indivisible",
     "title": "インディヴィジブル 闇を祓う魂たち",
     "tags": [
-      "探索重視",
       "RPG"
     ],
     "description": "仲間と戦うRPG要素と横スクロール探索を組み合わせた作品。",
@@ -956,8 +939,8 @@
     "id": "dust-an-elysian-tail",
     "title": "Dust: An Elysian Tail",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "手描き"
     ],
     "description": "剣技を磨きながら手描きの幻想世界を冒険する。",
     "color": "#578a89",
@@ -971,8 +954,8 @@
     "id": "shantae-and-the-seven-sirens",
     "title": "シャンティと7人のセイレーン",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "変身・能力切替"
     ],
     "description": "変身能力を使って島の秘密を探る探索アクション。",
     "color": "#578a89",
@@ -986,8 +969,8 @@
     "id": "gato-roboto",
     "title": "Gato Roboto",
     "tags": [
-      "探索重視",
-      "SF"
+      "SF",
+      "変身・能力切替"
     ],
     "description": "猫がパワードスーツを操り、モノクロの施設を探索する。",
     "color": "#578a89",
@@ -1001,7 +984,6 @@
     "id": "primal-planet",
     "title": "Primal Planet",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "原始時代とSFを組み合わせた探索型アクション。",
@@ -1016,8 +998,8 @@
     "id": "9-years-of-shadows",
     "title": "9 Years of Shadows",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "変身・能力切替"
     ],
     "description": "色彩を失った世界で鎧の能力を使い分ける。",
     "color": "#578a89",
@@ -1031,20 +1013,21 @@
     "id": "dandara",
     "title": "Dandara: Trials of Fear Edition",
     "tags": [
-      "探索重視",
-      "アクション"
+      "移動アクション"
     ],
     "description": "壁や床へ飛び移る独特の移動システムで世界を探索する。",
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "Dandara"
+    "igdbQuery": "Dandara",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "lootbox-lyfe",
     "title": "Lootbox Lyfe+",
     "tags": [
-      "探索重視",
       "足場アクション"
     ],
     "description": "移動能力を獲得して探索範囲を広げるアクション。",
@@ -1057,8 +1040,8 @@
     "id": "supraland",
     "title": "Supraland",
     "tags": [
-      "探索重視",
-      "パズル"
+      "パズル",
+      "3D"
     ],
     "description": "一人称視点で能力を獲得し、仕掛けを解きながら探索する。",
     "color": "#578a89",
@@ -1083,8 +1066,9 @@
     "id": "frontier-hunter",
     "title": "フロンティアハンター ～エルザの運命の輪～",
     "tags": [
-      "探索重視",
-      "育成"
+      "育成",
+      "RPG",
+      "変身・能力切替"
     ],
     "description": "キャラクターや装備を切り替えながら探索するアクションRPG。",
     "color": "#578a89",
@@ -1098,7 +1082,6 @@
     "id": "mars-2120",
     "title": "MARS 2120",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "火星の施設を舞台にした探索型アクション。",
@@ -1113,8 +1096,8 @@
     "id": "supraland-six-inches-under",
     "title": "Supraland Six Inches Under",
     "tags": [
-      "探索重視",
-      "パズル"
+      "パズル",
+      "3D"
     ],
     "description": "地下世界の仕掛けを解く一人称探索アドベンチャー。",
     "color": "#578a89",
@@ -1139,8 +1122,8 @@
     "id": "laika-aged-through-blood",
     "title": "Laika: Aged Through Blood",
     "tags": [
-      "探索重視",
-      "アクション"
+      "移動アクション",
+      "シューティング"
     ],
     "description": "バイクの操作と射撃を組み合わせた荒野の探索アクション。",
     "color": "#578a89",
@@ -1169,13 +1152,15 @@
     ],
     "igdbQuery": "Laika: Aged Through Blood",
     "igdbId": 146088,
-    "igdbImageId": "co7770"
+    "igdbImageId": "co7770",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "the-knight-witch",
     "title": "The Knight Witch",
     "tags": [
-      "探索重視",
       "シューティング"
     ],
     "description": "飛行と射撃、カード式魔法を組み合わせる探索アクション。",
@@ -1211,8 +1196,7 @@
     "id": "vernal-edge",
     "title": "Vernal Edge",
     "tags": [
-      "探索重視",
-      "アクション"
+      "コンボ戦闘"
     ],
     "description": "浮遊島を巡り、コンボを駆使して戦う探索アクション。",
     "color": "#578a89",
@@ -1231,13 +1215,15 @@
     ],
     "igdbQuery": "Vernal Edge",
     "igdbId": 138365,
-    "igdbImageId": "co68k9"
+    "igdbImageId": "co68k9",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "pronty",
     "title": "Pronty",
     "tags": [
-      "探索重視",
       "海底"
     ],
     "description": "相棒とともに海底都市を探索する水中アクション。",
@@ -1252,7 +1238,6 @@
     "id": "chasm",
     "title": "Chasm",
     "tags": [
-      "探索重視",
       "育成"
     ],
     "description": "装備と能力を集めながら地下世界を探索する。",
@@ -1265,8 +1250,8 @@
     "id": "alwas-legacy",
     "title": "アルワの遺産",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "パズル"
     ],
     "description": "魔法を使って仕掛けを解くレトロ風探索アクション。",
     "color": "#578a89",
@@ -1280,7 +1265,6 @@
     "id": "lone-fungus",
     "title": "Lone Fungus",
     "tags": [
-      "探索重視",
       "足場アクション"
     ],
     "description": "キノコの主人公が多彩な移動能力で世界を探索する。",
@@ -1295,7 +1279,6 @@
     "id": "draconic-resurgence",
     "title": "Draconic Resurgence",
     "tags": [
-      "探索重視",
       "ファンタジー"
     ],
     "description": "レトロ風の横スクロール探索アクション。",
@@ -1310,7 +1293,6 @@
     "id": "castlevania-advance-collection",
     "title": "悪魔城ドラキュラ Advance Collection",
     "tags": [
-      "探索重視",
       "コレクション"
     ],
     "description": "ゲームボーイアドバンスの探索型作品を中心としたコレクション。",
@@ -1346,8 +1328,8 @@
     "id": "teslagrad-2",
     "title": "Teslagrad 2",
     "tags": [
-      "探索重視",
-      "パズル"
+      "パズル",
+      "移動アクション"
     ],
     "description": "磁力や電気の能力を使って仕掛けを解く探索アクション。",
     "color": "#578a89",
@@ -1361,8 +1343,8 @@
     "id": "yokus-island-express",
     "title": "Yoku's Island Express",
     "tags": [
-      "探索重視",
-      "パズル"
+      "パズル",
+      "移動アクション"
     ],
     "description": "ピンボールの仕組みを活かして島を探索する。",
     "color": "#578a89",
@@ -1386,22 +1368,23 @@
   {
     "id": "the-messenger",
     "title": "The Messenger",
-    "tags": [
-      "探索重視",
-      "アクション"
-    ],
+    "tags": [],
     "description": "忍者を操作するレトロ風アクションと探索の融合。",
     "color": "#578a89",
     "symbol": "◇",
     "offers": [],
-    "igdbQuery": "The Messenger"
+    "igdbQuery": "The Messenger",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "monster-sanctuary",
     "title": "Monster Sanctuary",
     "tags": [
-      "探索重視",
-      "育成"
+      "育成",
+      "モンスター育成",
+      "RPG"
     ],
     "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
     "color": "#578a89",
@@ -1426,8 +1409,8 @@
     "id": "alwas-awakening",
     "title": "アルワの覚醒",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "パズル"
     ],
     "description": "魔法の杖を使って仕掛けを攻略するレトロ風アクション。",
     "color": "#578a89",
@@ -1441,7 +1424,6 @@
     "id": "moonscars",
     "title": "Moonscars",
     "tags": [
-      "探索重視",
       "高難度"
     ],
     "description": "荒廃した世界で剣と魔法を使う探索型アクション。",
@@ -1455,10 +1437,7 @@
   {
     "id": "worldless",
     "title": "Worldless",
-    "tags": [
-      "探索重視",
-      "アクション"
-    ],
+    "tags": [],
     "description": "抽象的な世界を探索し、タイミング重視の戦闘を行う。",
     "color": "#578a89",
     "symbol": "◇",
@@ -1476,14 +1455,16 @@
     ],
     "igdbQuery": "Worldless",
     "igdbId": 214709,
-    "igdbImageId": "co54t6"
+    "igdbImageId": "co54t6",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "unsighted",
     "title": "UNSIGHTED",
     "tags": [
-      "探索重視",
-      "アクション"
+      "育成"
     ],
     "description": "時間制限や装備の選択を伴う見下ろし型探索アクション。",
     "color": "#578a89",
@@ -1491,14 +1472,17 @@
     "offers": [],
     "igdbQuery": "Unsighted",
     "igdbId": 111815,
-    "igdbImageId": "co3bt4"
+    "igdbImageId": "co3bt4",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "awaken-astral-blade",
     "title": "AWAKEN - Astral Blade",
     "tags": [
-      "探索重視",
-      "SF"
+      "SF",
+      "コンボ戦闘"
     ],
     "description": "コンボアクションを駆使して異変の起きた世界を探索する。",
     "color": "#578a89",
@@ -1523,7 +1507,6 @@
     "id": "haiku-the-robot",
     "title": "Haiku, the Robot",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "小さなロボットが機械世界を探索する。",
@@ -1549,7 +1532,6 @@
     "id": "ghost-song",
     "title": "Ghost Song",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "未知の衛星を探索し、武器と能力を獲得する。",
@@ -1575,8 +1557,9 @@
     "id": "souldiers",
     "title": "Souldiers",
     "tags": [
-      "探索重視",
-      "育成"
+      "育成",
+      "RPG",
+      "ファンタジー"
     ],
     "description": "クラスや装備を選び、幻想世界を探索するアクションRPG。",
     "color": "#578a89",
@@ -1602,7 +1585,8 @@
     "title": "Aeterna Noctis",
     "tags": [
       "探索重視",
-      "高難度"
+      "高難度",
+      "足場アクション"
     ],
     "description": "精密な足場アクションと広大な探索を組み合わせる。",
     "color": "#578a89",
@@ -1717,7 +1701,6 @@
     "id": "momodora-reverie-under-the-moonlight",
     "title": "Momodora: 月下のレクイエム",
     "tags": [
-      "探索重視",
       "ダークファンタジー"
     ],
     "description": "巫女カホが呪いに侵された土地を探索する。",
@@ -1753,7 +1736,6 @@
     "id": "magical-delicacy",
     "title": "マジカルデリカシー",
     "tags": [
-      "探索重視",
       "料理"
     ],
     "description": "食材の収集と料理、街の探索を組み合わせた作品。",
@@ -1779,8 +1761,8 @@
     "id": "adventure-of-samsara",
     "title": "Adventure of Samsara",
     "tags": [
-      "探索重視",
-      "SF"
+      "SF",
+      "ドット絵"
     ],
     "description": "死と再生を題材としたピクセルアートの探索アクション。",
     "color": "#578a89",
@@ -1805,8 +1787,8 @@
     "id": "rusted-moss",
     "title": "ラスティッド・モス",
     "tags": [
-      "探索重視",
-      "アクション"
+      "移動アクション",
+      "シューティング"
     ],
     "description": "伸縮するグラップリングと射撃を使って探索する。",
     "color": "#578a89",
@@ -1825,13 +1807,15 @@
     ],
     "igdbQuery": "Rusted Moss",
     "igdbId": 182283,
-    "igdbImageId": "co6bv5"
+    "igdbImageId": "co6bv5",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "yars-rising",
     "title": "Yars Rising",
     "tags": [
-      "探索重視",
       "SF"
     ],
     "description": "企業施設への潜入とハッキングを組み合わせた探索アクション。",
@@ -1857,8 +1841,9 @@
     "id": "vigil-the-longest-night",
     "title": "ヴィジル・ザ・ロンゲストナイト",
     "tags": [
-      "探索重視",
-      "ダークファンタジー"
+      "ダークファンタジー",
+      "育成",
+      "RPG"
     ],
     "description": "暗い世界を巡り装備や能力を強化する探索型アクションRPG。",
     "color": "#578a89",
@@ -1883,8 +1868,8 @@
     "id": "yohane-blaze-in-the-deepblue",
     "title": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "海底"
     ],
     "description": "仲間の力や装備のクラフトを使って海底ダンジョンを探索する。",
     "color": "#578a89",
@@ -1909,8 +1894,7 @@
     "id": "perfect-pencil",
     "title": "パーフェクト・ペンシル",
     "tags": [
-      "探索重視",
-      "アクション"
+      "手描き"
     ],
     "description": "手描きのシュールな王国を探索し、心の闇と向き合う。",
     "color": "#578a89",
@@ -1929,13 +1913,15 @@
     ],
     "igdbQuery": "The Perfect Pencil",
     "igdbId": 199737,
-    "igdbImageId": "cobdv4"
+    "igdbImageId": "cobdv4",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "grime",
     "title": "GRIME",
     "tags": [
-      "探索重視",
       "高難度"
     ],
     "description": "異形の世界で敵の能力を取り込みながら探索する。",
@@ -1959,8 +1945,8 @@
     "id": "astalon",
     "title": "アスタロン -地球の涙-",
     "tags": [
-      "探索重視",
-      "ファンタジー"
+      "ファンタジー",
+      "変身・能力切替"
     ],
     "description": "3人の主人公の能力を切り替えて塔を攻略する。",
     "color": "#578a89",
@@ -1985,7 +1971,6 @@
     "id": "momodora-moonlit-farewell",
     "title": "Momodora: 月影のエンドロール",
     "tags": [
-      "探索重視",
       "ドット絵"
     ],
     "description": "新たな能力と紋章を使い、悪魔に脅かされた世界を探索するシリーズ集大成。",
@@ -2011,8 +1996,8 @@
     "id": "transiruby",
     "title": "トランシルビィ",
     "tags": [
-      "探索重視",
-      "SF"
+      "SF",
+      "変身・能力切替"
     ],
     "description": "サイボーグ少女が剣とショット、変形能力を使って次元大陸を探索。",
     "color": "#856b9d",
@@ -2037,7 +2022,6 @@
     "id": "guns-of-fury",
     "title": "Guns of Fury",
     "tags": [
-      "探索重視",
       "シューティング"
     ],
     "description": "ラン＆ガンと探索型アクションの融合。新しい武器や能力で道を切り開く。",
@@ -2063,8 +2047,8 @@
     "id": "grim-guardians-servants-of-the-dark",
     "title": "グリム・ガーディアンズ サーヴァント・オブ・ザ・ダーク",
     "tags": [
-      "探索重視",
-      "協力プレイ"
+      "協力プレイ",
+      "変身・能力切替"
     ],
     "description": "悪魔のメイド姉妹を切り替え、能力やアイテムを駆使して魔王城の再建を目指す。",
     "color": "#856b9d",
@@ -2087,8 +2071,8 @@
     "id": "minoria",
     "title": "ミノリア",
     "tags": [
-      "探索重視",
-      "ダークファンタジー"
+      "ダークファンタジー",
+      "パリィ"
     ],
     "description": "剣と香の魔法を使って進む探索型アクション。パリィや回避を駆使する戦闘が特徴。",
     "color": "#856b9d",
@@ -2113,8 +2097,8 @@
     "id": "blast-brigade",
     "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
     "tags": [
-      "探索重視",
-      "シューティング"
+      "シューティング",
+      "変身・能力切替"
     ],
     "description": "4人の固有能力を切り替え、グラップリングやワープで島の探索範囲を広げる。",
     "color": "#d89044",
@@ -2149,8 +2133,8 @@
     "id": "steamworld-dig-2",
     "title": "スチームワールドディグ２",
     "tags": [
-      "探索重視",
-      "アクション"
+      "採掘",
+      "育成"
     ],
     "description": "採掘と装備強化を重ね、フックなどの能力で地下世界の道を切り開く。",
     "color": "#578a89",
@@ -2169,14 +2153,17 @@
     ],
     "igdbQuery": "SteamWorld Dig 2",
     "igdbId": 27433,
-    "igdbImageId": "co24u8"
+    "igdbImageId": "co24u8",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "steamworld-dig",
     "title": "スチームワールドディグ",
     "tags": [
-      "探索重視",
-      "アクション"
+      "採掘",
+      "育成"
     ],
     "description": "鉱石を掘って装備を強化し、新たな能力で地下深くへ進む採掘探索アクション。",
     "color": "#578a89",
@@ -2195,15 +2182,15 @@
     ],
     "igdbQuery": "SteamWorld Dig",
     "igdbId": 5772,
-    "igdbImageId": "cob1ud"
+    "igdbImageId": "cob1ud",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "gestalt-steam-and-cinder",
     "title": "Gestalt: Steam & Cinder",
-    "tags": [
-      "探索重視",
-      "アクション"
-    ],
+    "tags": [],
     "description": "剣と銃で戦い、新たなスキルで蒸気都市の道を切り開く探索アクション。",
     "color": "#578a89",
     "symbol": "◇",
@@ -2221,14 +2208,18 @@
     ],
     "igdbQuery": "Gestalt: Steam & Cinder",
     "igdbId": 130076,
-    "igdbImageId": "co2w6d"
+    "igdbImageId": "co2w6d",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "queens-domain",
     "title": "Queen’s Domain |クイーンズ ドメイン",
     "tags": [
-      "探索重視",
-      "アクション"
+      "3D",
+      "RPG",
+      "移動アクション"
     ],
     "description": "聖剣による滑空能力を強化し、つながり合う島を探索する一人称アクションRPG。",
     "color": "#578a89",
@@ -2245,14 +2236,16 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Queen’s Domain |クイーンズ ドメイン"
+    "igdbQuery": "Queen’s Domain |クイーンズ ドメイン",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "silver-pines",
     "title": "Silver Pines",
     "tags": [
-      "探索重視",
-      "アクション"
+      "ホラー"
     ],
     "description": "新たな道具や武器で町の奥へ踏み込む、探索型サバイバルホラー。",
     "color": "#578a89",
@@ -2271,14 +2264,16 @@
     ],
     "igdbQuery": "Silver Pines",
     "igdbId": 313597,
-    "igdbImageId": "cod2rg"
+    "igdbImageId": "cod2rg",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "never-grave",
     "title": "Never Grave: The Witch and The Curse",
     "tags": [
-      "探索重視",
-      "アクション"
+      "ローグライト"
     ],
     "description": "敵への憑依や二段ジャンプを使って探索範囲を広げるメトロイドヴァニア×ローグライト。",
     "color": "#578a89",
@@ -2297,15 +2292,18 @@
     ],
     "igdbQuery": "Never Grave: The Witch and The Curse",
     "igdbId": 250291,
-    "igdbImageId": "co6iy3"
+    "igdbImageId": "co6iy3",
+    "legacyTags": [
+      "アクション"
+    ]
   },
   {
     "id": "mandragora-whispers-of-the-witch-tree",
     "title": "Mandragora: Whispers of the Witch Tree",
     "tags": [
-      "探索重視",
       "ソウルライク",
-      "ダークファンタジー"
+      "ダークファンタジー",
+      "RPG"
     ],
     "description": "二段ジャンプなどの移動能力で道を開き、荒廃した世界を探索するソウルライクアクションRPG。",
     "color": "#567c89",
@@ -2340,9 +2338,9 @@
     "id": "maseylia-echoes-of-the-past",
     "title": "Maseylia: Echoes of the Past",
     "tags": [
-      "探索重視",
       "3D",
-      "SF"
+      "SF",
+      "移動アクション"
     ],
     "description": "二段ジャンプ、空中ダッシュ、グラップルで立体的な異星世界を探索する3Dメトロイドヴァニア。",
     "color": "#567c89",
@@ -2367,7 +2365,6 @@
     "id": "pine-hearts",
     "title": "Pine Hearts",
     "tags": [
-      "探索重視",
       "パズル",
       "明るい世界"
     ],
@@ -2395,7 +2392,6 @@
     "title": "Imp of the Sun",
     "description": "ペルー文化を基にした手描きの世界を巡り、新しい力を得て探索する2Dアクション。",
     "tags": [
-      "探索重視",
       "手描き",
       "明るい世界"
     ],
@@ -2422,7 +2418,6 @@
     "title": "Noreya: The Gold Project",
     "description": "信仰する神によって道や能力が変わる、ピクセルアートの探索アクション。",
     "tags": [
-      "探索重視",
       "ダークファンタジー",
       "ドット絵"
     ],
@@ -2449,7 +2444,6 @@
     "title": "GIGASWORD",
     "description": "大剣の重さを謎解きに利用し、グラップリングフックなどの能力で塔を探索する。",
     "tags": [
-      "探索重視",
       "パズル"
     ],
     "color": "#547d91",
@@ -2475,8 +2469,8 @@
     "title": "Touhou Luna Nights",
     "description": "時間操作と新たな能力を使い、ルナナイツの世界を探索する2Dアクション。",
     "tags": [
-      "探索重視",
-      "ドット絵"
+      "ドット絵",
+      "時間操作"
     ],
     "color": "#547d91",
     "symbol": "時",
@@ -2502,7 +2496,6 @@
     "title": "Blade Chimera - ブレードキメラ -",
     "description": "魔剣で物体を復元し、二段ジャンプなどのスキルを獲得してオオサカの探索範囲を広げる。",
     "tags": [
-      "探索重視",
       "ドット絵"
     ],
     "color": "#547d91",
