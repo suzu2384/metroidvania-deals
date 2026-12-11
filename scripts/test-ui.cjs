@@ -33,6 +33,29 @@ async function main(){
   const viewport=(width,height)=>call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
   const base='http://127.0.0.1:'+server.address().port+'/index.html';
   await viewport(1280,900);
+  await call('Page.navigate',{url:base});
+  await waitFor('!!document.querySelector(".home-page")');
+  assert.equal(await evaluate('document.querySelector("[data-nav=home]").getAttribute("aria-current")'), 'page');
+  assert.equal(await evaluate('document.querySelector("#home-favorites").hidden'),true);
+  await evaluate('document.querySelector("[data-home-mode=savings]").click()');
+  assert.equal(await evaluate('document.querySelector("[data-home-mode=savings]").getAttribute("aria-pressed")'),'true');
+  await evaluate('document.querySelector("[data-home-mode=ending]").click()');
+  assert.equal(await evaluate('document.querySelector("[data-home-mode=ending]").getAttribute("aria-pressed")'),'true');
+  for(const width of [1280,768,375,320]){
+    await viewport(width,900);await delay(100);
+    assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width+'px home overflow');
+    assert.ok(await evaluate('document.querySelector("#home-featured").getBoundingClientRect().top<600'),width+'px featured below first view');
+  }
+  await viewport(1280,900);
+  await evaluate('document.querySelector(".home-find a[href*=discount]").click()');
+  await waitFor('!!document.querySelector("#g-discount")');
+  assert.equal(await evaluate('document.querySelector("#g-discount").value'),'50');
+  await evaluate('location.hash="#home"');
+  await waitFor('!!document.querySelector(".home-page")');
+  await evaluate('document.querySelector(".home-game-card .home-cover a").click()');
+  await waitFor('document.querySelector("#game-dialog").open');
+  await evaluate('document.querySelector(".dialog-close").click()');
+  await waitFor('!document.querySelector("#game-dialog").open&&!!document.querySelector(".home-page")');
   await call('Page.navigate',{url:base+'#games'});
   await waitFor('document.querySelectorAll(".game-card").length>10');
   const filterCheck=await evaluate(`(()=>{const p=MevaPricing.aggregate([{platform:'Steam',price:100,regular:200,discount:50,memberOnly:false,saleEnd:null}]);return p.price===100&&p.discount===50&&p.cheapestPlatforms.has('Steam');})()`);

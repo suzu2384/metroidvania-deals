@@ -30,6 +30,8 @@ jobs:
           node --check assets/app.js
           node --check assets/pricing.js
           node scripts/test-pricing.cjs
+          node --check assets/home.js
+          node scripts/test-home.cjs
           node scripts/test-monitor-update.cjs
           node --check scripts/update-igdb-covers.mjs
           node scripts/update-igdb-covers.mjs --self-test
