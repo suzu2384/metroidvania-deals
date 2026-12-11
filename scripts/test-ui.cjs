@@ -128,7 +128,36 @@ async function main(){
     assert.ok(Math.max(...layout.heights)-Math.min(...layout.heights)<=1,width+'px price row heights');
     assert.ok(layout.heroOk&&layout.bodyOk&&layout.modalOk&&layout.headerOk&&layout.headerFits,width+'px '+JSON.stringify(layout));
   }
-  console.log('Browser UI tests passed: 1280/768/641/640/375/320px, cover favorite, price history, header.');
+  await evaluate('location.hash="#my"');
+  await waitFor('!!document.querySelector(".my-page")&&!document.querySelector("#game-dialog").open');
+  assert.equal(await evaluate('document.querySelector("[data-nav=my]").getAttribute("aria-current")'),'page');
+  assert.ok(await evaluate('document.querySelectorAll(".my-card").length>0'),'existing favorite migrated');
+  await viewport(375,667);await delay(100);
+  assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1'),'my page mobile overflow');
+  const mid=await evaluate('document.querySelector(".my-card").dataset.myId');
+  await evaluate('document.querySelector(".my-card input[data-candidate-platform=Steam]").click()');
+  await waitFor('JSON.parse(localStorage.getItem("meva-library")).candidates.includes('+JSON.stringify(mid+'|Steam')+')');
+  await evaluate('document.querySelector("[data-my-mode=candidates]").click()');
+  await waitFor('!!document.querySelector(".my-card")');
+  await evaluate('document.querySelector(".my-card input[data-owned-platform=Steam]").click()');
+  await waitFor('JSON.parse(localStorage.getItem("meva-library")).owned.includes('+JSON.stringify(mid+'|Steam')+')');
+  assert.equal(await evaluate('JSON.parse(localStorage.getItem("meva-library")).candidates.includes('+JSON.stringify(mid+'|Steam')+')'),false);
+  await evaluate('document.querySelector("[data-my-mode=owned]").click()');
+  await waitFor('!!document.querySelector(".my-card")');
+  await evaluate('document.querySelector(".my-card h3 a").click()');
+  await waitFor('document.querySelector("#game-dialog").open');
+  await evaluate('document.querySelector(".dialog-close").click()');
+  await waitFor('!document.querySelector("#game-dialog").open&&!!document.querySelector(".my-page")');
+  await evaluate('location.hash="#games?discount=50&sale=1"');
+  await waitFor('!!document.querySelector("[data-save-query=games]")');
+  await evaluate('window.prompt=()=>"半額セール";document.querySelector("[data-save-query=games]").click()');
+  await waitFor('JSON.parse(localStorage.getItem("meva-library")).queries.length===1');
+  await evaluate('location.hash="#my"');
+  await waitFor('!!document.querySelector("#my-queries a")');
+  assert.equal(await evaluate('document.querySelector("#my-queries a").textContent'),'半額セール');
+  await evaluate('document.querySelector("#my-queries a").click()');
+  await waitFor('document.querySelector("#g-discount")?.value==="50"');
+  console.log('Browser UI tests passed: 1280/768/641/640/375/320px, cover favorite, price history, header, personal library.');
 }
 main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{socket?.close();chrome?.kill();server.close();await delay(250);try{fs.rmSync(profile,{recursive:true,force:true});}catch{}});
 setTimeout(()=>{if(server.listening){console.error('UI tests timed out');chrome?.kill();process.exit(1);}},60000).unref();

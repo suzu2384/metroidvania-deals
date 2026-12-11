@@ -59,7 +59,7 @@ function syncListUrl(page){
   renderedBase=hash;
 }
 function copyListButton(page){
-  return '<button type="button" class="list-copy" data-list-copy="'+page+'" title="絞り込み条件付きURLをコピー" aria-label="一覧の条件付きURLをコピー">URLコピー</button>';
+  return '<button type="button" class="list-copy" data-list-copy="'+page+'" title="絞り込み条件付きURLをコピー" aria-label="一覧の条件付きURLをコピー">URLコピー</button><button type="button" class="list-copy save-query" data-save-query="'+page+'" aria-label="検索条件を保存">条件保存</button>';
 }
 document.addEventListener('click',async e=>{
   const b=e.target.closest?.('button[data-list-copy]');if(!b)return;
@@ -68,21 +68,20 @@ document.addEventListener('click',async e=>{
   catch{window.prompt('リンクをコピーしてください',url);}
 });
 const blogState={q:'',tag:''};
-const personal=(()=>{try{
-  const v=JSON.parse(localStorage.getItem('meva-library')||'{}');
-  return {favorites:new Set(Array.isArray(v?.favorites)?v.favorites.filter(x=>typeof x==='string'):[]),owned:new Set(Array.isArray(v?.owned)?v.owned.filter(x=>typeof x==='string'):[])};
-}catch{return {favorites:new Set(),owned:new Set()};}})();
-const ownedKey=(id,p)=>id+'|'+p;
+const personal=(()=>{try{return MevaLibrary.read(JSON.parse(localStorage.getItem('meva-library')||'{}'));}catch{return MevaLibrary.read();}})();
+const ownedKey=MevaLibrary.key;
 const isOwned=(id,p)=>personal.owned.has(ownedKey(id,p));
-const savePersonal=()=>{try{localStorage.setItem('meva-library',JSON.stringify({favorites:[...personal.favorites],owned:[...personal.owned]}));return true;}catch{return false;}};
+const savePersonal=()=>{try{localStorage.setItem('meva-library',JSON.stringify(MevaLibrary.serialize(personal)));return true;}catch{return false;}};
+function saveLibraryOrWarn(){if(!savePersonal())window.alert('端末に保存できませんでした。この閲覧中のみ反映します。');}
 const recordIndex=new Map();
 let recordRequest=null;
 function loadRecordIndex(){
-  if(!personal.favorites.size||recordRequest)return;
+  if((!personal.favorites.size&&!personal.candidates.size)||recordRequest)return;
   recordRequest=fetchJson('./data/price-record-index.json').then(data=>{
     for(const [id,ps] of Object.entries(data))if(Array.isArray(ps))recordIndex.set(id,ps);
     if(document.querySelector('#game-results'))gameRows();
     if(document.querySelector('#home-favorites'))renderHomeFavorites();
+    if(document.querySelector('#my-results'))renderMyRows();
   }).catch(()=>{recordRequest=null;});
 }
 function favoriteButton(g){
@@ -90,8 +89,21 @@ function favoriteButton(g){
   return '<button type="button" class="favorite-toggle" data-favorite="'+esc(g.id)+'" aria-pressed="'+on+'" aria-label="'+esc(g.title+(on?'のお気に入りを解除':'をお気に入りに登録'))+'" title="'+(on?'お気に入り解除':'お気に入り登録')+'">'+(on?'★':'☆')+'</button>';
 }
 function ownedControls(g){
-  return '<fieldset class="owned-controls"><legend>購入済み機種</legend>'+platforms.map(p=>'<label><input type="checkbox" data-owned-id="'+esc(g.id)+'" data-owned-platform="'+esc(p)+'" '+(isOwned(g.id,p)?'checked':'')+'>'+esc(p)+'</label>').join('')+'</fieldset><p class="personal-note">お気に入り・購入状態はこの端末に保存されます。同期・通知はありません。</p>';
+  return '<fieldset class="owned-controls"><legend>購入済み機種</legend>'+platforms.map(p=>'<label><input type="checkbox" data-owned-id="'+esc(g.id)+'" data-owned-platform="'+esc(p)+'" '+(isOwned(g.id,p)?'checked':'')+'>'+esc(p)+'</label>').join('')+'</fieldset><p class="personal-note">お気に入り・購入状態はこの端末に保存されます。同期・通知はありません。マイページからバックアップできます。</p>';
 }
+function candidateControls(g){
+  return '<fieldset class="owned-controls candidate-controls"><legend>購入候補機種</legend>'+platforms.map(p=>'<label><input type="checkbox" data-candidate-id="'+esc(g.id)+'" data-candidate-platform="'+esc(p)+'" '+(personal.candidates.has(ownedKey(g.id,p))&&!isOwned(g.id,p)?'checked':'')+' '+(isOwned(g.id,p)?'disabled':'')+'>'+esc(p)+'</label>').join('')+'</fieldset>';
+}
+function syncCandidateControls(id,p){
+  for(const x of document.querySelectorAll('input[data-candidate-id]'))if(x.dataset.candidateId===id&&x.dataset.candidatePlatform===p){x.disabled=isOwned(id,p);x.checked=!x.disabled&&personal.candidates.has(ownedKey(id,p));}
+}
+document.addEventListener('change',e=>{
+  const x=e.target;if(!x.matches?.('input[data-candidate-id][data-candidate-platform]'))return;
+  const id=x.dataset.candidateId,p=x.dataset.candidatePlatform;
+  if(!games.some(g=>g.id===id)||!platforms.includes(p)||isOwned(id,p))return;
+  const k=ownedKey(id,p);if(x.checked)personal.candidates.add(k);else personal.candidates.delete(k);
+  saveLibraryOrWarn();if(document.querySelector('#my-results'))renderMyRows();syncCandidateControls(id,p);loadRecordIndex();
+});
 function coverPersonal(g){
   const owned=platforms.filter(p=>isOwned(g.id,p));
   const favorite=personal.favorites.has(g.id);
@@ -108,15 +120,18 @@ document.addEventListener('click',e=>{
   if(document.querySelector('#game-results'))gameRows();
   document.querySelectorAll('[data-favorite]').forEach(x=>{if(x.dataset.favorite===id){const on=personal.favorites.has(id);x.textContent=on?'★':'☆';x.setAttribute('aria-pressed',String(on));x.setAttribute('aria-label',g.title+(on?'のお気に入りを解除':'をお気に入りに登録'));x.title=on?'お気に入り解除':'お気に入り登録';if(!inDialog&&!gameDialog.contains(x))x.focus({preventScroll:true});}});
   if(document.querySelector('#home-favorites'))renderHomeFavorites();
+  if(document.querySelector('#my-results'))renderMyRows();
   loadRecordIndex();
 });
 document.addEventListener('change',e=>{
   const x=e.target;if(!x.matches?.('input[data-owned-id][data-owned-platform]'))return;
   const id=x.dataset.ownedId,p=x.dataset.ownedPlatform;if(!games.some(g=>g.id===id)||!platforms.includes(p))return;
-  const k=ownedKey(id,p);if(x.checked)personal.owned.add(k);else personal.owned.delete(k);
+  const k=ownedKey(id,p);if(x.checked){personal.owned.add(k);personal.candidates.delete(k);}else personal.owned.delete(k);
   if(!savePersonal())window.alert('端末に保存できませんでした。この閲覧中のみ反映します。');
   if(document.querySelector('#game-results'))gameRows();
   if(document.querySelector('#home-favorites'))renderHomeFavorites();
+  if(document.querySelector('#my-results'))renderMyRows();
+  syncCandidateControls(id,p);
 });
 let gameFiltersOpen=false,blogFiltersOpen=false;
 const filterToggle=(prefix,open)=>'<button type="button" class="filter-toggle" id="'+prefix+'-toggle" aria-controls="'+prefix+'-options" aria-expanded="'+open+'">絞り込み</button>';
@@ -437,7 +452,7 @@ function detailOffer(g,p,history){
   const link=storeLink(o).replace('class="store-link"','class="store-link detail-store" aria-label="'+esc(p)+'の公式ストアを開く"').replace('公式ストア ↗','ストア ↗');
   return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'<div class="detail-observation">'+freshness(g.offers.find(x=>x.platform===p))+historyInfo(o,history?.[p])+'</div></div>';
 }
-function gameDetail(g,history){return '<article class="detail game-detail"><div class="detail-hero">'+thumb(g)+'<div class="detail-intro"><h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<div class="detail-personal">'+favoriteButton(g)+'<span>お気に入り</span></div>'+'<p class="detail-description">'+esc(g.description)+'</p></div></div>'+ownedControls(g)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="./articles/'+encodeURIComponent(p.id)+'/">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function gameDetail(g,history){return '<article class="detail game-detail"><div class="detail-hero">'+thumb(g)+'<div class="detail-intro"><h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<div class="detail-personal">'+favoriteButton(g)+'<span>お気に入り</span></div>'+'<p class="detail-description">'+esc(g.description)+'</p></div></div>'+ownedControls(g)+candidateControls(g)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="./articles/'+encodeURIComponent(p.id)+'/">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
 const gameDialog=document.querySelector('#game-dialog');
 const dialogBody=document.querySelector('#game-dialog-body');
@@ -550,6 +565,75 @@ function renderHome(){
   renderHomeDeals();renderHomeFavorites();
 }
 
+
+const myState={mode:'favorites',platform:'all',q:'',sort:'title'};
+const myModes={favorites:'お気に入り',owned:'購入済み',candidates:'購入候補',deals:'セール'};
+function myRows(mode=myState.mode,all=false){return MevaLibrary.rows(games,personal,{mode,platform:all?'all':myState.platform,q:all?'':myState.q,sort:myState.sort});}
+function myCounts(){
+  return Object.fromEntries(Object.keys(myModes).map(mode=>[mode,myRows(mode,true).length]));
+}
+function myCard(r){
+  const g=r.game,href='./games/'+encodeURIComponent(g.id)+'/';
+  const deals=r.deals.map(o=>{
+    const record=(recordIndex.get(g.id)||[]).includes(o.platform),urgent=urgentEnd(o);
+    return '<div class="my-deal"><strong>'+esc(o.platform)+' '+money(o.price)+'</strong><span class="discount '+heat(o)+'">−'+pct(o)+'%</span>'+(o.memberOnly?'<small>会員限定</small>':'')+(record?'<small class="my-alert">掲載履歴最安更新</small>':'')+(urgent?'<small class="my-alert">'+esc(urgent)+'</small>':'')+storeLink(o)+'</div>';
+  }).join('');
+  return '<article class="my-card" data-my-id="'+esc(g.id)+'"><div class="my-card-cover"><a href="'+href+'" aria-label="'+esc(g.title)+'">'+thumb(g)+'</a>'+favoriteButton(g)+'</div><div class="my-card-body"><h3><a href="'+href+'">'+esc(g.title)+'</a></h3><div class="my-ownership">'+(r.owned.length?'<span>購入済み：'+esc(r.owned.join('・'))+'</span>':'')+(r.candidates.length?'<span>候補：'+esc(r.candidates.join('・'))+'</span>':'')+'</div>'+ownedControls(g)+candidateControls(g)+(deals?'<div class="my-deals">'+deals+'</div>':myState.mode==='deals'?'':'<p class="muted">対象の開催中セールなし</p>')+'</div></article>';
+}
+function renderMyRows(){
+  const target=document.querySelector('#my-results');if(!target)return;
+  const focus=document.activeElement,focusId=focus?.dataset?.ownedId||focus?.dataset?.candidateId||focus?.dataset?.favorite,focusPlatform=focus?.dataset?.ownedPlatform||focus?.dataset?.candidatePlatform,focusKind=focus?.hasAttribute('data-owned-id')?'owned':focus?.hasAttribute('data-candidate-id')?'candidate':'favorite';
+  const counts=myCounts(),rows=myRows();
+  document.querySelectorAll('[data-my-mode]').forEach(b=>{const mode=b.dataset.myMode;b.textContent=myModes[mode]+' '+counts[mode];b.setAttribute('aria-pressed',String(mode===myState.mode));});
+  document.querySelector('#my-count').textContent=rows.length+' / '+counts[myState.mode]+'作品';
+  target.innerHTML=rows.length?'<div class="my-grid">'+rows.map(myCard).join('')+'</div>':'<div class="empty">該当する作品はありません。<p><a href="#games">ゲーム一覧から探す →</a></p></div>';
+  if(focusId){const replacement=[...target.querySelectorAll(focusKind==='favorite'?'[data-favorite]':'[data-'+focusKind+'-id]')].find(x=>(x.dataset.favorite||x.dataset[focusKind+'Id'])===focusId&&(!focusPlatform||x.dataset[focusKind+'Platform']===focusPlatform));if(replacement&&!replacement.disabled)replacement.focus({preventScroll:true});}
+}
+function renderMyQueries(){
+  const target=document.querySelector('#my-queries');if(!target)return;
+  target.innerHTML=personal.queries.length?'<div class="my-query-list">'+personal.queries.map((q,i)=>'<div><a href="'+esc(q.hash)+'">'+esc(q.name)+'</a><button type="button" class="reset" data-delete-query="'+i+'">削除</button></div>').join('')+'</div>':'<p class="muted">ゲーム一覧・ブログの「条件保存」から追加できます。</p>';
+}
+function renderMy(){
+  app.innerHTML='<div class="my-page"><div class="section-head compact-head"><h1>マイページ</h1><span class="muted">この端末のライブラリ</span></div><div class="my-tabs" role="group" aria-label="ライブラリ種別">'+Object.entries(myModes).map(([k,v])=>'<button type="button" data-my-mode="'+k+'" aria-pressed="'+(myState.mode===k)+'">'+v+'</button>').join('')+'</div><div class="my-filter"><label class="sr-only" for="my-q">作品検索</label><input type="search" id="my-q" placeholder="作品名・特徴を検索" value="'+esc(myState.q)+'"><label class="sr-only" for="my-platform">機種</label><select id="my-platform">'+opts([['all','全機種'],...platforms.map(p=>[p,p])],myState.platform)+'</select><label class="sr-only" for="my-sort">並び順</label><select id="my-sort">'+opts([['title','作品名順'],['discount','割引率順'],['ending','終了日順']],myState.sort)+'</select></div><p id="my-count" class="muted" role="status"></p><div id="my-results"></div><section class="my-section"><h2>保存した検索条件</h2><div id="my-queries"></div></section><section class="my-section"><details><summary>バックアップ・復元</summary><p class="muted">お気に入り・購入済み・購入候補・検索条件をJSONファイルで保存します。ログイン・同期・通知はありません。ブラウザのデータ削除に備えて保存してください。</p><div class="my-backup"><button type="button" class="secondary" id="my-export">エクスポート</button><label for="my-import-mode">復元方法</label><select id="my-import-mode"><option value="merge">既存データに統合</option><option value="replace">既存データを上書き</option></select><label for="my-import">JSONファイルを選択</label><input type="file" id="my-import" accept=".json,application/json"><button type="button" class="secondary" id="my-import-apply">内容を確認して復元</button><p id="my-backup-status" role="status" class="muted"></p></div></details></section></div>';
+  document.querySelectorAll('[data-my-mode]').forEach(b=>b.onclick=()=>{myState.mode=b.dataset.myMode;renderMyRows();});
+  for(const [id,k] of [['my-q','q'],['my-platform','platform'],['my-sort','sort']])document.querySelector('#'+id).addEventListener(k==='q'?'input':'change',e=>{myState[k]=e.target.value;renderMyRows();});
+  document.querySelector('#my-export').onclick=()=>{
+    if(!window.confirm('この端末のライブラリ情報をJSONファイルに保存しますか？'))return;
+    const blob=new Blob([JSON.stringify(MevaLibrary.serialize(personal),null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='meva-library-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  };
+  document.querySelector('#my-import-apply').onclick=async()=>{
+    const file=document.querySelector('#my-import').files?.[0],status=document.querySelector('#my-backup-status'),replace=document.querySelector('#my-import-mode').value==='replace';
+    if(!file){status.textContent='ファイルを選択してください。';return;}
+    try{
+      if(file.size>2000000)throw Error('ファイルが大きすぎます。');
+      const incoming=MevaLibrary.parseBackup(await file.text());if(!status.isConnected)return;
+      const preview='お気に入り '+incoming.favorites.size+'件／購入済み '+incoming.owned.size+'機種／購入候補 '+incoming.candidates.size+'機種／検索条件 '+incoming.queries.length+'件';
+      if(!window.confirm(preview+'\n'+(replace?'現在のデータをすべて上書きします。':'現在のデータに統合します。')+'復元しますか？'))return;
+      const merged=MevaLibrary.combine(personal,incoming,replace);
+      // Purchased platforms must not remain active purchase candidates.
+      for(const k of merged.owned)merged.candidates.delete(k);
+      Object.assign(personal,merged);const saved=savePersonal();renderMyRows();renderMyQueries();loadRecordIndex();status.textContent=saved?'復元しました。':'復元しましたが端末に保存できませんでした。';
+      document.querySelector('#my-import').value='';
+    }catch(e){status.textContent='復元できません：'+e.message;}
+  };
+  renderMyRows();renderMyQueries();loadRecordIndex();
+}
+document.addEventListener('click',e=>{
+  const save=e.target.closest?.('[data-save-query]');
+  if(save){
+    const hash=listHash(save.dataset.saveQuery);if(!MevaLibrary.hashOk(hash))return;
+    const old=personal.queries.find(q=>q.hash===hash);
+    const label=window.prompt('検索条件の名前',old?.name||(save.dataset.saveQuery==='games'?'ゲーム検索':'ブログ検索'));
+    if(label===null||!label.trim())return;
+    if(label.trim().length>80){window.alert('名前は80文字以内にしてください。');return;}
+    if(old)old.name=label.trim();else personal.queries.push({name:label.trim(),hash});
+    saveLibraryOrWarn();save.textContent='保存済み';setTimeout(()=>{if(save.isConnected)save.textContent='条件保存';},1200);
+    return;
+  }
+  const del=e.target.closest?.('[data-delete-query]');
+  if(del){const i=Number(del.dataset.deleteQuery);if(!Number.isInteger(i)||!personal.queries[i])return;personal.queries.splice(i,1);saveLibraryOrWarn();renderMyQueries();}
+});
+
 function baseRoute(hash){
   const raw=hash||'#home';
   const body=raw.slice(1),qAt=body.indexOf('?');
@@ -558,7 +642,7 @@ function baseRoute(hash){
   try{id=decodeURIComponent(id||'');}catch{id='';}
   if(page==='game')return {hash:'#games',page:'games',id:'',query:''};
   if(page==='post')return {hash:raw,page,id,query:''};
-  if(!['home','games','blog'].includes(page))page='home';
+  if(!['home','games','blog','my'].includes(page))page='home';
   return {hash:'#'+page+(query?'?'+query:''),page,id:'',query};
 }
 function renderBase(base){
@@ -568,7 +652,7 @@ function renderBase(base){
   if(base.page==='games'||base.page==='blog')restoreListState(base.page,base.query);
   document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===(base.page==='post'?'blog':base.page);a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   renderedBase=base.hash;const token=++baseRenderToken;
-  if(base.page==='home')renderHome();else if(base.page==='games')renderGames();else if(base.page==='post')renderPost(base.id,token);else renderBlog(true);
+  if(base.page==='home')renderHome();else if(base.page==='games')renderGames();else if(base.page==='my')renderMy();else if(base.page==='post')renderPost(base.id,token);else renderBlog(true);
   window.scrollTo(0,0);
 }
 function route(){

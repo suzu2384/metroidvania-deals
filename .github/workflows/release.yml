@@ -32,6 +32,8 @@ jobs:
           node scripts/test-pricing.cjs
           node --check assets/home.js
           node scripts/test-home.cjs
+          node --check assets/library.js
+          node scripts/test-library.cjs
           node scripts/test-monitor-update.cjs
           node --check scripts/update-igdb-covers.mjs
           node scripts/update-igdb-covers.mjs --self-test
