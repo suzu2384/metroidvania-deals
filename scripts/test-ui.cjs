@@ -41,11 +41,31 @@ async function main(){
   assert.equal(await evaluate('document.querySelector("[data-home-mode=savings]").getAttribute("aria-pressed")'),'true');
   await evaluate('document.querySelector("[data-home-mode=ending]").click()');
   assert.equal(await evaluate('document.querySelector("[data-home-mode=ending]").getAttribute("aria-pressed")'),'true');
-  for(const width of [1280,768,375,320]){
-    await viewport(width,900);await delay(100);
-    assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width+'px home overflow');
-    assert.ok(await evaluate('document.querySelector("#home-featured").getBoundingClientRect().top<600'),width+'px featured below first view');
+  assert.equal(await evaluate('document.querySelectorAll("nav .rss").length'),0);
+  assert.equal(await evaluate('document.querySelectorAll("footer .feed-links a").length'),7);
+  assert.ok(await evaluate('document.querySelectorAll("[data-tag-groups=home] .feature-group").length>=7'));
+  assert.equal(await evaluate('document.querySelectorAll("[data-tag-groups=home] .feature-group[open]").length'),0);
+  await evaluate('document.querySelector("[data-home-mode=discount]").click()');
+  for(const [width,height] of [[1280,900],[768,900],[375,667],[320,568]]){
+    await viewport(width,height);await delay(100);
+    const m=await evaluate(`(()=>{const featured=document.querySelector('#home-featured'),card=featured.querySelector('.home-game-card'),visible=(s)=>[...document.querySelectorAll(s)].filter(e=>e.getClientRects().length).length;return {overflow:document.documentElement.scrollWidth>innerWidth+1,featured:featured.getBoundingClientRect().top,first:card?.getBoundingClientRect().bottom??featured.getBoundingClientRect().bottom,recent:visible('.home-recent .home-game-card'),latest:visible('.home-latest .post-card'),height:document.documentElement.scrollHeight};})()`);
+    assert.ok(!m.overflow,width+'px home overflow');
+    assert.ok(m.featured<height&&m.first<=height,width+'px first deal below first view '+JSON.stringify(m));
+    assert.ok(m.recent<=(width<=640?2:4)&&m.latest<=(width<=640?2:3),width+'px home item count');
+    console.log('Home viewport',width,height,JSON.stringify(m));
   }
+  await evaluate('document.querySelector("[data-tag-groups=home] .feature-group summary").click()');
+  await waitFor('!!document.querySelector("[data-tag-groups=home] .feature-group[open] .feature-chip")');
+  await evaluate('document.querySelector("[data-tag-groups=home] .feature-group[open] .feature-definitions summary").click()');
+  assert.ok(await evaluate('!!document.querySelector("[data-tag-groups=home] .feature-definitions[open] dd")'));
+  const tag=await evaluate('document.querySelector("[data-tag-groups=home] .feature-group[open] .feature-chip").href.split("tags=")[1]');
+  await evaluate('document.querySelector("[data-tag-groups=home] .feature-group[open] .feature-chip").click()');
+  await waitFor('!!document.querySelector("[data-tag-groups=games] .feature-group[open] input:checked")');
+  assert.equal(await evaluate('encodeURIComponent(document.querySelector("[data-tag-groups=games] input:checked").value)'),encodeURIComponent(decodeURIComponent(tag.replace(/\+/g," "))));
+  await evaluate('location.hash="#blog"');
+  await waitFor('document.querySelectorAll(".blog-rss .feed-links a").length===7');
+  await evaluate('location.hash="#home"');
+  await waitFor('!!document.querySelector(".home-page")');
   await viewport(1280,900);
   await evaluate('document.querySelector(".home-find a[href*=discount]").click()');
   await waitFor('!!document.querySelector("#g-discount")');

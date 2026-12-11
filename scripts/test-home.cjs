@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
-const {rank,newest}=require('../assets/home.js');
+const {rank,newest,tagGroups}=require('../assets/home.js');
 const now=Date.parse('2026-12-11T12:00:00+09:00');
 const o=(platform,price,discount,extra={})=>({platform,price,discount,regular:1000,memberOnly:false,saleEnd:null,...extra});
 const game=(id,offers)=>({id,title:id,offers});
@@ -19,4 +19,20 @@ assert.equal(rank(all,'discount',now,(g,o)=>g.id==='a'&&o.platform==='PS')[0].of
 assert.equal(rank([c],'discount',now).length,0);
 assert.deepEqual(newest(all,[{date:'2026-12-11',games:['a','b']},{date:'2026-12-10',games:['a','c']}]).map(r=>[r.game.id,r.date]),[['b','2026-12-11'],['a','2026-12-10'],['c','2026-12-10']]);
 assert.equal(JSON.stringify(all),before);
+// The ranking is independent of input order, with stable ID as the last tie-breaker.
+const t1={...game('a-id',[o('Steam',500,50)]),title:'同名'};
+const t2={...game('b-id',[o('PS',500,50)]),title:'同名'};
+const tm={...game('member',[o('PS',500,50,{memberOnly:true})]),title:'A'};
+assert.deepEqual(rank([tm,t2,t1],'discount',now).map(r=>r.game.id),['a-id','b-id','member']);
+assert.deepEqual(rank([t1,t2,tm],'discount',now).map(r=>r.game.id),['a-id','b-id','member']);
+const multi=game('multi',[o('Steam',300,50),o('PS',250,50,{memberOnly:true}),o('Switch',200,50)]);
+assert.equal(rank([multi],'discount',now)[0].offer.platform,'Switch');
+const dict={categories:[{id:'world',label:'世界観'},{id:'play',label:'ゲーム性'}],tags:[{label:'SF',category:'world',criteria:'科学技術'},{label:'旧',category:'play',status:'legacy'},{label:'未使用',category:'world'}]};
+const catalog=[{tags:['SF','SF','未知'],legacyTags:['旧']},{tags:['SF']}];
+let groups=tagGroups(catalog,dict);
+assert.deepEqual(groups.map(g=>g.id),['world','other']);
+assert.equal(groups[0].tags[0].count,2);assert.equal(groups[0].tags[0].criteria,'科学技術');
+assert.equal(groups[1].tags[0].label,'未知');
+groups=tagGroups(catalog,dict,['旧']);assert.equal(groups.find(g=>g.id==='play').tags[0].count,1);
+assert.equal(tagGroups(catalog,null)[0].tags.length,2);
 console.log('Home discovery tests passed');

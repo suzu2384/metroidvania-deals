@@ -156,7 +156,7 @@ function bindFilterToggle(prefix){
   });
   refreshFilterToggle(prefix);
 }
-let games=[],posts=[];
+let games=[],posts=[],taxonomy=null;
 const postMonths=new Map();
 let baseRenderToken=0;
 async function fetchJson(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json();}
@@ -242,12 +242,31 @@ function cardOffer(g,p,best=cheapestPlatforms(g)){
 function gameRows(){syncListUrl('games');refreshFilterToggle('g');const filtered=filterGames();document.querySelector('#game-count').textContent=filtered.length+' / '+games.length+' 作品';const list=document.querySelector('#game-results');if(!filtered.length){list.innerHTML='<div class="empty">条件に一致するゲームがありません。</div>';return;}
 list.innerHTML='<div class="game-grid">'+filtered.map(g=>'<article class="game-card"><div class="game-cover-wrap"><a href="#game/'+encodeURIComponent(g.id)+'" aria-label="'+esc(g.title)+'">'+thumb(g)+'</a>'+coverPersonal(g)+'</div><div class="card-body"><h3><a href="#game/'+encodeURIComponent(g.id)+'" title="'+esc(g.title)+'">'+esc(g.title)+'</a></h3><div class="card-prices">'+platforms.map(p=>cardOffer(g,p)).join('')+'</div></div></article>').join('')+'</div>';
 }
-function gameTagFilter(tags){
-  return '<fieldset class="multi-tags"><legend>特徴タグ</legend><div class="tag-filter-top"><span class="muted" id="g-tag-count">'+gameState.tags.length+'件選択中</span><div class="tag-mode" aria-label="タグの一致条件"><label><input type="radio" name="g-tag-mode" value="and" '+(gameState.tagMode==='and'?'checked':'')+'>すべて（AND）</label><label><input type="radio" name="g-tag-mode" value="or" '+(gameState.tagMode==='or'?'checked':'')+'>いずれか（OR）</label></div><button type="button" id="g-clear-tags" class="reset">タグ解除</button></div><div class="tag-options">'+tags.map(t=>'<label class="tag-choice"><input type="checkbox" name="g-tags" value="'+esc(t)+'" '+(gameState.tags.includes(t)?'checked':'')+'><span>'+esc(t)+'</span></label>').join('')+'</div></fieldset>';
+
+function groupedTags(selected=[],mode='home'){
+  const groups=MevaHome.tagGroups(games,taxonomy,selected);
+  return '<div class="feature-groups" data-tag-groups="'+mode+'">'+groups.map(g=>{
+    const selectedCount=g.tags.filter(t=>selected.includes(t.label)).length;
+    const chips=g.tags.map(t=>mode==='home'
+      ?'<a class="home-chip feature-chip" href="'+esc(homeListUrl({tags:t.label}))+'" title="'+esc(t.criteria)+'">'+esc(t.label)+' <small>'+t.count+'</small></a>'
+      :'<label class="tag-choice" title="'+esc(t.criteria)+'"><input type="checkbox" name="g-tags" value="'+esc(t.label)+'" '+(selected.includes(t.label)?'checked':'')+'><span>'+esc(t.label)+' <small>'+t.count+'</small></span></label>').join('');
+    const definitions=g.tags.map(t=>'<dt>'+esc(t.label)+(t.legacy?'（旧タグ）':'')+'</dt><dd>'+esc(t.criteria||'分類基準未登録')+'</dd>').join('');
+    return '<details class="feature-group"'+(mode==='home'?' name="home-feature-group"':'')+(selectedCount?' open':'')+'><summary><span>'+esc(g.label)+'</span><small>'+g.tags.length+'種類'+(selectedCount?' · '+selectedCount+'選択':'')+'</small></summary><div class="feature-content"><div class="tag-options">'+chips+'</div><details class="feature-definitions"><summary>タグの説明</summary><dl>'+definitions+'</dl></details></div></details>';
+  }).join('')+'</div><p class="tag-count-note">数字は登録作品数（全機種・全作品）です。</p>';
 }
-function renderGames(){const t=unique([...games.flatMap(g=>g.tags),...gameState.tags]);app.innerHTML='<div class="section-head compact-head"><h1>ゲーム一覧</h1><div class="compact-counts"><span id="game-count" class="muted" role="status"></span><span class="muted">セール中 <strong>'+games.filter(g=>priceSummary(g).hasActiveSale).length+'</strong></span></div></div><form class="filters compact-filters" id="game-filters"><div class="filter-top">'+input('g-q',gameState.q,'タイトル・特徴を検索')+filterToggle('g',gameFiltersOpen)+copyListButton('games')+'</div><div class="filter-options" id="g-options"'+(gameFiltersOpen?'':' hidden')+'>'+select('g-platform','機種',[['all','全機種'],...platforms.map(p=>[p,p])],gameState.platform)+select('g-discount','割引率',[['0','指定なし'],...[10,20,30,40,50,60,70,75,80,90].map(n=>[n,n+'%以上'])],gameState.discount)+select('g-max','価格上限',[['','指定なし'],...[500,1000,1500,2000,3000,5000].map(n=>[n,money(n)+'以下'])],gameState.max)+gameTagFilter(t)+'<label class="check"><input id="g-sale" type="checkbox" '+(gameState.sale?'checked':'')+'>セール中のみ</label><label class="check"><input id="g-favoriteOnly" type="checkbox" '+(gameState.favoriteOnly?'checked':'')+'>お気に入りのみ</label><label class="check"><input id="g-hideOwned" type="checkbox" '+(gameState.hideOwned?'checked':'')+'>購入済みを除外</label><button class="reset" type="button" id="g-reset">リセット</button></div></form>'+sortControls()+'<div id="game-results"></div><p class="note">※価格は各ストアの最終確認時点の情報です。リアルタイムの価格を保証するものではありません。「未確認」は非対応を意味しません。画像未取得の作品には代替アイコンを表示します。カードには価格・割引率の概要を表示します。終了日時や公式ストアなどは作品詳細で確認できます。終了日時を過ぎたセールは通常価格が登録済みならその価格に切り替え、未登録なら前回価格として表示します。</p>';
+function syncTagGroupCounts(){
+  document.querySelectorAll('[data-tag-groups="games"] .feature-group').forEach(g=>{
+    const inputs=[...g.querySelectorAll('input[name="g-tags"]')],n=inputs.filter(x=>x.checked).length;
+    g.querySelector('summary small').textContent=inputs.length+'種類'+(n?' · '+n+'選択':'');
+  });
+}
+
+function gameTagFilter(){
+  return '<fieldset class="multi-tags"><legend>特徴タグ</legend><div class="tag-filter-top"><span class="muted" id="g-tag-count">'+gameState.tags.length+'件選択中</span><div class="tag-mode" aria-label="タグの一致条件"><label><input type="radio" name="g-tag-mode" value="and" '+(gameState.tagMode==='and'?'checked':'')+'>すべて（AND）</label><label><input type="radio" name="g-tag-mode" value="or" '+(gameState.tagMode==='or'?'checked':'')+'>いずれか（OR）</label></div><button type="button" id="g-clear-tags" class="reset">タグ解除</button></div>'+groupedTags(gameState.tags,'games')+'</fieldset>';
+}
+function renderGames(){app.innerHTML='<div class="section-head compact-head"><h1>ゲーム一覧</h1><div class="compact-counts"><span id="game-count" class="muted" role="status"></span><span class="muted">セール中 <strong>'+games.filter(g=>priceSummary(g).hasActiveSale).length+'</strong></span></div></div><form class="filters compact-filters" id="game-filters"><div class="filter-top">'+input('g-q',gameState.q,'タイトル・特徴を検索')+filterToggle('g',gameFiltersOpen)+copyListButton('games')+'</div><div class="filter-options" id="g-options"'+(gameFiltersOpen?'':' hidden')+'>'+select('g-platform','機種',[['all','全機種'],...platforms.map(p=>[p,p])],gameState.platform)+select('g-discount','割引率',[['0','指定なし'],...[10,20,30,40,50,60,70,75,80,90].map(n=>[n,n+'%以上'])],gameState.discount)+select('g-max','価格上限',[['','指定なし'],...[500,1000,1500,2000,3000,5000].map(n=>[n,money(n)+'以下'])],gameState.max)+gameTagFilter()+'<label class="check"><input id="g-sale" type="checkbox" '+(gameState.sale?'checked':'')+'>セール中のみ</label><label class="check"><input id="g-favoriteOnly" type="checkbox" '+(gameState.favoriteOnly?'checked':'')+'>お気に入りのみ</label><label class="check"><input id="g-hideOwned" type="checkbox" '+(gameState.hideOwned?'checked':'')+'>購入済みを除外</label><button class="reset" type="button" id="g-reset">リセット</button></div></form>'+sortControls()+'<div id="game-results"></div><p class="note">※価格は各ストアの最終確認時点の情報です。リアルタイムの価格を保証するものではありません。「未確認」は非対応を意味しません。画像未取得の作品には代替アイコンを表示します。カードには価格・割引率の概要を表示します。終了日時や公式ストアなどは作品詳細で確認できます。終了日時を過ぎたセールは通常価格が登録済みならその価格に切り替え、未登録なら前回価格として表示します。</p>';
 bindFilterToggle('g');document.querySelector('#game-filters').addEventListener('submit',e=>e.preventDefault());for(const k of ['q','platform','discount','max','sale','favoriteOnly','hideOwned']){const el=document.querySelector('#g-'+k);el.addEventListener(k==='q'?'input':'change',()=>{gameState[k]=el.type==='checkbox'?el.checked:el.value;gameRows();});}
-const syncTags=()=>{gameState.tags=[...document.querySelectorAll('input[name="g-tags"]:checked')].map(el=>el.value);document.querySelector('#g-tag-count').textContent=gameState.tags.length+'件選択中';gameRows();};
+const syncTags=()=>{gameState.tags=[...document.querySelectorAll('input[name="g-tags"]:checked')].map(el=>el.value);document.querySelector('#g-tag-count').textContent=gameState.tags.length+'件選択中';syncTagGroupCounts();gameRows();};
 document.querySelectorAll('input[name="g-tags"]').forEach(el=>el.addEventListener('change',syncTags));
 document.querySelectorAll('input[name="g-tag-mode"]').forEach(el=>el.addEventListener('change',()=>{if(el.checked){gameState.tagMode=el.value;gameRows();}}));
 document.querySelector('#g-clear-tags').onclick=()=>{document.querySelectorAll('input[name="g-tags"]').forEach(el=>el.checked=false);syncTags();};
@@ -307,7 +326,7 @@ async function blogRows(restore=false){
   if(more)more.onclick=()=>{blogLimit+=12;blogRows();};
   if(restore)requestAnimationFrame(()=>{if(current())window.scrollTo(0,blogScroll);});
 }
-function renderBlog(restore=false){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+copyListButton('blog')+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div>';
+function renderBlog(restore=false){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+copyListButton('blog')+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div><div class="blog-rss">'+document.querySelector('footer .footer-feeds').outerHTML+'</div>';
 bindFilterToggle('b');document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDefault());document.querySelector('#b-q').oninput=e=>{blogState.q=e.target.value;blogLimit=12;blogScroll=0;blogRows();};document.querySelector('#b-tag').onchange=e=>{blogState.tag=e.target.value;blogLimit=12;blogScroll=0;blogRows();};document.querySelector('#b-reset').onclick=()=>{Object.assign(blogState,{q:'',tag:''});blogLimit=12;blogScroll=0;renderBlog();};blogRows(restore);}
 function shareBar(title,hash){
   const url=new URL(hash,location.href).href;
@@ -510,15 +529,15 @@ function renderHome(){
   const now=Date.now(),activeCount=MevaHome.rank(games,'discount',now).length;
   const recent=MevaHome.newest(games,posts).slice(0,4);
   const latest=[...posts].sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id)).slice(0,3);
-  const features=unique(games.flatMap(g=>g.tags));
+  
   const shortcuts=[homeLink('セール中すべて',{sale:'1'}),homeLink('50%以上OFF',{sale:'1',discount:'50'}),homeLink('75%以上OFF',{sale:'1',discount:'75'}),homeLink('500円以下',{sale:'1',max:'500'}),homeLink('1,000円以下',{sale:'1',max:'1000'}),...platforms.map(p=>homeLink(p,{sale:'1',platform:p}))];
   app.innerHTML='<div class="home-page"><div class="section-head compact-head home-title"><h1>ホーム</h1><span class="muted">'+games.length+'作品 · セール中 '+activeCount+'作品</span></div>'+
     '<section class="home-section home-find">'+homeHeading('セールから探す','#games','全作品')+'<div class="home-chips">'+shortcuts.join('')+'</div></section>'+
-    '<section class="home-section" id="home-featured">'+homeHeading('注目のセール')+'<div class="home-deal-toolbar"><div class="home-tabs" role="group" aria-label="注目セールの並び順">'+Object.entries(homeModes).map(([key,label])=>'<button type="button" data-home-mode="'+key+'" aria-pressed="'+(key===homeMode)+'">'+label+'</button>').join('')+'</div><a id="home-deal-more" href="#games">一覧へ →</a></div><div id="home-deal-results" aria-live="polite"></div><p class="home-note">確認済みの開催中セールを基準に表示。会員限定価格は明記します。</p></section>'+
+    '<section class="home-section" id="home-featured">'+homeHeading('注目のセール')+'<div class="home-deal-toolbar"><div class="home-tabs" role="group" aria-label="注目セールの並び順">'+Object.entries(homeModes).map(([key,label])=>'<button type="button" data-home-mode="'+key+'" aria-pressed="'+(key===homeMode)+'">'+label+'</button>').join('')+'</div><a id="home-deal-more" href="#games">一覧へ →</a></div><div id="home-deal-results" aria-live="polite"></div><details class="home-rank-rules"><summary>掲載・並び順の基準</summary><p>確認済みの開催中セールのみ。会員限定価格は明記します。同率・同額・同時刻の場合は一般価格を優先し、作品名順、作品ID順で並べます。同一作品の代表機種は指標、一般価格優先、販売価格の安い順、機種名順で決定します。終了間近は48時間以内です。</p></details></section>'+
     '<section class="home-section" id="home-favorites" hidden></section>'+
-    '<section class="home-section">'+homeHeading('新規掲載作品',homeListUrl({sort:'newest',direction:'desc'}),'一覧へ')+homeGameGrid(recent.map(r=>homeGameCard(r.game,null,null,r.date)),'掲載済みの作品はまだありません。')+'</section>'+
-    '<section class="home-section">'+homeHeading('特徴から探す','#games','すべての作品')+'<div class="home-chips home-features">'+features.map(t=>homeLink(t,{tags:t})).join('')+'</div></section>'+
-    '<section class="home-section">'+homeHeading('最新記事','#blog','ブログへ')+(latest.length?'<div class="posts">'+latest.map(p=>'<article class="post-card">'+articleCover(p)+'<div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>':'<p class="home-empty">記事はまだありません。</p>')+'</section></div>';
+    '<section class="home-section home-recent">'+homeHeading('新規掲載作品',homeListUrl({sort:'newest',direction:'desc'}),'一覧へ')+homeGameGrid(recent.map(r=>homeGameCard(r.game,null,null,r.date)),'掲載済みの作品はまだありません。')+'</section>'+
+    '<section class="home-section">'+homeHeading('特徴から探す','#games','すべての作品')+groupedTags()+'</section>'+
+    '<section class="home-section home-latest">'+homeHeading('最新記事','#blog','ブログへ')+(latest.length?'<div class="posts">'+latest.map(p=>'<article class="post-card">'+articleCover(p)+'<div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>':'<p class="home-empty">記事はまだありません。</p>')+'</section></div>';
   document.querySelectorAll('[data-home-mode]').forEach(b=>b.addEventListener('click',()=>{homeMode=b.dataset.homeMode;renderHomeDeals();}));
   renderHomeDeals();renderHomeFavorites();
 }
@@ -561,7 +580,7 @@ function initialSkeleton(){
   const cards=Array.from({length:isGame?4:3},()=>isGame?'<div class="game-card skeleton-card"><span class="skeleton-cover"></span><div class="skeleton-copy"><i></i><i></i><i></i><i></i><i></i></div></div>':'<div class="post-card skeleton-card"><span class="skeleton-banner"></span><div class="skeleton-copy"><i></i><i></i><i></i></div></div>').join('');
   app.innerHTML='<p class="sr-only" role="status">読み込み中…</p><div class="skeleton-heading" aria-hidden="true"></div><div class="skeleton-search" aria-hidden="true"></div><div class="'+(isGame?'game-grid':'posts')+'" aria-hidden="true">'+cards+'</div>';
 }
-async function init(){initialSkeleton();try{const results=await Promise.all(['./data/games.json','./data/posts/index.json'].map(fetchJson));[games,posts]=results;buildFirstSeen();loadRecordIndex();window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
+async function init(){initialSkeleton();try{const results=await Promise.all([fetchJson('./data/games.json'),fetchJson('./data/posts/index.json'),fetchJson('./data/taxonomy.json').catch(e=>{console.warn('Tag dictionary unavailable',e);return null;})]);[games,posts,taxonomy]=results;buildFirstSeen();loadRecordIndex();window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
 function initTheme(){
   const select=document.querySelector('#theme-select');
   if(!select)return;

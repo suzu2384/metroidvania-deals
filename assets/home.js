@@ -22,5 +22,23 @@
     for(const post of posts)for(const id of post.games||[])if(!first.has(id)||post.date<first.get(id))first.set(id,post.date);
     return games.filter(g=>first.has(g.id)).map(game=>({game,date:first.get(game.id)})).sort((a,b)=>b.date.localeCompare(a.date)||titleCompare(a.game,b.game));
   }
-  return {modes,rank,newest};
+  // Counts refer to all catalog works, not the current filter result.
+  function tagGroups(games,taxonomy,selected=[]){
+    const counts=new Map(),legacyCounts=new Map();
+    for(const g of games){
+      for(const t of new Set(g.tags||[]))counts.set(t,(counts.get(t)||0)+1);
+      for(const t of new Set(g.legacyTags||[]))if(!g.tags?.includes(t))legacyCounts.set(t,(legacyCounts.get(t)||0)+1);
+    }
+    const selectedSet=new Set(selected),used=new Set(),groups=[];
+    for(const c of taxonomy?.categories||[]){
+      const tags=(taxonomy.tags||[]).filter(t=>t.category===c.id&&(selectedSet.has(t.label)||t.status!=='legacy'&&counts.has(t.label))).map(t=>{
+        used.add(t.label);return {label:t.label,count:(counts.get(t.label)||0)+(selectedSet.has(t.label)?legacyCounts.get(t.label)||0:0),criteria:t.criteria||'',legacy:t.status==='legacy'};
+      });
+      if(tags.length)groups.push({id:c.id,label:c.label,tags});
+    }
+    const remaining=[...new Set([...counts.keys(),...selected])].filter(t=>!used.has(t)).sort((a,b)=>a.localeCompare(b,'ja'));
+    if(remaining.length)groups.push({id:'other',label:'その他',tags:remaining.map(label=>({label,count:(counts.get(label)||0)+(selectedSet.has(label)?legacyCounts.get(label)||0:0),criteria:'分類基準未登録',legacy:!counts.has(label)}))});
+    return groups;
+  }
+  return {modes,rank,newest,tagGroups};
 });
