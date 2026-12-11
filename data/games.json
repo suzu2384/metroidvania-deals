@@ -2516,5 +2516,53 @@
     ],
     "igdbId": 276508,
     "igdbImageId": "co95is"
+  },
+  {
+    "id": "deedlit-in-wonder-labyrinth",
+    "title": "ロードス島戦記ーディードリット・イン・ワンダーラビリンスー",
+    "tags": [
+      "ファンタジー",
+      "変身・能力切替"
+    ],
+    "description": "風と炎の精霊を切り替えて戦い、スライディングやホバリングを獲得して迷宮の探索範囲を広げる。",
+    "color": "#547d91",
+    "symbol": "精",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 990,
+        "discount": 55,
+        "regular": 2200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1203630/?cc=jp",
+        "checkedAt": "2026-12-12T06:53:38+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Record of Lodoss War: Deedlit in Wonder Labyrinth"
+  },
+  {
+    "id": "forma-8",
+    "title": "forma.8",
+    "tags": [
+      "SF",
+      "探索重視"
+    ],
+    "description": "小型探査機で未知の惑星を探索。墜落した探査機から機能を獲得し、爆弾やブーストで道を開く。",
+    "color": "#547d91",
+    "symbol": "宙",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 100,
+        "discount": 90,
+        "regular": 1000,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000002041",
+        "checkedAt": "2026-12-12T06:53:38+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "forma.8"
   }
 ]

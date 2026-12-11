@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-12-sales",
+    "date": "2026-12-12",
+    "title": "【12月12日】メトロイドヴァニアの新着セール2作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam"
+    ],
+    "summary": "Switch 1作品、Steam 1作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月12日に確認した、新規掲載・追加値下げのセール2作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "deedlit-in-wonder-labyrinth",
+      "forma-8"
+    ],
+    "entries": [
+      {
+        "gameId": "deedlit-in-wonder-labyrinth",
+        "title": "ロードス島戦記ーディードリット・イン・ワンダーラビリンスー",
+        "description": "風と炎の精霊を切り替えて戦い、スライディングやホバリングを獲得して迷宮の探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 990,
+            "discount": 55,
+            "regular": 2200,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1203630/?cc=jp",
+            "checkedAt": "2026-12-12T06:53:38+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "forma-8",
+        "title": "forma.8",
+        "description": "小型探査機で未知の惑星を探索。墜落した探査機から機能を獲得し、爆弾やブーストで道を開く。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 100,
+            "discount": 90,
+            "regular": 1000,
+            "saleEnd": null,
+            "url": "https://store-jp.nintendo.com/item/software/D70010000002041",
+            "checkedAt": "2026-12-12T06:53:38+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-12T06:53:38+09:00"
+  },
+  {
     "id": "2026-12-11-sales",
     "date": "2026-12-11",
     "title": "【12月11日】Blasphemous75%OFF・シャドウラビリンス60%OFFなど5作品",
