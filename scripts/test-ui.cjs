@@ -1,7 +1,7 @@
 'use strict';
 // Run actual Chromium layout and pointer tests against the repository, without external requests.
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),http=require('node:http'),{spawn,spawnSync}=require('node:child_process'),assert=require('node:assert/strict');
-const root=path.resolve(__dirname,'..'),profile=fs.mkdtempSync(path.join(os.tmpdir(),'meva-ui-'));
+const root=path.resolve(__dirname,'..');let profile;
 const browser=process.env.CHROME_BIN||['google-chrome','chromium','chromium-browser'].find(x=>spawnSync('which',[x]).status===0);
 if(!browser)throw Error('Chromium/Chrome required');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
@@ -17,11 +17,40 @@ const server=http.createServer((req,res)=>{
 let chrome,socket;
 async function main(){
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
-  chrome=spawn(browser,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
-  const portFile=path.join(profile,'DevToolsActivePort');
-  for(let i=0;i<100&&!fs.existsSync(portFile);i++)await delay(100);
-  const port=fs.readFileSync(portFile,'utf8').split('\n')[0];
-  const pages=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+  let pages,lastError;
+  // Retry startup only, not failed UI assertions. Each attempt gets a clean profile.
+  for(let attempt=1;attempt<=3;attempt++){
+    profile=fs.mkdtempSync(path.join(os.tmpdir(),'meva-ui-'));
+    let stderr='',spawnError;
+    chrome=spawn(browser,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','ignore','pipe']});
+    chrome.on('error',e=>{spawnError=e;});
+    chrome.stderr.on('data',b=>{stderr=(stderr+b.toString()).slice(-4000);});
+    const portFile=path.join(profile,'DevToolsActivePort');
+    try{
+      for(let i=0;i<200;i++){
+        if(spawnError)throw spawnError;
+        if(chrome.exitCode!==null)throw Error('Chrome exited: '+chrome.exitCode);
+        if(fs.existsSync(portFile)){
+          try{
+            const port=fs.readFileSync(portFile,'utf8').split('\n')[0];
+            if(/^\d+$/.test(port)){
+              const r=await fetch('http://127.0.0.1:'+port+'/json/list',{signal:AbortSignal.timeout(1000)});
+              const candidate=await r.json();
+              if(candidate.some(p=>p.type==='page'&&p.webSocketDebuggerUrl)){pages=candidate;break;}
+            }
+          }catch(e){lastError=e;}
+        }
+        await delay(100);
+      }
+      if(!pages)throw Error('DevTools startup timed out');
+      break;
+    }catch(e){
+      lastError=e;console.warn('Chrome startup attempt '+attempt+': '+e.message+'\n'+stderr);
+      chrome.kill();await delay(500);
+      try{fs.rmSync(profile,{recursive:true,force:true});}catch{}
+    }
+  }
+  if(!pages)throw Error('Chrome startup failed after three attempts: '+lastError?.message);
   socket=new WebSocket(pages.find(p=>p.type==='page').webSocketDebuggerUrl);
   await new Promise((r,j)=>{socket.addEventListener('open',r,{once:true});socket.addEventListener('error',j,{once:true});});
   let seq=0;const pending=new Map();
@@ -151,5 +180,5 @@ async function main(){
   await waitFor('document.querySelectorAll(".game-card").length===1&&document.querySelector(".game-card h3").textContent.includes("Axiom Verge")');
   console.log('Browser UI tests passed: compact list, legacy routes, favorites, settings, price history and static SEO.');
 }
-main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{socket?.close();chrome?.kill();server.close();await delay(250);try{fs.rmSync(profile,{recursive:true,force:true});}catch{}});
-setTimeout(()=>{if(server.listening){console.error('UI tests timed out');chrome?.kill();process.exit(1);}},60000).unref();
+main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{socket?.close();chrome?.kill();server.close();await delay(250);try{if(profile)fs.rmSync(profile,{recursive:true,force:true});}catch{}});
+setTimeout(()=>{if(server.listening){console.error('UI tests timed out');chrome?.kill();process.exit(1);}},150000).unref();
