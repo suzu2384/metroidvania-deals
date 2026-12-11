@@ -6,7 +6,9 @@ const browser=process.env.CHROME_BIN||['google-chrome','chromium','chromium-brow
 if(!browser)throw Error('Chromium/Chrome required');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 const server=http.createServer((req,res)=>{
-  const file=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));
+  const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  const seo=/^\/(games|articles)(\/|$)/.test(pathname)||pathname==='/sitemap.xml';
+  const file=path.resolve(root,(seo?'_seo':'')+pathname+(pathname.endsWith('/')?'index.html':''));
   if(!file.startsWith(root+path.sep)){res.writeHead(404).end();return;}
   if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return;}
   const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.png':'image/png','.svg':'image/svg+xml'};
@@ -32,6 +34,21 @@ async function main(){
   await call('Page.enable');
   const viewport=(width,height)=>call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
   const base='http://127.0.0.1:'+server.address().port+'/index.html';
+  await viewport(1280,900);
+  const origin=base.replace(/index\.html$/,'');
+  const staticGame=await fetch(origin+'games/blasphemous/');
+  assert.equal(staticGame.status,200);
+  const gameHtml=await staticGame.text();
+  assert.ok(gameHtml.includes('rel="canonical"')&&gameHtml.includes('機種別の最終確認価格')&&gameHtml.includes('og:title'));
+  assert.equal((await fetch(origin+'games/')).status,200);
+  assert.equal((await fetch(origin+'articles/')).status,200);
+  const sitemap=await (await fetch(origin+'sitemap.xml')).text();
+  assert.ok(sitemap.includes('/games/blasphemous/')&&sitemap.includes('/articles/'));
+  await call('Page.navigate',{url:origin+'games/blasphemous/'});
+  await waitFor('!!document.querySelector(".seo-price-table")');
+  assert.equal(await evaluate('document.querySelectorAll(".seo-price-table tbody tr").length'),4);
+  await viewport(375,667);await delay(100);
+  assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1'),'static page mobile overflow');
   await viewport(1280,900);
   await call('Page.navigate',{url:base});
   await waitFor('!!document.querySelector(".home-page")');
@@ -74,6 +91,7 @@ async function main(){
   await waitFor('!!document.querySelector(".home-page")');
   await evaluate('document.querySelector(".home-game-card .home-cover a").click()');
   await waitFor('document.querySelector("#game-dialog").open');
+  assert.ok(await evaluate('document.querySelector(".share-bar").dataset.shareUrl.includes("/games/")'),'share uses static URL');
   await evaluate('document.querySelector(".dialog-close").click()');
   await waitFor('!document.querySelector("#game-dialog").open&&!!document.querySelector(".home-page")');
   await call('Page.navigate',{url:base+'#games'});

@@ -38,6 +38,8 @@ jobs:
           python3 scripts/update-price-history.py --self-test
           python3 scripts/generate-site-data.py
           python3 scripts/validate-data.py
+          python3 scripts/generate-seo.py
+          python3 scripts/generate-seo.py --validate
           node scripts/test-ui.cjs
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "$tag already exists; no changes made."

@@ -191,3 +191,20 @@ footer:before{content:"";display:block;height:8px;background:repeating-linear-gr
   .feature-definitions dd{margin-bottom:4px}
   .home-rank-rules{font-size:10px}
 }
+
+/* Static detail pages: readable even with JavaScript disabled. */
+.seo-page .detail{overflow-wrap:anywhere}
+.seo-intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+.seo-intro:not(:has(.seo-cover)){grid-template-columns:minmax(0,1fr)}
+.seo-cover{width:120px;max-width:100%;height:auto;border-radius:6px}
+.seo-table-wrap{overflow-x:auto;margin:8px 0 20px}
+.seo-price-table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+.seo-price-table th,.seo-price-table td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+.seo-price-table th{color:var(--muted)}
+.seo-price-table td{overflow-wrap:anywhere}
+.seo-price-table th:first-child{white-space:nowrap}
+.seo-entry{border-top:1px solid var(--line);padding:10px 0}
+.seo-directory{padding-left:22px;columns:2;column-gap:24px}
+.seo-directory li{break-inside:avoid;margin:5px 0}
+.seo-directory time{font-size:11px;color:var(--muted)}
+@media(max-width:640px){.seo-intro{gap:10px}.seo-cover{width:80px}.seo-page .detail h1{font-size:20px}.seo-price-table{font-size:11px}.seo-price-table th,.seo-price-table td{padding:5px}.seo-directory{columns:1}.seo-page .primary{font-size:13px}}

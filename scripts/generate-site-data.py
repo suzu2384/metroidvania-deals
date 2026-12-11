@@ -162,7 +162,7 @@ def rss(posts, filename="feed.xml"):
         url = BASE + "#post/" + p["id"]
         title = p["title"] if not label else f"{p['date']} {label}の掲載セール {len(entries)}作品"
         ET.SubElement(item, "title").text = title
-        ET.SubElement(item, "link").text = url
+        ET.SubElement(item, "link").text = BASE + "articles/" + p["id"] + "/"
         ET.SubElement(item, "guid", {"isPermaLink": "true"}).text = url
         dt = datetime.fromisoformat((p.get("checkedAt") or p["date"] + "T07:00:00+09:00").replace("Z", "+00:00"))
         if dt.tzinfo is None:

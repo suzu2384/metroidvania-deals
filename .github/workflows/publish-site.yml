@@ -71,6 +71,8 @@ jobs:
             python3 scripts/update-price-history.py
             python3 scripts/generate-site-data.py
             python3 scripts/validate-data.py
+            python3 scripts/generate-seo.py
+            python3 scripts/generate-seo.py --validate
             node scripts/test-ui.cjs
             git add data/price-record-index.json data/games.json data/posts/index.json data/posts/monitor-listing-index.json data/posts/search/ data/posts/badges/ data/price-history/ feed*.xml
             if git diff --cached --quiet; then
@@ -90,7 +92,8 @@ jobs:
             fi
           done
           mkdir -p _site
-          cp -a index.html assets data feed*.xml robots.txt sitemap.xml manifest.json _site/
+          cp -a index.html assets data feed*.xml robots.txt manifest.json _site/
+          cp -a _seo/. _site/
           if [ -f googleae80838755ae8e00.html ]; then
             cp -a googleae80838755ae8e00.html _site/
           fi
