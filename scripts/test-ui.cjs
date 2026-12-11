@@ -8,7 +8,7 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
 const server=http.createServer((req,res)=>{
   const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
   const seo=/^\/(games|articles)(\/|$)/.test(pathname)||pathname==='/sitemap.xml';
-  const file=path.resolve(root,(seo?'_seo':'')+pathname+(pathname.endsWith('/')?'index.html':''));
+  const file=path.resolve(root,(seo?'_seo':'.')+pathname+(pathname.endsWith('/')?'index.html':''));
   if(!file.startsWith(root+path.sep)){res.writeHead(404).end();return;}
   if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return;}
   const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.png':'image/png','.svg':'image/svg+xml'};

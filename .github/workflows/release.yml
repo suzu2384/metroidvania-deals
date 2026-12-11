@@ -40,6 +40,7 @@ jobs:
           python3 scripts/validate-data.py
           python3 scripts/generate-seo.py
           python3 scripts/generate-seo.py --validate
+          node --check scripts/test-ui.cjs
           node scripts/test-ui.cjs
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "$tag already exists; no changes made."
