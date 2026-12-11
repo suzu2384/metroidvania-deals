@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "deedlit-in-wonder-labyrinth",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-12T06:53:38+09:00",
+        "price": 990,
+        "discount": 55,
+        "regular": 2200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

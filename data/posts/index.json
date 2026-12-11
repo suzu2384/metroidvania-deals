@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-12-sales",
+    "date": "2026-12-12",
+    "title": "【12月12日】メトロイドヴァニアの新着セール2作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam"
+    ],
+    "summary": "Switch 1作品、Steam 1作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "deedlit-in-wonder-labyrinth",
+      "forma-8"
+    ],
+    "checkedAt": "2026-12-12T06:53:38+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "forma-8",
+      "deedlit-in-wonder-labyrinth"
+    ]
+  },
+  {
     "id": "2026-12-11-sales",
     "date": "2026-12-11",
     "title": "【12月11日】Blasphemous75%OFF・シャドウラビリンス60%OFFなど5作品",

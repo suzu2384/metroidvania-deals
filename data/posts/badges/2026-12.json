@@ -358,5 +358,17 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-12-sales": {
+    "deedlit-in-wonder-labyrinth": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "forma-8": {
+      "Switch": {
+        "type": "new"
+      }
+    }
   }
 }

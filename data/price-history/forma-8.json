@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "forma-8",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-12T06:53:38+09:00",
+        "price": 100,
+        "discount": 90,
+        "regular": 1000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

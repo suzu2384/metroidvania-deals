@@ -2539,7 +2539,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Record of Lodoss War: Deedlit in Wonder Labyrinth"
+    "igdbQuery": "Record of Lodoss War: Deedlit in Wonder Labyrinth",
+    "igdbId": 96394,
+    "igdbImageId": "co4as3"
   },
   {
     "id": "forma-8",
@@ -2563,6 +2565,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "forma.8"
+    "igdbQuery": "forma.8",
+    "igdbId": 27277,
+    "igdbImageId": "co1wly"
   }
 ]
