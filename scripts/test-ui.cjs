@@ -106,6 +106,14 @@ async function main(){
   await evaluate('location.hash="#game/blasphemous"');
   await waitFor('document.querySelector("#game-dialog").open&&document.querySelectorAll(".detail-offer").length===4');
   await waitFor('document.querySelectorAll(".history-low").length>0');
+  await waitFor('!!document.querySelector(".history-chart")');
+  await evaluate('document.querySelector(".history-platform").value="Steam";document.querySelector(".history-platform").dispatchEvent(new Event("change"))');
+  assert.ok(await evaluate('document.querySelectorAll(".history-chart .history-point").length>=2'));
+  await evaluate('document.querySelector(".history-records summary").click()');
+  assert.ok(await evaluate('document.querySelector(".history-records").open&&document.querySelectorAll(".history-records tbody tr").length>=2'));
+  await evaluate('document.querySelector(".history-platform").value="Xbox";document.querySelector(".history-platform").dispatchEvent(new Event("change"))');
+  assert.ok(await evaluate('!document.querySelector(".history-chart")&&document.querySelector(".history-content").textContent.includes("記録はありません")'));
+  await evaluate('document.querySelector(".history-platform").value="Steam";document.querySelector(".history-platform").dispatchEvent(new Event("change"))');
   assert.ok(await evaluate('document.querySelector("#game-dialog .game-profile").textContent.includes("The Game Kitchen")'));
   assert.ok(await evaluate('document.querySelector("#game-dialog .profile-source a").href.includes("/app/774361/")'));
   for(const width of [1280,768,641,640,375,320]){

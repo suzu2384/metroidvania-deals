@@ -179,7 +179,7 @@ def game_page(g, posts, version, profile=None):
                if image != FALLBACK else "")
     body = (f'<a class="back" href="../../games/">← ゲーム一覧</a><article class="detail">'
             f'<div class="seo-intro">{picture}<div><h1>{esc(title)}</h1>{tag_html(g["tags"])}<p>{esc(description)}</p></div></div>'
-            f'<p><a class="primary" href="../../#game/{quote(gid, safe="")}">価格比較・お気に入りなどの詳細機能を開く</a></p>'
+            f'<p><a class="primary" href="../../#game/{quote(gid, safe="")}">価格比較・価格履歴・お気に入りなどの詳細機能を開く</a></p>'
             '<h2>機種別の最終確認価格</h2><p class="note">以下は確認時点の記録です。終了済みのセールを含む場合があります。現在価格は公式ストアをご確認ください。未確認は非対応を意味しません。</p>'
             + price_table(g.get("offers", []), True) + profile_html(profile) + '<h2>関連する記事</h2>' +
             (f"<ul>{related_html}</ul>" if related_html else "<p>関連記事はまだありません。</p>") + "</article>")

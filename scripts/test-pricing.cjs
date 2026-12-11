@@ -24,3 +24,22 @@ r=aggregate([],state,()=>false,now);assert.equal(r.price,null);assert.equal(r.di
 r=aggregate([offer('Steam',0,{discount:100}),offer('PS',500,{saleStart:'2026-12-10T00:00:00+09:00',saleEnd:'2026-12-13T00:00:00+09:00'}),offer('Switch',400,{saleStart:'2026-12-11T00:00:00+09:00',saleEnd:'2026-12-12T00:00:00+09:00'})],state,()=>false,now);
 assert.equal(r.price,0);assert.equal(r.saleStart,Date.parse('2026-12-11T00:00:00+09:00'));assert.equal(r.saleEnd,Date.parse('2026-12-12T00:00:00+09:00'));
 console.log('Pricing aggregation tests passed');
+
+const P=require('../assets/pricing.js');
+const observations=[
+ {checkedAt:'2026-12-09T07:00:00+09:00',price:600,memberOnly:false},
+ {checkedAt:'2026-12-06T07:00:00+09:00',price:1000,memberOnly:false},
+ {checkedAt:'2026-12-08T07:00:00+09:00',price:200,memberOnly:true},
+ {checkedAt:'2026-12-08T07:00:00+09:00',price:100,memberOnly:null},
+ {checkedAt:'bad',price:1,memberOnly:false},
+ {checkedAt:'2026-12-20T07:00:00+09:00',price:10,memberOnly:false}
+];
+const original=JSON.stringify(observations),series=P.historySeries(observations,false,now);
+assert.deepEqual(series.map(x=>x.price),[1000,600]);
+assert.equal(P.historySummary(series).low.price,600);
+assert.equal(P.historySummary(series).count,2);
+assert.equal(P.historySummary(P.historySeries(observations,true,now)).low.price,200);
+assert.equal(P.historySummary(P.historySeries([],false,now)),null);
+assert.deepEqual(P.historySeries(observations,null,now),[]);
+assert.equal(JSON.stringify(observations),original);
+console.log('Price history observation tests passed');

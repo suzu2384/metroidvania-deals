@@ -432,6 +432,46 @@ function detailOffer(g,p,history){
   return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'<div class="detail-observation">'+freshness(g.offers.find(x=>x.platform===p))+historyInfo(o,history?.[p])+'</div></div>';
 }
 
+
+function renderHistoryChart(target,history){
+  if(!target)return;
+  const now=Date.now(),series=(p,m)=>MevaPricing.historySeries(history?.[p],m,now);
+  const available=platforms.filter(p=>series(p,false).length||series(p,true).length);
+  const unknown=platforms.reduce((n,p)=>n+(Array.isArray(history?.[p])?history[p].filter(o=>typeof o.memberOnly!=='boolean').length:0),0);
+  if(!available.length){
+    target.innerHTML='<p class="note">比較可能な価格履歴はまだありません。'+(unknown?'会員条件不明の記録は比較対象外です。':'')+'</p>';return;
+  }
+  const defaultPlatform=[...available].sort((a,b)=>Math.max(series(b,false).length,series(b,true).length)-Math.max(series(a,false).length,series(a,true).length))[0];
+  target.innerHTML='<div class="history-toolbar"><label>機種<select class="history-platform">'+platforms.map(p=>'<option value="'+p+'" '+(p===defaultPlatform?'selected':'')+'>'+p+(available.includes(p)?'':'（記録なし）')+'</option>').join('')+'</select></label><label>価格条件<select class="history-condition"></select></label></div><div class="history-content" aria-live="polite"></div><p class="note">点は実際に確認した価格です。確認していない期間の価格・セール継続期間は推定していません。記録開始以降の最安値であり、発売以来の最安値ではありません。'+(unknown?'会員条件不明の記録 '+unknown+'件は比較対象外です。':'')+'</p>';
+  const psel=target.querySelector('.history-platform'),msel=target.querySelector('.history-condition'),content=target.querySelector('.history-content');
+  function updateConditions(){
+    const p=psel.value,previous=msel.value;
+    const modes=[['general','一般価格',series(p,false).length],['member','会員限定価格',series(p,true).length]];
+    msel.innerHTML=modes.map(([v,label,n])=>'<option value="'+v+'" '+(!n?'disabled':'')+'>'+label+(n?'':'（記録なし）')+'</option>').join('');
+    msel.value=modes.some(([v,,n])=>v===previous&&n)?previous:modes.find(([, ,n])=>n)?.[0]||'general';
+    msel.disabled=!modes.some(([, ,n])=>n);draw();
+  }
+  function draw(){
+    const rows=series(psel.value,msel.value==='member'),summary=MevaPricing.historySummary(rows);
+    if(!summary){content.innerHTML='<p class="note">この機種・条件の記録はありません。</p>';return;}
+    const {first,latest,low,high,count}=summary;
+    const day=t=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric'}).format(t);
+    const width=340,height=184,left=60,right=16,top=17,bottom=34;
+    const span=latest.time-first.time,ceiling=Math.max(100,Math.ceil(high.price/100)*100);
+    const x=t=>span?left+(t-first.time)/span*(width-left-right):(left+width-right)/2;
+    const y=v=>height-bottom-v/ceiling*(height-top-bottom);
+    const tick=Array.from({length:5},(_,i)=>Math.round(ceiling*i/4));
+    const grid=tick.map(v=>'<line class="history-gridline" x1="'+left+'" x2="'+(width-right)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text x="'+(left-6)+'" y="'+(y(v)+3)+'" text-anchor="end">'+esc(money(v))+'</text>').join('');
+    const points=rows.map(r=>'<circle class="history-point" cx="'+x(r.time)+'" cy="'+y(r.price)+'" r="3.6"><title>'+esc(jpTime(r.checkedAt)+' '+money(r.price))+'</title></circle>').join('');
+    const labels=span?'<text x="'+left+'" y="'+(height-12)+'" text-anchor="start">'+esc(day(first.time))+'</text><text x="'+(width-right)+'" y="'+(height-12)+'" text-anchor="end">'+esc(day(latest.time))+'</text>':'<text x="'+x(first.time)+'" y="'+(height-12)+'" text-anchor="middle">'+esc(day(first.time))+'</text>';
+    const chart='<svg class="history-chart" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+esc(psel.value+'の確認価格の推移。'+count+'記録、掲載履歴最安'+money(low.price)+'、最終記録'+money(latest.price))+'">'+grid+points+labels+'</svg>';
+    const stats='<div class="history-stats"><div><small>掲載履歴最安</small><strong>'+money(low.price)+'</strong><small>'+esc(low.checkedAt.slice(0,10))+'</small></div><div><small>最終記録価格</small><strong>'+money(latest.price)+'</strong><small>'+esc(latest.checkedAt.slice(0,10))+'</small></div><div><small>記録数</small><strong>'+count+'件</strong><small>開始 '+esc(first.checkedAt.slice(0,10))+'</small></div></div>';
+    const records='<details class="history-records"><summary>価格記録を確認（'+count+'件）</summary><div class="history-record-scroll"><table><thead><tr><th>確認日時</th><th>価格</th><th>割引率</th></tr></thead><tbody>'+[...rows].reverse().map(r=>'<tr><td>'+esc(jpTime(r.checkedAt))+'</td><td>'+money(r.price)+'</td><td>'+(Number.isInteger(r.discount)?esc(r.discount)+'%':'—')+'</td></tr>').join('')+'</tbody></table></div></details>';
+    content.innerHTML=stats+(count===1?'<p class="note">現在は1件のみです。今後の記録で推移を比較できます。</p>':'')+chart+records;
+  }
+  psel.onchange=updateConditions;msel.onchange=draw;updateConditions();
+}
+
 function gameProfile(g){
   const editions=gameProfiles[g.id]?.editions||[];
   if(!editions.length)return '';
@@ -442,7 +482,7 @@ function gameProfile(g){
   }).join('')+'<p class="note">発売日・販売元などは記載機種のストア情報です。未掲載機種の情報は未確認です。</p></section>';
 }
 
-function gameDetail(g,history){return '<article class="detail game-detail"><div class="detail-hero">'+thumb(g)+'<div class="detail-intro"><h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<div class="detail-personal">'+favoriteButton(g)+'<span>お気に入り</span></div>'+'<p class="detail-description">'+esc(g.description)+'</p></div></div>'+ownedControls(g)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p>'+gameProfile(g)+'<h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="./articles/'+encodeURIComponent(p.id)+'/">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function gameDetail(g,history){return '<article class="detail game-detail"><div class="detail-hero">'+thumb(g)+'<div class="detail-intro"><h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<div class="detail-personal">'+favoriteButton(g)+'<span>お気に入り</span></div>'+'<p class="detail-description">'+esc(g.description)+'</p></div></div>'+ownedControls(g)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><section class="price-history-section"><h2>価格履歴</h2><div class="price-history-panel" aria-live="polite"><p class="note">価格履歴を読み込み中…</p></div></section>'+gameProfile(g)+'<h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="./articles/'+encodeURIComponent(p.id)+'/">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
 const gameDialog=document.querySelector('#game-dialog');
 const dialogBody=document.querySelector('#game-dialog-body');
@@ -456,9 +496,10 @@ function showGameDialog(g){
   dialogBody.scrollTop=0;
   const request=++dialogHistoryToken;
   loadPriceHistory(g.id).then(history=>{
-    if(!history||!gameDialog.open||dialogGame!==g.id||request!==dialogHistoryToken)return;
+    if(!gameDialog.open||dialogGame!==g.id||request!==dialogHistoryToken)return;
     const prices=dialogBody.querySelector('.detail-prices');
-    if(prices)prices.innerHTML=platforms.map(p=>detailOffer(g,p,history)).join('');
+    if(prices&&history)prices.innerHTML=platforms.map(p=>detailOffer(g,p,history)).join('');
+    renderHistoryChart(dialogBody.querySelector('.price-history-panel'),history);
   });
   gameDialog.querySelector('.dialog-close').focus({preventScroll:true});
 }

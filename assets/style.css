@@ -262,3 +262,25 @@ footer:before{content:"";display:block;height:8px;background:repeating-linear-gr
 .profile-facts dd{margin:0;overflow-wrap:anywhere}
 .profile-source{font-size:11px;color:var(--muted);margin:8px 0 0}
 @media(max-width:640px){.profile-facts{font-size:12px;grid-template-columns:minmax(94px,auto) minmax(0,1fr);gap:4px 6px}}
+
+/* v1.26: compact, observed-price history within the existing detail modal. */
+.price-history-section{margin:14px 0}
+.price-history-panel{border:1px solid var(--line);border-radius:8px;padding:9px;background:var(--paper);min-width:0}
+.history-toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.history-toolbar label{font-size:11px;color:var(--muted);font-weight:700;min-width:0}
+.history-toolbar select{font-size:13px;min-width:0;padding:5px}
+.history-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.history-stats>div{display:flex;flex-direction:column;min-width:0;padding:5px;background:var(--subtle);border-radius:5px}
+.history-stats small{font-size:10px;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+.history-stats strong{font-size:16px;line-height:1.5;font-variant-numeric:tabular-nums}
+.history-chart{display:block;width:100%;height:auto;max-height:240px;margin:6px auto;overflow:visible}
+.history-chart text{font-size:10px;fill:var(--muted)}
+.history-gridline{stroke:var(--line);stroke-width:1}
+.history-point{fill:var(--teal);stroke:var(--paper);stroke-width:1}
+.history-records{font-size:12px;margin:5px 0}
+.history-records summary{cursor:pointer;color:var(--teal);font-weight:700}
+.history-record-scroll{max-height:200px;overflow:auto}
+.history-records table{width:100%;border-collapse:collapse;font-size:11px}
+.history-records th,.history-records td{padding:4px;border-bottom:1px solid var(--line);text-align:left}
+.history-records td:nth-child(n+2){text-align:right;white-space:nowrap}
+@media(max-width:400px){.price-history-panel{padding:6px}.history-toolbar{gap:4px}.history-toolbar select{font-size:12px}.history-stats strong{font-size:13px}.history-stats small{font-size:9px}}
