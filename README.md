@@ -2,7 +2,7 @@
 
 メトロイドヴァニア専門のゲーム紹介・セール情報・価格比較サイト。
 
-## v1.20.0 の機能
+## v1.20.1 の機能
 - ブログ一覧（最大3列、641〜800pxは2列、640px以下は1列）・記事詳細・キーワード検索（英語タイトル対応）・タグ絞り込み・12件ずつ段階表示・RSS
 - コンテンツが少ないページではフッターを画面下端へ配置。長いページでは本文の後に続く通常のスクロール表示
 - ゲーム一覧・固定サイズ・4機種枠の横型カード（画面幅に応じた自動列数調整）
@@ -37,7 +37,7 @@ GitHub の Settings → Pages → Build and deployment → Source を **GitHub A
 2026-12-06朝の既存監視結果6作品を初回データとして収録。監視対象はSwitch・PS・Steam・Xboxで、2026-12-06にChatGPTの既存日次監視タスクを全割引率のサイト掲載・50%以上の新規/追加値下げのみ通知する設定へ更新。自動投稿・価格更新は監視タスク、RSS等の生成と公開はGitHub Actionsが担当する。確認できた範囲のみ掲載し、全セールの網羅は保証しない。ロゴは仮素材。画像未取得の作品は代替アイコンを表示。
 
 ## バージョン管理
-サイト本体のバージョンは `VERSION`（現在 1.20.0）で管理します。画面・機能・データ形式を変更した場合に更新し、`CHANGELOG.md` に日本語のリリースノートを追加します。破壊的変更はメジャー、新機能はマイナー、不具合修正はパッチ。バージョン変更時はフッター表示も更新します。
+サイト本体のバージョンは `VERSION`（現在 1.20.1）で管理します。画面・機能・データ形式を変更した場合に更新し、`CHANGELOG.md` に日本語のリリースノートを追加します。破壊的変更はメジャー、新機能はマイナー、不具合修正はパッチ。バージョン変更時はフッター表示も更新します。
 日次記事・作品情報・価格・RSSの内容更新だけでは VERSION を変更せず、リリースも作成しません。GitHub Actions は main への VERSION の変更（または手動実行）で検証し、該当タグの GitHub Release を作成します。既存リリースは上書きしません。
 タグはリポジトリのスナップショットのため、その時点のコンテンツも含まれますが、日次データはサイト本体のリリース対象外です。
 
@@ -83,3 +83,17 @@ Actionsの `Build and publish validated site` をmainで手動実行すると未
 - `prepareMonitorUpdate({games,monthPosts,history,date,observations})`。観測は `{gameId,offer,newGame?,newSale?,newSaleEvidence?}`。offerは既存形式、全必須項目を明示。未登録作品のみnewGame（id,title,tags,description,color,symbol,igdbQuery任意）。新規セールの明示指定は公式情報で別セールと確認でき、根拠を記載できる場合のみ。issuesは省略せず再調査し解消する。
 - 返却値はgames/monthPosts/gameChanges/articleChanged/published/notifications/issues。差分がなければコミットしない。最新mainのSHAを基に同じ関数で処理し、競合時は再取得して再計算する。検証・読み戻し・公開確認は維持。
 - `node scripts/test-monitor-update.cjs` で回帰テスト。公開・リリースワークフローで実行する。内部ツール追加のみのためサイト本体VERSIONは変更しない。
+
+## 日本語作品名の扱い
+日本向け公式ストア・国内発売元で確認できた日本語商品名を表示名titleに採用し、英題igdbQuery・作品ID・価格スナップショットは維持する。公式表記が英題のみの場合は無理に翻訳しない。記事の掲載作品リンクは現在の表示名を使用し、過去の記事本文・タイトル・価格データ自体は保存時のまま。今回の確認元：
+- シャンティと7人のセイレーン: https://store-jp.nintendo.com/item/software/D70010000031944
+- アフターイメージ (Afterimage): https://store-jp.nintendo.com/item/software/D70010000064529
+- インディヴィジブル 闇を祓う魂たち: https://store-jp.nintendo.com/item/software/D70010000027337
+- スチームワールドディグ: https://store-jp.nintendo.com/item/software/D70010000010986
+- スチームワールドディグ２: https://store-jp.nintendo.com/item/software/D70010000003455
+- Blasphemous（ブラスフェマス）: https://store-jp.nintendo.com/item/software/D70010000023532
+- Hollow Knight（ホロウナイト）: https://store-jp.nintendo.com/item/software/D70010000003209
+- Hollow Knight: Silksong（ホロウナイト: シルクソング）: https://store-jp.nintendo.com/search/?q=hollow
+- Bloodstained: Ritual of the Night（ブラッドステインド: リチュアル・オブ・ザ・ナイト）: https://gamesource-ent.jp/detail/109
+- アルワの覚醒: https://flyhighworks.heteml.net/games_b/works
+- アルワの遺産: https://flyhighworks.heteml.net/games_b/works

@@ -64,7 +64,7 @@
   },
   {
     "id": "blasphemous",
-    "title": "Blasphemous",
+    "title": "Blasphemous（ブラスフェマス）",
     "tags": [
       "探索重視",
       "高難度",
@@ -211,7 +211,7 @@
   },
   {
     "id": "hollow-knight",
-    "title": "Hollow Knight",
+    "title": "Hollow Knight（ホロウナイト）",
     "tags": [
       "探索重視",
       "高難度",
@@ -238,7 +238,7 @@
   },
   {
     "id": "hollow-knight-silksong",
-    "title": "Hollow Knight: Silksong",
+    "title": "Hollow Knight: Silksong（ホロウナイト: シルクソング）",
     "tags": [
       "探索重視",
       "高難度",
@@ -313,7 +313,7 @@
   },
   {
     "id": "bloodstained-ritual-of-the-night",
-    "title": "Bloodstained: Ritual of the Night",
+    "title": "Bloodstained: Ritual of the Night（ブラッドステインド: リチュアル・オブ・ザ・ナイト）",
     "tags": [
       "探索重視",
       "ダークファンタジー",
@@ -393,7 +393,7 @@
   },
   {
     "id": "afterimage",
-    "title": "Afterimage",
+    "title": "アフターイメージ (Afterimage)",
     "tags": [
       "探索重視",
       "ファンタジー",
@@ -941,7 +941,7 @@
   },
   {
     "id": "indivisible",
-    "title": "Indivisible",
+    "title": "インディヴィジブル 闇を祓う魂たち",
     "tags": [
       "探索重視",
       "RPG"
@@ -969,7 +969,7 @@
   },
   {
     "id": "shantae-and-the-seven-sirens",
-    "title": "Shantae and the Seven Sirens",
+    "title": "シャンティと7人のセイレーン",
     "tags": [
       "探索重視",
       "ファンタジー"
@@ -1263,7 +1263,7 @@
   },
   {
     "id": "alwas-legacy",
-    "title": "Alwa's Legacy",
+    "title": "アルワの遺産",
     "tags": [
       "探索重視",
       "ファンタジー"
@@ -1424,7 +1424,7 @@
   },
   {
     "id": "alwas-awakening",
-    "title": "Alwa's Awakening",
+    "title": "アルワの覚醒",
     "tags": [
       "探索重視",
       "ファンタジー"
@@ -2147,7 +2147,7 @@
   },
   {
     "id": "steamworld-dig-2",
-    "title": "SteamWorld Dig 2",
+    "title": "スチームワールドディグ２",
     "tags": [
       "探索重視",
       "アクション"
@@ -2173,7 +2173,7 @@
   },
   {
     "id": "steamworld-dig",
-    "title": "SteamWorld Dig",
+    "title": "スチームワールドディグ",
     "tags": [
       "探索重視",
       "アクション"

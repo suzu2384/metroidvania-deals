@@ -273,7 +273,7 @@ document.querySelector('#g-reset').onclick=()=>{Object.assign(gameState,{q:'',pl
 const map=()=>'<div class="map" aria-hidden="true">'+['001111011100','011111111110','111001100111','011111111110','001110011100'].join('').split('').map((s,i)=>'<i class="'+(s==='0'?'off':i===15||i===45?'special':'')+'"></i>').join('')+'</div>';
 const searchMonths=new Map(),badgeMonths=new Map();
 let blogLimit=12,blogScroll=0;
-const articleAliases=p=>p.games.map(id=>games.find(g=>g.id===id)?.igdbQuery||'');
+const articleAliases=p=>p.games.flatMap(id=>{const g=games.find(g=>g.id===id);return g?[g.title,g.igdbQuery]:[];});
 let searchToken=0;
 function loadSearchMonth(month){
   if(!/^\d{4}-\d{2}$/.test(month))return Promise.reject(new Error('Invalid search month'));
@@ -371,7 +371,7 @@ function bindArticleFilter(p,badges){
   platform.onchange=render;badge.onchange=render;
   document.querySelector('#a-reset').onclick=()=>{platform.value='all';badge.value='all';render();};
 }
-function saleEntries(p,badges={}){return '<div class="sale-entries">'+p.entries.map(e=>'<section class="sale-entry"><div class="sale-entry-title">'+thumb(games.find(g=>g.id===e.gameId)||{})+'<h3><a href="#game/'+encodeURIComponent(e.gameId)+'">'+esc(e.title)+'</a></h3></div><p>'+esc(e.description)+'</p>'+e.offers.map(o=>'<div class="sale-entry-offer"><div class="sale-platform"><strong>'+esc(o.platform)+'</strong>'+offerBadge(badges[e.gameId]?.[o.platform],o.platform)+'</div><div>'+price(o,true)+'</div></div>').join('')+'</section>').join('')+'</div>';}
+function saleEntries(p,badges={}){return '<div class="sale-entries">'+p.entries.map(e=>'<section class="sale-entry"><div class="sale-entry-title">'+thumb(games.find(g=>g.id===e.gameId)||{})+'<h3><a href="#game/'+encodeURIComponent(e.gameId)+'">'+esc(games.find(g=>g.id===e.gameId)?.title||e.title)+'</a></h3></div><p>'+esc(e.description)+'</p>'+e.offers.map(o=>'<div class="sale-entry-offer"><div class="sale-platform"><strong>'+esc(o.platform)+'</strong>'+offerBadge(badges[e.gameId]?.[o.platform],o.platform)+'</div><div>'+price(o,true)+'</div></div>').join('')+'</section>').join('')+'</div>';}
 async function renderPost(id,token){
   const item=posts.find(p=>p.id===id);
   if(!item)return missing('blog');
@@ -435,7 +435,7 @@ function detailOffer(g,p,history){
   const link=storeLink(o).replace('class="store-link"','class="store-link detail-store" aria-label="'+esc(p)+'の公式ストアを開く"').replace('公式ストア ↗','ストア ↗');
   return '<div class="detail-offer"><strong class="detail-platform">'+esc(p)+'</strong><div class="detail-amount">'+value+state+member+'</div><span class="detail-meta" title="'+esc(metaTitle)+'">'+esc(meta)+'</span>'+link+'<div class="detail-observation">'+freshness(g.offers.find(x=>x.platform===p))+historyInfo(o,history?.[p])+'</div></div>';
 }
-function gameDetail(g,history){return '<article class="detail">'+thumb(g)+'<h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<div class="detail-personal">'+favoriteButton(g)+'<span>お気に入り</span></div>'+ownedControls(g)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<p>'+esc(g.description)+'</p><h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
+function gameDetail(g,history){return '<article class="detail game-detail"><div class="detail-hero">'+thumb(g)+'<div class="detail-intro"><h1 id="game-dialog-title">'+esc(g.title)+'</h1>'+tags(g.tags)+'<div class="detail-personal">'+favoriteButton(g)+'<span>お気に入り</span></div>'+'<p class="detail-description">'+esc(g.description)+'</p></div></div>'+ownedControls(g)+shareBar(g.title,'#game/'+encodeURIComponent(g.id))+'<h2>機種別価格</h2><div class="detail-prices">'+platforms.map(p=>detailOffer(g,p,history)).join('')+'</div><p class="note">※終了後は登録済み通常価格を表示する場合があります。購入前に公式ストアをご確認ください。</p><h2>関連する記事</h2>'+(posts.filter(p=>p.games.includes(g.id)).map(p=>'<p><a href="#post/'+encodeURIComponent(p.id)+'">'+esc(p.title)+'</a></p>').join('')||'<p class="muted">関連記事はまだありません。</p>')+'</article>';}
 function missing(back){app.innerHTML='<div class="empty">ページが見つかりません。<p><a href="#'+back+'">一覧へ戻る</a></p></div>';}
 const gameDialog=document.querySelector('#game-dialog');
 const dialogBody=document.querySelector('#game-dialog-body');
