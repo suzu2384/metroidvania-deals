@@ -38,7 +38,7 @@ async function main(){
   const filterCheck=await evaluate(`(()=>{const p=MevaPricing.aggregate([{platform:'Steam',price:100,regular:200,discount:50,memberOnly:false,saleEnd:null}]);return p.price===100&&p.discount===50&&p.cheapestPlatforms.has('Steam');})()`);
   assert.equal(filterCheck,true,'pricing module must load before app');
   await evaluate('location.hash="#games?tags="+encodeURIComponent("アクション")');
-  await waitFor('document.querySelector("input[name=\\'g-tags\\'][value=\\'アクション\\']")?.checked===true');
+  await waitFor(`Array.from(document.querySelectorAll('input[name="g-tags"]')).some(e=>e.value==='アクション'&&e.checked)`);
   assert.ok(await evaluate('document.querySelectorAll(".game-card").length>0'),'legacy tag URL must remain usable');
   await evaluate('location.hash="#games"');
   await waitFor('document.querySelectorAll(".game-card").length>10');
