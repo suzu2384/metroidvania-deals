@@ -370,5 +370,22 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-13-sales": {
+    "beaked-buccaneer": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "fearmonium": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "magical-delicacy": {
+      "Switch": {
+        "type": "platform"
+      }
+    }
   }
 }

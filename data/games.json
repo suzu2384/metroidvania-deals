@@ -2600,7 +2600,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Beaked Buccaneer"
+    "igdbQuery": "Beaked Buccaneer",
+    "igdbId": 302070,
+    "igdbImageId": "co89fb"
   },
   {
     "id": "fearmonium",
@@ -2623,6 +2625,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Fearmonium"
+    "igdbQuery": "Fearmonium",
+    "igdbId": 118100,
+    "igdbImageId": "coacfi"
   }
 ]
