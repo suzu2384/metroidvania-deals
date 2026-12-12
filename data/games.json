@@ -1751,6 +1751,16 @@
         "url": "https://store.playstation.com/ja-jp/product/UP5223-PPSA25764_00-MAGIDELIFULL0PS5",
         "checkedAt": "2026-12-09T07:24:14+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1680,
+        "discount": 40,
+        "regular": 2800,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000087615",
+        "checkedAt": "2026-12-13T06:56:29.000+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Magical Delicacy",
@@ -2568,5 +2578,51 @@
     "igdbQuery": "forma.8",
     "igdbId": 27277,
     "igdbImageId": "co1wly"
+  },
+  {
+    "id": "beaked-buccaneer",
+    "title": "Beaked Buccaneer",
+    "tags": [
+      "ドット絵"
+    ],
+    "description": "海賊を目指すオウムが4つの世界を探索。装備を集めて強化し、分岐した道や宝箱を探す小規模なメトロイドヴァニア。日本語非対応。",
+    "color": "#4e9c9b",
+    "symbol": "鳥",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 340,
+        "discount": 50,
+        "regular": 680,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000106602",
+        "checkedAt": "2026-12-13T06:56:29.000+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Beaked Buccaneer"
+  },
+  {
+    "id": "fearmonium",
+    "title": "Fearmonium",
+    "tags": [
+      "ホラー"
+    ],
+    "description": "少年の心に芽生えた恐怖症となり、悪夢のような精神世界を探索。独特の能力を使って進む、手描きアートのメトロイドヴァニア。",
+    "color": "#996589",
+    "symbol": "夢",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 800,
+        "discount": 60,
+        "regular": 2000,
+        "saleEnd": "2026-12-22T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000071937",
+        "checkedAt": "2026-12-13T06:56:29.000+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Fearmonium"
   }
 ]
