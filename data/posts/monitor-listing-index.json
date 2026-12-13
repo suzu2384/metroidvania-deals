@@ -325,6 +325,20 @@
       }
     },
     {
+      "gameId": "fountains",
+      "date": "2026-12-14",
+      "offer": {
+        "platform": "Switch",
+        "price": 1920,
+        "discount": 20,
+        "regular": 2400,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70070000040026",
+        "checkedAt": "2026-12-14T06:56:43.000+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "gestalt-steam-and-cinder",
       "date": "2026-12-08",
       "offer": {
@@ -648,6 +662,20 @@
       }
     },
     {
+      "gameId": "momodora-moonlit-farewell",
+      "date": "2026-12-14",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1176,
+        "discount": 30,
+        "regular": 1680,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/momodora/9ntn26mgx0mk",
+        "checkedAt": "2026-12-14T06:56:43.000+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "momodora-reverie-under-the-moonlight",
       "date": "2026-12-07",
       "offer": {
@@ -924,6 +952,20 @@
         "saleEnd": "2026-12-17T18:59:59+09:00",
         "url": "https://www.xbox.com/ja-JP/games/store/the-knight-witch/9N4TDTC6K4QG",
         "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "touhou-luna-nights",
+      "date": "2026-12-14",
+      "offer": {
+        "platform": "Steam",
+        "price": 920,
+        "discount": 50,
+        "regular": 1840,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/851100/Touhou_Luna_Nights/?cc=jp&l=japanese",
+        "checkedAt": "2026-12-14T06:56:43.000+09:00",
         "memberOnly": false
       }
     },

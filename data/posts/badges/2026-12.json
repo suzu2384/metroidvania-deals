@@ -387,5 +387,22 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-14-sales": {
+    "fountains": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "momodora-moonlit-farewell": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "touhou-luna-nights": {
+      "Steam": {
+        "type": "platform"
+      }
+    }
   }
 }

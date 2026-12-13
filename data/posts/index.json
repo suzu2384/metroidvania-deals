@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-14-sales",
+    "date": "2026-12-14",
+    "title": "【12月14日】メトロイドヴァニアの新着セール3作品・最大50%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 1作品、Steam 1作品、Xbox 1作品。最大50%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "fountains",
+      "momodora-moonlit-farewell",
+      "touhou-luna-nights"
+    ],
+    "checkedAt": "2026-12-14T06:56:43.000+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "touhou-luna-nights",
+      "momodora-moonlit-farewell",
+      "fountains"
+    ]
+  },
+  {
     "id": "2026-12-13-sales",
     "date": "2026-12-13",
     "title": "【12月13日】メトロイドヴァニアの新着セール3作品・最大60%OFF",

@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "touhou-luna-nights",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-14T06:56:43+09:00",
+        "price": 920,
+        "discount": 50,
+        "regular": 1840,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-11T06:55:15+09:00",
