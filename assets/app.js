@@ -345,7 +345,7 @@ async function blogRows(restore=false){
   if(more)more.onclick=()=>{blogLimit+=12;blogRows();};
   if(restore)requestAnimationFrame(()=>{if(current())window.scrollTo(0,blogScroll);});
 }
-function renderBlog(restore=false){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+copyListButton('blog')+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div><div class="blog-rss">'+document.querySelector('footer .footer-feeds').outerHTML+'</div>';
+function renderBlog(restore=false){app.innerHTML='<div class="section-head compact-head"><h1>ブログ・新着記事</h1><span id="post-count" class="muted" role="status"></span></div><form class="filters compact-filters" id="blog-filters"><div class="filter-top">'+input('b-q',blogState.q,'タイトル・本文で検索')+filterToggle('b',blogFiltersOpen)+copyListButton('blog')+'</div><div class="filter-options" id="b-options"'+(blogFiltersOpen?'':' hidden')+'>'+select('b-tag','タグ',[['','すべて'],...unique(posts.flatMap(p=>p.tags)).map(s=>[s,s])],blogState.tag)+'<button type="button" class="reset" id="b-reset">リセット</button></div></form><div id="post-results"></div>';
 bindFilterToggle('b');document.querySelector('#blog-filters').addEventListener('submit',e=>e.preventDefault());document.querySelector('#b-q').oninput=e=>{blogState.q=e.target.value;blogLimit=12;blogScroll=0;blogRows();};document.querySelector('#b-tag').onchange=e=>{blogState.tag=e.target.value;blogLimit=12;blogScroll=0;blogRows();};document.querySelector('#b-reset').onclick=()=>{Object.assign(blogState,{q:'',tag:''});blogLimit=12;blogScroll=0;renderBlog();};blogRows(restore);}
 function shareBar(title,hash){
   const path=hash.startsWith('#game/')?'./games/'+hash.slice(6)+'/':hash.startsWith('#post/')?'./articles/'+hash.slice(6)+'/':hash;
@@ -578,17 +578,17 @@ function renderLegacySettings(){
   const move=document.querySelector('#legacy-candidates');if(move)move.onclick=()=>{
     if(!window.confirm('以前の購入候補を作品単位のお気に入りに追加しますか？ 元の購入候補データは保持されます。'))return;
     for(const id of candidates)personal.favorites.add(id);
-    saveLibraryOrWarn();loadRecordIndex();move.textContent='お気に入りに追加済み';
+    saveLibraryOrWarn();if(document.querySelector('#game-results'))gameRows();loadRecordIndex();move.textContent='お気に入りに追加済み';
   };
 }
-function renderSettings(){
-  app.innerHTML='<div class="settings-page"><div class="section-head compact-head"><h1>設定</h1><a href="#games">ゲーム一覧へ →</a></div><section class="my-section"><h2>バックアップ・復元</h2><p class="muted">お気に入り・購入済み情報と、以前の購入候補・検索条件をJSONファイルで保存します。データは端末内に保存され、ログイン・自動同期はありません。</p><div class="my-backup"><button type="button" class="secondary" id="my-export">エクスポート</button><label for="my-import-mode">復元方法</label><select id="my-import-mode"><option value="merge">既存データに統合</option><option value="replace">既存データを上書き</option></select><label for="my-import">JSONファイルを選択</label><input type="file" id="my-import" accept=".json,application/json"><button type="button" class="secondary" id="my-import-apply">内容を確認して復元</button><p id="my-backup-status" role="status" class="muted"></p></div></section><section class="my-section" id="legacy-settings" hidden></section></div>';
-  document.querySelector('#my-export').onclick=()=>{
+const footerBackupMarkup='<section class="my-section"><h2>バックアップ・復元</h2><p class="muted">お気に入り・購入済み情報と、以前の購入候補・検索条件をJSONファイルで保存します。データは端末内に保存され、ログイン・自動同期はありません。</p><div class="my-backup"><button type="button" class="secondary" id="my-export">エクスポート</button><label for="my-import-mode">復元方法</label><select id="my-import-mode"><option value="merge">既存データに統合</option><option value="replace">既存データを上書き</option></select><label for="my-import">JSONファイルを選択</label><input type="file" id="my-import" accept=".json,application/json"><button type="button" class="secondary" id="my-import-apply">内容を確認して復元</button><p id="my-backup-status" role="status" class="muted"></p></div></section><section class="my-section" id="legacy-settings" hidden></section>';
+function bindFooterBackup(root){
+  root.querySelector('#my-export').onclick=()=>{
     if(!window.confirm('この端末のライブラリ情報をJSONファイルに保存しますか？'))return;
     const blob=new Blob([JSON.stringify(MevaLibrary.serialize(personal),null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='meva-library-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
   };
-  document.querySelector('#my-import-apply').onclick=async()=>{
-    const file=document.querySelector('#my-import').files?.[0],status=document.querySelector('#my-backup-status'),replace=document.querySelector('#my-import-mode').value==='replace';
+  root.querySelector('#my-import-apply').onclick=async()=>{
+    const file=root.querySelector('#my-import').files?.[0],status=root.querySelector('#my-backup-status'),replace=root.querySelector('#my-import-mode').value==='replace';
     if(!file){status.textContent='ファイルを選択してください。';return;}
     try{
       if(file.size>2000000)throw Error('ファイルが大きすぎます。');
@@ -596,12 +596,22 @@ function renderSettings(){
       const preview='お気に入り '+incoming.favorites.size+'件／購入済み '+incoming.owned.size+'機種／購入候補 '+incoming.candidates.size+'機種／検索条件 '+incoming.queries.length+'件';
       if(!window.confirm(preview+'\n'+(replace?'現在のデータをすべて上書きします。':'現在のデータに統合します。')+'復元しますか？'))return;
       const merged=MevaLibrary.combine(personal,incoming,replace);
-      Object.assign(personal,merged);const saved=savePersonal();renderLegacySettings();loadRecordIndex();status.textContent=saved?'復元しました。':'復元しましたが端末に保存できませんでした。';
-      document.querySelector('#my-import').value='';
+      Object.assign(personal,merged);const saved=savePersonal();renderLegacySettings();if(document.querySelector('#game-results'))gameRows();loadRecordIndex();status.textContent=saved?'復元しました。':'復元しましたが端末に保存できませんでした。';
+      root.querySelector('#my-import').value='';
     }catch(e){status.textContent='復元できません：'+e.message;}
   };
 
   renderLegacySettings();
+}
+function syncFooterBackup(open=false){
+  const host=document.querySelector('#site-footer-backup');
+  if(!host)return;
+  host.hidden=false;
+  if(!host.querySelector('#my-export')){
+    host.innerHTML='<summary>データのバックアップ・復元</summary><div class="site-backup-body">'+footerBackupMarkup+'</div>';
+    bindFooterBackup(host);
+  }
+  if(open){host.open=true;requestAnimationFrame(()=>host.scrollIntoView({block:'nearest'}));}
 }
 
 function baseRoute(hash){
@@ -612,23 +622,28 @@ function baseRoute(hash){
   try{id=decodeURIComponent(id||'');}catch{id='';}
   if(page==='game')return {hash:'#games',page:'games',id:'',query:''};
   if(page==='post')return {hash:raw,page,id,query:''};
-  if(page==='home')page='games';if(page==='my')page='settings';
-  if(!['games','blog','settings'].includes(page))page='games';
+  if(['home','my','settings'].includes(page))page='games';
+  if(!['games','blog'].includes(page))page='games';
   return {hash:'#'+page+(query?'?'+query:''),page,id:'',query};
 }
 function renderBase(base){
+  document.documentElement.dataset.sitePage=base.page==='post'?'article':base.page;
   if(renderedBase===base.hash)return;
   if(renderedBase?.split('?')[0]==='#blog')blogScroll=window.scrollY;
   hideGameDialog();
   if(base.page==='games'||base.page==='blog')restoreListState(base.page,base.query);
   document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===(base.page==='post'?'blog':base.page);a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   renderedBase=base.hash;const token=++baseRenderToken;
-  if(base.page==='games')renderGames();else if(base.page==='settings')renderSettings();else if(base.page==='post')renderPost(base.id,token);else renderBlog(true);
+  if(base.page==='games')renderGames();else if(base.page==='post')renderPost(base.id,token);else renderBlog(true);
   window.scrollTo(0,0);
 }
 function route(){
   const hash=location.hash;
   const [page,rawId]=hash.slice(1).split('?')[0].split('/');
+  if(page==='settings'||page==='my'){
+    history.replaceState(null,'','#games');renderBase(baseRoute('#games'));syncFooterBackup(true);return;
+  }
+  syncFooterBackup();
   if(page==='game'){
     let id;try{id=decodeURIComponent(rawId||'');}catch{id='';}
     const g=games.find(x=>x.id===id);
@@ -646,22 +661,4 @@ function initialSkeleton(){
   app.innerHTML='<p class="sr-only" role="status">読み込み中…</p><div class="skeleton-heading" aria-hidden="true"></div><div class="skeleton-search" aria-hidden="true"></div><div class="'+(isGame?'game-grid':'posts')+'" aria-hidden="true">'+cards+'</div>';
 }
 async function init(){initialSkeleton();try{const results=await Promise.all([fetchJson('./data/games.json'),fetchJson('./data/posts/index.json'),fetchJson('./data/taxonomy.json').catch(e=>{console.warn('Tag dictionary unavailable',e);return null;}),fetchJson('./data/game-profiles.json').catch(e=>{console.warn('Game profiles unavailable',e);return {games:{}};})]);[games,posts,taxonomy]=results;gameProfiles=results[3]?.schemaVersion===1?results[3].games||{}:{};buildFirstSeen();loadRecordIndex();window.addEventListener('hashchange',route);route();}catch(e){app.innerHTML='<div class="empty">データの読み込みに失敗しました。HTTPサーバー経由で開いてから再読み込みしてください。</div>';console.error(e);}}
-function initTheme(){
-  const select=document.querySelector('#theme-select');
-  if(!select)return;
-  const root=document.documentElement,query=matchMedia('(prefers-color-scheme: dark)');
-  const apply=()=>{
-    const mode=select.value;
-    if(mode==='auto')delete root.dataset.theme;else root.dataset.theme=mode;
-    const dark=mode==='dark'||(mode==='auto'&&query.matches);
-    document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{
-      if(mode==='auto'){m.content=m.media.includes('dark')?'#0e1a19':'#087f78';}
-      else m.content=dark?'#0e1a19':'#087f78';
-    });
-  };
-  select.value=root.dataset.theme==='dark'||root.dataset.theme==='light'?root.dataset.theme:'auto';
-  select.addEventListener('change',()=>{try{localStorage.setItem('meva-theme',select.value);}catch(e){}apply();});
-  query.addEventListener?.('change',apply);apply();
-}
-initTheme();
 init();

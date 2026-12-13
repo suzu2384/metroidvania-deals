@@ -1,0 +1,169 @@
+/* J-2 magazine theme, approved preview 296740d2. */
+:root[data-site-design=magazine]{color-scheme:light;--ink:#182132;--muted:#505967;--bg:#fff;--paper:#fff;--light:#f4f5f7;--subtle:#fff;--line:#a5afbd;--control-line:#8995a5;--teal:#174d85;--on-accent:#fff;--warm:#fff1c4;--shadow:none;--image-bg:#f3f4f6;--hover-bg:#edf1f6;--tag-fg:#26374d;--tag-bg:#f2f3f5;--cover-start:#fff;--cover-end:#fff;--cover-fg:#152c4e;--heat-10-fg:#08725c;--heat-10-bg:#dff3e9;--heat-50-fg:#0a6e4f;--heat-50-bg:#d3efe0;--heat-75-fg:#855000;--heat-75-bg:#ffedd0;--heat-90-fg:#b3371f;--heat-90-bg:#ffe3d9;--urgent:#a94721;--badge-platform-bg:#e9effb;--badge-platform-fg:#315e95;--badge-drop-bg:#fff0d6;--badge-drop-fg:#805000;--print:#142d52;--spot:#d43e43;--rule:#a8b3c1}
+:root[data-site-design=magazine] body{background:#fff;position:relative;isolation:isolate}
+:root[data-site-design=magazine] .theme-control{display:none}
+:root[data-site-design=magazine] .site-header{background:#fff;border-bottom:3px solid var(--print);box-shadow:none}
+:root[data-site-design=magazine] .header-inner{min-height:84px;gap:12px}
+:root[data-site-design=magazine] .brand{min-width:0;max-width:100%;padding:3px 0;background:transparent}
+:root[data-site-design=magazine] .brand>span{display:none}
+:root[data-site-design=magazine] .site-approved-logo{display:block;width:244px;max-width:100%;height:auto;aspect-ratio:1016/320}
+:root[data-site-design=magazine] .header-inner nav{gap:0;border:0;border-bottom:2px solid var(--print);border-radius:0}
+:root[data-site-design=magazine] .header-inner nav a{border-radius:0;color:var(--print);font-weight:850;padding:8px 15px}
+:root[data-site-design=magazine] .header-inner nav a.active{color:#fff;background:var(--print);box-shadow:inset 0 -3px var(--spot)}
+:root[data-site-design=magazine] .section-head{margin:10px 0 8px;border:0;border-bottom:3px solid var(--print);padding:2px 0 3px;gap:6px}
+:root[data-site-design=magazine] .section-head h1{font-weight:900;color:var(--print);min-width:0}
+:root[data-site-design=magazine] .section-head .muted{color:var(--muted)}
+:root[data-site-design=magazine] .filters input,:root[data-site-design=magazine] .filter-toggle,:root[data-site-design=magazine] .list-copy,:root[data-site-design=magazine] .sort-controls select,:root[data-site-design=magazine] .primary,:root[data-site-design=magazine] .secondary{border-radius:2px;box-shadow:none}
+:root[data-site-design=magazine] .game-grid{gap:7px}
+:root[data-site-design=magazine] .game-card,:root[data-site-design=magazine] .post-card{border:1px solid var(--rule);border-radius:0;box-shadow:none}
+:root[data-site-design=magazine] .game-card:hover,:root[data-site-design=magazine] .post-card:hover{box-shadow:none;border-color:var(--print)}
+:root[data-site-design=magazine] .game-card .card-body{background:#fff}
+:root[data-site-design=magazine] .game-card h3{font-weight:850;letter-spacing:0}
+:root[data-site-design=magazine] .card-offer{border-top:1px solid #cbd0d8}
+:root[data-site-design=magazine] .card-lowest{background:#fff2c5}
+:root[data-site-design=magazine] .card-filtered-out{background:#fff}
+:root[data-site-design=magazine] .card-platform{font-weight:750}
+:root[data-site-design=magazine] .card-price.unknown,:root[data-site-design=magazine] .detail-offer .unknown{color:#555f6e}
+:root[data-site-design=magazine] .post-card{border-color:var(--rule)}
+:root[data-site-design=magazine] .post-cover{background:var(--print);color:#fff;border-bottom:3px solid var(--spot)}
+:root[data-site-design=magazine] .post-cover-label{color:#fff;font-weight:850;letter-spacing:.04em}
+:root[data-site-design=magazine] .post-body{background:#fff;padding:10px 12px}
+:root[data-site-design=magazine] .post-body time{display:block;color:var(--print);font-weight:800;font-size:11px;letter-spacing:.08em;margin-bottom:4px}
+:root[data-site-design=magazine] .post-body h3{font-weight:900;color:var(--print);font-size:17px;line-height:1.4;min-height:0;-webkit-line-clamp:3;border-bottom:1px solid var(--rule);padding-bottom:5px}
+:root[data-site-design=magazine] .post-body p{color:#505967;min-height:0;-webkit-line-clamp:3}
+:root[data-site-design=magazine][data-site-page=blog] .section-head{background:var(--print);color:#fff;padding:5px 9px;border-bottom:3px solid var(--spot)}
+:root[data-site-design=magazine][data-site-page=blog] .section-head h1{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;color:#fff;font-size:13px}
+:root[data-site-design=magazine][data-site-page=blog] .section-head h1::before{content:"MEVA JOURNAL";color:#fff;font-size:clamp(21px,3vw,32px);font-weight:950;letter-spacing:-.025em;line-height:1.1}
+:root[data-site-design=magazine][data-site-page=blog] .section-head .muted{color:#fff}
+:root[data-site-design=magazine][data-site-page=article] article.detail>time{display:block;color:var(--print);font-weight:850;border-top:3px solid var(--print);border-bottom:1px solid var(--rule);padding:4px 0;letter-spacing:.07em}
+:root[data-site-design=magazine][data-site-page=article] article.detail>time::before{content:"MEVA JOURNAL / ";font-weight:950}
+:root[data-site-design=magazine][data-site-page=article] article.detail>h1{border-bottom:3px solid var(--spot);padding-bottom:8px;font-weight:900;color:var(--print)}
+:root[data-site-design=magazine] .game-detail h2,:root[data-site-design=magazine][data-site-page=game] .seo-page .detail h2{border-top:2px solid var(--print);border-bottom:1px solid var(--rule);background:#fff;padding:3px 5px;font-weight:850}
+:root[data-site-design=magazine] .game-detail h2::after,:root[data-site-design=magazine][data-site-page=game] .seo-page .detail h2::after{display:none}
+:root[data-site-design=magazine] .detail,:root[data-site-design=magazine] .detail-prices,:root[data-site-design=magazine] .profile-edition{border-radius:0;box-shadow:none}
+:root[data-site-design=magazine] footer{background:#fff;border-top:3px solid var(--print)}
+@media(min-width:801px){
+:root[data-site-design=magazine] .posts>.post-card:first-child{grid-column:span 2;display:grid;grid-template-columns:minmax(155px,30%) minmax(0,1fr)}
+:root[data-site-design=magazine] .posts>.post-card:first-child .post-cover{height:100%;min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:10px;gap:8px;border-bottom:0;border-right:3px solid var(--spot)}
+:root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-art{height:84px;justify-content:center;gap:3px}
+:root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-art .thumb{width:min(31%,60px);height:84px}
+:root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-label{flex:0;text-align:center;font-size:12px}
+:root[data-site-design=magazine] .posts>.post-card:first-child h3{font-size:24px}
+}
+@media(max-width:640px){
+:root[data-site-design=magazine] .header-inner{min-height:0;padding:5px 12px 0;gap:3px 6px;grid-template-columns:minmax(0,1fr)}
+:root[data-site-design=magazine] .site-approved-logo{width:188px}
+:root[data-site-design=magazine] .header-inner nav a{padding:4px 9px}
+:root[data-site-design=magazine] .section-head{margin:8px 0 6px}
+:root[data-site-design=magazine] .section-head h1{font-size:18px}
+:root[data-site-design=magazine] .filter-top input[type=search]{font-size:13px;padding:5px 7px}
+:root[data-site-design=magazine] .post-body h3{font-size:16px}
+}
+:root[data-site-design=magazine]{--print:#214b91;--spot:#e5b72e;--rule:#a1afc4}
+:root[data-site-design=magazine] .site-header{border-bottom:3px solid var(--spot)}
+:root[data-site-design=magazine] .header-inner nav a.active{background:#f0c84b;color:#172d51;box-shadow:none}
+:root[data-site-design=magazine] .section-head h1{border-left:7px solid var(--spot);padding-left:7px}
+:root[data-site-design=magazine] .game-card{border-top:3px solid var(--print)}
+:root[data-site-design=magazine] .card-platform{background:#e9edf4;text-align:center;padding:1px 0;color:#29476b;font-size:10px}
+:root[data-site-design=magazine] .card-offer[data-platform=Switch]:not(.card-filtered-out) .card-platform{background:#be343d;color:#fff}
+:root[data-site-design=magazine] .card-offer[data-platform=PS]:not(.card-filtered-out) .card-platform{background:#30549e;color:#fff}
+:root[data-site-design=magazine] .card-offer[data-platform=Steam]:not(.card-filtered-out) .card-platform{background:#39475c;color:#fff}
+:root[data-site-design=magazine] .card-offer[data-platform=Xbox]:not(.card-filtered-out) .card-platform{background:#38743f;color:#fff}
+:root[data-site-design=magazine] .card-offer.card-filtered-out .card-platform{background:#fff;color:var(--muted)}
+:root[data-site-design=magazine] .post-body time{background:#f0c84b;color:#172d51;width:fit-content;padding:2px 5px}
+:root[data-site-design=magazine] body::before{content:"";position:fixed;right:0;bottom:0;z-index:-1;pointer-events:none;width:clamp(380px,52vw,940px);aspect-ratio:8/5;background:#90aed0;mask:none;opacity:.21}
+@media(max-width:640px){
+:root[data-site-design=magazine] body::before{width:92vw;opacity:.12}
+}
+:root[data-site-design=magazine]{--round:8px;--small-round:4px}
+:root[data-site-design=magazine] .game-card,:root[data-site-design=magazine] .post-card,:root[data-site-design=magazine] .detail,:root[data-site-design=magazine] .detail-prices,:root[data-site-design=magazine] .profile-edition{border-radius:var(--round)}
+:root[data-site-design=magazine] .card-platform,:root[data-site-design=magazine] .post-body time,:root[data-site-design=magazine] .filter-toggle,:root[data-site-design=magazine] .list-copy,:root[data-site-design=magazine] .sort-controls select,:root[data-site-design=magazine] .primary,:root[data-site-design=magazine] .secondary,:root[data-site-design=magazine] .filters input,:root[data-site-design=magazine] .favorite-toggle{border-radius:var(--small-round)}
+:root[data-site-design=magazine] .header-inner nav a{border-radius:var(--round) var(--round) 0 0}
+:root[data-site-design=magazine] .section-head h1{border-radius:var(--small-round) 0 0 var(--small-round)}
+:root[data-site-design=magazine][data-site-page=blog] .section-head{border-radius:var(--round) var(--round) 0 0}
+:root[data-site-design=magazine] .game-detail h2,:root[data-site-design=magazine][data-site-page=game] .seo-page .detail h2{border-radius:var(--small-round) var(--small-round) 0 0}
+:root[data-site-design=magazine] .header-inner{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:flex-start;justify-content:space-between;min-height:0;padding-top:6px;padding-bottom:3px;gap:8px}
+:root[data-site-design=magazine] .header-inner .brand{order:2;flex:0 1 244px;min-width:0;margin-left:auto;padding:0;justify-content:flex-end}
+:root[data-site-design=magazine] .header-actions{display:contents}
+:root[data-site-design=magazine] .header-inner nav{order:1;flex:0 0 auto;width:auto;align-self:flex-start;margin:0;gap:2px}
+:root[data-site-design=magazine] .header-inner nav a{padding:6px 12px}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head{background:var(--print);color:#fff;border:0;border-bottom:3px solid var(--spot);border-radius:var(--round) var(--round) 0 0;padding:5px 9px;align-items:center;gap:4px 10px}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;border:0;border-radius:0;padding:0;color:#fff;font-size:13px;line-height:1.25;font-weight:900}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1::before{color:#fff;font-size:clamp(20px,3vw,32px);font-weight:950;letter-spacing:-.025em;line-height:1.1}
+:root[data-site-design=magazine][data-site-page=games] .section-head h1::before{content:"GAME CATALOG"}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head .muted{color:#fff;text-align:right}
+:root[data-site-design=magazine] .compact-counts{flex:0 0 auto;gap:2px 8px}
+@media(max-width:640px){
+:root[data-site-design=magazine] .header-inner{padding:4px 12px 2px;gap:5px}
+:root[data-site-design=magazine] .header-inner .brand{flex:0 1 188px}
+:root[data-site-design=magazine] .header-inner nav a{font-size:12px;padding:4px 7px}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head{padding:5px 8px;gap:4px}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1{font-size:11px;gap:2px 6px}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1::before{font-size:20px;white-space:nowrap}
+:root[data-site-design=magazine] .compact-counts{flex-direction:column;align-items:flex-end;gap:1px}
+}
+:root[data-site-design=magazine]{--section-bar-height:50px}
+:root[data-site-design=magazine] .header-inner{align-items:center;padding-top:6px;padding-bottom:6px}
+:root[data-site-design=magazine] .header-inner nav{align-self:center;align-items:center;gap:6px;border:0;overflow:visible}
+:root[data-site-design=magazine] .header-inner nav a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:6px 12px;border:1px solid var(--print);border-radius:8px;background:#fff;color:var(--print);line-height:1.25;text-decoration:none}
+:root[data-site-design=magazine] .header-inner nav a.active{background:#f0c84b;color:#172d51;border-color:#d4a92c;box-shadow:none}
+:root[data-site-design=magazine] .header-inner nav a:not(.active):hover{background:#edf1f6}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head{height:var(--section-bar-height);min-height:var(--section-bar-height);max-height:var(--section-bar-height);box-sizing:border-box}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1{flex:1 1 auto;min-width:0;flex-wrap:nowrap;align-items:baseline}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1::before{white-space:nowrap}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head>.muted{flex-shrink:0;white-space:nowrap}
+@media(max-width:640px){
+:root[data-site-design=magazine]{--section-bar-height:54px}
+:root[data-site-design=magazine] .header-inner{padding-top:5px;padding-bottom:5px}
+:root[data-site-design=magazine] .header-inner nav{gap:4px}
+:root[data-site-design=magazine] .header-inner nav a{min-height:32px;font-size:11px;padding:5px 6px;gap:3px}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1{flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;line-height:1.2}
+:root[data-site-design=magazine]:is([data-site-page=games],[data-site-page=blog]) .section-head h1::before{font-size:20px;line-height:1.1}
+}
+:root[data-site-design=magazine] .header-inner nav a{flex-direction:column;gap:3px;box-sizing:border-box;width:88px;min-width:88px;height:60px;min-height:60px;padding:5px 8px;font-size:13px}
+@media(max-width:640px){
+:root[data-site-design=magazine] .header-inner nav a{width:68px;min-width:68px;height:48px;min-height:48px;padding:3px 4px;gap:2px;font-size:11px}
+}
+:root[data-site-design=magazine] .header-inner nav a{display:flex;flex-direction:column;justify-content:center;align-items:center}
+:root[data-site-design=magazine] .header-inner nav a::before{content:none;display:none}
+:root[data-site-design=magazine] .header-inner nav a .site-nav-icon{display:block;width:24px;height:24px;flex:none}
+:root[data-site-design=magazine] .header-inner nav a .site-nav-label{display:block;white-space:nowrap;line-height:1.25}
+@media(max-width:640px){
+:root[data-site-design=magazine] .header-inner nav a .site-nav-icon{width:20px;height:20px}
+}
+:root[data-site-design=magazine] body::before{background:transparent url("site-map-original.svg") right bottom/contain no-repeat;mask:none;-webkit-mask:none;width:clamp(380px,52vw,940px);aspect-ratio:1166/428;right:0;bottom:0;opacity:.14;filter:saturate(.82)}
+@media(max-width:640px){
+:root[data-site-design=magazine] body::before{width:96vw;opacity:.24;right:0;bottom:0}
+:root[data-site-design=magazine] .game-card,:root[data-site-design=magazine] .post-card{background:rgba(255,255,255,.66)}
+:root[data-site-design=magazine] .game-card .card-body,:root[data-site-design=magazine] .post-body{background:transparent}
+}
+:root[data-site-design=magazine] .site-footer-backup{flex-basis:100%;max-width:100%;min-width:0;border:1px solid #a1afc4;border-radius:8px;background:#fff;color:var(--ink);padding:0 10px}
+:root[data-site-design=magazine] .site-footer-backup>summary{cursor:pointer;font-weight:800;color:var(--print);padding:8px 0}
+:root[data-site-design=magazine] .site-backup-body{border-top:1px solid #dce4ed;padding:10px 0}
+:root[data-site-design=magazine] .site-backup-body .my-section{border:0;box-shadow:none;margin:0;padding:0;background:#fff;max-width:100%}
+:root[data-site-design=magazine] .site-backup-body .my-section+.my-section:not([hidden]){border-top:1px solid #dce4ed;margin-top:12px;padding-top:10px}
+:root[data-site-design=magazine] .site-backup-body h2{font-size:15px;color:var(--print)}
+:root[data-site-design=magazine] .site-backup-body .my-backup{max-width:420px;width:100%;min-width:0}
+:root[data-site-design=magazine] .site-backup-body #my-export,:root[data-site-design=magazine] .site-backup-body #my-import-apply{border:1px solid var(--print);color:var(--print);border-radius:4px;font-weight:750}
+:root[data-site-design=magazine] .site-backup-body #my-import-apply{background:#f0c84b;border-color:#d4a92c;color:#172d51}
+:root[data-site-design=magazine] .filter-top input[type=search]{border:1px solid #8298ba;border-radius:6px;background:#fff}
+:root[data-site-design=magazine] .filter-toggle{background:var(--print);border-color:var(--print);color:#fff;border-radius:6px}
+:root[data-site-design=magazine] .filter-toggle[aria-expanded=true],:root[data-site-design=magazine] .filter-toggle.has-filters{background:#f0c84b;border-color:#d4a92c;color:#172d51}
+:root[data-site-design=magazine] .list-copy,:root[data-site-design=magazine] .sort-controls select{background:#fff;border-color:#8298ba;color:var(--print)}
+:root[data-site-design=magazine] .filter-options{border:1px solid #a1afc4;border-top:3px solid var(--print);border-radius:8px;background:#fff}
+:root[data-site-design=magazine] .filter-options legend{color:var(--print)}
+:root[data-site-design=magazine] .game-dialog{border:1px solid var(--print);border-radius:8px}
+:root[data-site-design=magazine] .dialog-bar{background:var(--print);border-bottom:3px solid var(--spot)}
+:root[data-site-design=magazine] .dialog-bar strong{color:#fff;font-weight:850}
+:root[data-site-design=magazine] .dialog-close{background:#fff;color:var(--print);border-color:#fff;border-radius:6px}
+:root[data-site-design=magazine] .game-detail h2{background:var(--print);color:#fff;border:0;border-bottom:3px solid var(--spot);padding:4px 8px}
+:root[data-site-design=magazine] .game-detail h2::before{content:none}
+:root[data-site-design=magazine] .detail-prices{border-color:#a1afc4}
+:root[data-site-design=magazine] .detail-platform{background:#e9edf4;color:#29476b;text-align:center;border-radius:4px;padding:3px 1px;font-size:11px;font-weight:800}
+:root[data-site-design=magazine] .detail-store{border-color:#8298ba;color:var(--print);border-radius:4px}
+:root[data-site-design=magazine] .card-price.unknown,:root[data-site-design=magazine] .detail-offer .unknown{color:#626d7c;font-weight:500}
+:root[data-site-design=magazine] .thumb{background:#435f7c url("site-cover-approved.svg") center/contain no-repeat;color:#f6f8fb}
+:root[data-site-design=magazine] .thumb-symbol,:root[data-site-design=magazine] .thumb::before,:root[data-site-design=magazine] .thumb::after{display:none;content:none}
+
+.site-footer-backup[hidden]{display:none}
+:root[data-site-design=magazine] .site-nav-icon{flex-shrink:0}

@@ -3,6 +3,9 @@
 Generated pages live in _seo; publish copies them into the site artifact.
 """
 import argparse
+import base64
+import hashlib
+import lzma
 from game_profiles import load_profiles
 import html
 import importlib.util
@@ -78,6 +81,7 @@ def meta(name, value, attr="name"):
 
 def document(title, description, canonical, image, kind, body, schema, depth, version):
     prefix = "../" * depth
+    section = "article" if kind == "article" else "game" if depth == 2 else "blog" if "/articles/" in canonical else "games"
     full_title = title + " | メヴァディール"
     head = "".join([
         meta("description", description),
@@ -90,20 +94,22 @@ def document(title, description, canonical, image, kind, body, schema, depth, ve
         meta("twitter:card", "summary_large_image" if image == FALLBACK else "summary"),
         meta("twitter:title", full_title), meta("twitter:description", description), meta("twitter:image", image),
         f'<link rel="stylesheet" href="{prefix}assets/style.css?v={esc(version)}">',
+        f'<link rel="stylesheet" href="{prefix}assets/site-design.css?v={esc(version)}">',
+        meta("theme-color", "#214b91"),
         f'<link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">',
         f'<script type="application/ld+json">{json_script(schema)}</script>',
-        "<script>(function(){try{var t=localStorage.getItem('meva-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>",
     ])
     return (
-        '<!doctype html>\n<html lang="ja"><head><meta charset="utf-8">'
+        '<!doctype html>\n<html lang="ja" data-site-design="magazine" data-theme="light" data-site-page="' + section + '"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">' + head + '</head><body>'
         '<header class="site-header"><div class="header-inner"><a class="brand" href="' + prefix +
-        '"><span><strong>メヴァ<span class="accent">ディール</span></strong><small>METROIDVANIA DEALS</small></span></a>'
-        '<nav aria-label="メインメニュー"><a href="' + prefix + '">ゲーム一覧</a><a href="' + prefix + 'articles/">ブログ</a></nav></div></header>'
+        '"><img class="site-approved-logo" src="' + prefix + 'assets/site-approved-logo.svg" alt="メヴァディール METROIDVANIA DEALS" width="1016" height="320"></a>'
+        '<nav aria-label="メインメニュー"><a href="' + prefix + '"' + (' class="active" aria-current="page"' if section in ("games", "game") else '') + '><svg class="site-nav-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="site-nav-label">ゲーム一覧</span></a><a href="' + prefix + 'articles/"' + (' class="active" aria-current="page"' if section in ("blog", "article") else '') + '><svg class="site-nav-icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span class="site-nav-label">ブログ</span></a></nav></div></header>'
         '<main class="container seo-page" id="main">' + body + '</main><footer><div class="container footer-inner">'
         '<div><strong>メヴァディール</strong><small>METROIDVANIA DEALS · v' + esc(version) +
         '</small></div><p>掲載価格は確認時点の情報です。最新価格は公式ストアをご確認ください。</p>'
         '<p>ゲーム画像の出典：<a href="https://www.igdb.com/" rel="noopener noreferrer">IGDB</a> ｜ 各ゲーム画像の著作権は各権利者に帰属します。</p>'
+        '<p><a href="' + prefix + '#settings">データのバックアップ・復元</a></p>'
         '</div></footer></body></html>\n'
     )
 
@@ -299,6 +305,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--validate", action="store_true")
     args = parser.parse_args()
+    cover_svg = lzma.decompress(base64.b64decode((ROOT / "scripts/site-cover-approved.svg.xz.b64").read_text().strip(), validate=True))
+    assert hashlib.sha256(cover_svg).hexdigest() == "2d34007db48ae837d437a280665743b2fd52f63e44eefe8284986ff77a29b53a"
+    asset = ROOT / "assets/site-cover-approved.svg"
+    if not args.validate:
+        asset.write_bytes(cover_svg)
+    assert asset.read_bytes() == cover_svg
     files = expected()
     if not args.validate:
         if OUT.exists():

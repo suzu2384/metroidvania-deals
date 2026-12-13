@@ -85,11 +85,16 @@ async function main(){
   assert.equal(await evaluate('document.querySelector("[data-nav=games]").getAttribute("aria-current")'),'page');
   assert.deepEqual(await evaluate('[...document.querySelectorAll("nav [data-nav]")].map(a=>a.dataset.nav)'),['games','blog']);
   assert.equal(await evaluate('document.querySelectorAll("footer .feed-links a").length'),7);
+  assert.ok(await evaluate('document.documentElement.dataset.theme==="light"&&getComputedStyle(document.documentElement).colorScheme==="light"&&!document.querySelector(".theme-control")&&!!document.querySelector(".site-approved-logo")'));
+  assert.ok(await evaluate('getComputedStyle(document.querySelector(".game-card .thumb")).backgroundImage.includes("site-cover-approved.svg")&&getComputedStyle(document.querySelector(".game-card .thumb"),"::after").content==="none"'));
+  assert.ok(await evaluate('getComputedStyle(document.querySelector(".section-head h1"),"::before").content.includes("GAME CATALOG")'));
+  assert.equal((await fetch(origin+'assets/site-cover-approved.svg')).status,200);
   assert.ok(await evaluate('!!document.querySelector(".list-quick #g-sale")&&!!document.querySelector(".list-quick #g-favoriteOnly")'));
   for(const [width,height] of [[1280,900],[768,900],[375,667],[320,568]]){
     await viewport(width,height);await delay(100);
     const m=await evaluate(`(()=>{const c=document.querySelector('.game-card');return {overflow:document.documentElement.scrollWidth>innerWidth+1,first:c.getBoundingClientRect().bottom};})()`);
     assert.ok(!m.overflow&&m.first<=height,width+'px list first view '+JSON.stringify(m));
+    assert.ok(await evaluate('(()=>{const s=getComputedStyle(document.body,"::before"),c=document.querySelector(".game-card"),a=document.querySelector(".site-nav-icon");return s.backgroundImage.includes("site-map-original.svg")&&Math.abs(Number(s.opacity)-(innerWidth<=640?.24:.14))<.001&&parseFloat(getComputedStyle(c).borderTopLeftRadius)===8&&c.querySelectorAll(".card-offer").length===4&&a.getBoundingClientRect().width>0})()'));
     console.log('List viewport',width,height,JSON.stringify(m));
   }
   await viewport(1280,900);
@@ -114,7 +119,8 @@ async function main(){
   await evaluate('location.hash="#games"');
   await waitFor('document.querySelector("#g-sort").value==="discount"');
   await evaluate('location.hash="#blog"');
-  await waitFor('document.querySelectorAll(".blog-rss .feed-links a").length===7');
+  await waitFor('document.querySelectorAll(".post-card").length>0&&document.documentElement.dataset.sitePage==="blog"');
+  assert.ok(await evaluate('!document.querySelector(".blog-rss")&&document.querySelectorAll("footer .feed-links a").length===7&&getComputedStyle(document.querySelector(".section-head h1"),"::before").content.includes("MEVA JOURNAL")'));
   await evaluate('location.hash="#home"');
   await waitFor('document.querySelectorAll(".game-card").length>10&&location.hash==="#games"');
   await evaluate('document.querySelector(".game-card .game-cover-wrap a").click()');
@@ -159,9 +165,9 @@ async function main(){
   for(const width of [1280,768,641,640,375,320]){
     await viewport(width,900);await delay(100);
     const layout=await evaluate(String.raw`
-      (()=>{const rows=[...document.querySelectorAll('.detail-offer')],rect=e=>e.getBoundingClientRect(),dialog=document.querySelector('#game-dialog'),hero=document.querySelector('.detail-hero'),cover=rect(hero.querySelector('.thumb')),intro=rect(hero.querySelector('.detail-intro')),prices=rect(document.querySelector('.detail-prices')),body=document.querySelector('.dialog-body'),header=document.querySelector('.header-inner'),theme=rect(document.querySelector('.theme-control')),nav=rect(header.querySelector('nav')),brand=rect(header.querySelector('.brand'));
+      (()=>{const rows=[...document.querySelectorAll('.detail-offer')],rect=e=>e.getBoundingClientRect(),dialog=document.querySelector('#game-dialog'),hero=document.querySelector('.detail-hero'),cover=rect(hero.querySelector('.thumb')),intro=rect(hero.querySelector('.detail-intro')),prices=rect(document.querySelector('.detail-prices')),body=document.querySelector('.dialog-body'),header=document.querySelector('.header-inner'),nav=rect(header.querySelector('nav')),brand=rect(header.querySelector('.brand'));
       const overlaps=rows.flatMap((r,i)=>{const a=rect(r);return [...r.children].filter(e=>{const b=rect(e);return b.width>0&&b.height>0&&(b.bottom>a.bottom+1||b.top<a.top-1||b.right>a.right+1||b.left<a.left-1);}).map(e=>i+':'+e.className);});
-      return {overlaps,heights:rows.map(r=>rect(r).height),heroOk:cover.right<=intro.left+1&&Math.max(cover.bottom,intro.bottom)<=prices.top+1,bodyOk:body.scrollWidth<=body.clientWidth+1,modalOk:rect(dialog).width<=innerWidth,headerOk:innerWidth>640?theme.left>=nav.right-1:theme.left>=brand.right-1&&nav.top>=theme.bottom-1,headerFits:header.scrollWidth<=header.clientWidth+1};})()
+      return {overlaps,heights:rows.map(r=>rect(r).height),heroOk:cover.right<=intro.left+1&&Math.max(cover.bottom,intro.bottom)<=prices.top+1,bodyOk:body.scrollWidth<=body.clientWidth+1,modalOk:rect(dialog).width<=innerWidth,headerOk:brand.left>=nav.right-1&&Math.abs((nav.top+nav.bottom-brand.top-brand.bottom)/2)<=1,headerFits:header.scrollWidth<=header.clientWidth+1};})()
     `);
     assert.deepEqual(layout.overlaps,[],width+'px price cells overflow '+JSON.stringify(layout));
     assert.ok(Math.max(...layout.heights)-Math.min(...layout.heights)<=1,width+'px price row heights');
@@ -173,13 +179,15 @@ async function main(){
   await waitFor('document.querySelectorAll(".game-card").length===1');
   assert.ok(await evaluate('document.querySelector(".game-card [data-favorite]").getAttribute("aria-pressed")==="true"'));
   await evaluate('location.hash="#my"');
-  await waitFor('!!document.querySelector(".settings-page")&&location.hash==="#settings"');
+  await waitFor('location.hash==="#games"&&document.querySelector("#site-footer-backup").open');
+  assert.ok(await evaluate('!document.querySelector(".settings-page")&&document.querySelectorAll("#my-export").length===1'));
   assert.ok(await evaluate('!!document.querySelector("#my-export")&&!!document.querySelector("#my-import")'));
   assert.equal(await evaluate('document.querySelector("#legacy-settings").hidden'),true);
   const saved=await evaluate('JSON.parse(localStorage.getItem("meva-library"))');
   await evaluate('localStorage.setItem("meva-library",JSON.stringify({...JSON.parse(localStorage.getItem("meva-library")),candidates:["blasphemous|Steam"],queries:[{name:"半額",hash:"#games?discount=50&sale=1"}]}))');
   await call('Page.reload');
   await waitFor('!!document.querySelector("#legacy-candidates")');
+  await evaluate('document.querySelector("#site-footer-backup").open=true');
   await evaluate('window.confirm=()=>true;document.querySelector("#legacy-candidates").click()');
   assert.ok(await evaluate('JSON.parse(localStorage.getItem("meva-library")).favorites.includes("blasphemous")'));
   assert.ok(await evaluate('JSON.parse(localStorage.getItem("meva-library")).candidates.includes("blasphemous|Steam")'));
@@ -189,7 +197,19 @@ async function main(){
   assert.equal(await evaluate('document.querySelectorAll("[data-save-query]").length'),0);
   await evaluate('location.hash="#games?q="+encodeURIComponent("Thomas Happ Games LLC")');
   await waitFor('document.querySelectorAll(".game-card").length===1&&document.querySelector(".game-card h3").textContent.includes("Axiom Verge")');
-  console.log('Browser UI tests passed: compact list, legacy routes, favorites, settings, price history and static SEO.');
+  await evaluate('location.hash="#settings"');
+  await waitFor('location.hash==="#games"&&document.querySelector("#site-footer-backup").open');
+  await evaluate('document.querySelector("#my-import-apply").click()');
+  assert.equal(await evaluate('document.querySelector("#my-backup-status").textContent'),'ファイルを選択してください。');
+  await evaluate('window.confirm=()=>true;window.testBackup=null;const createBlob=URL.createObjectURL;URL.createObjectURL=b=>{window.testBackup=b;return createBlob.call(URL,b)};const clickAnchor=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){if(!this.download)return clickAnchor.call(this)};document.querySelector("#my-export").click()');
+  assert.ok(await evaluate('(async()=>window.testBackup instanceof Blob&&JSON.parse(await window.testBackup.text()).favorites.includes("blasphemous"))()'));
+  await evaluate('(()=>{const d=new DataTransfer();d.items.add(new File([JSON.stringify({schemaVersion:1,favorites:["test-backup"],owned:["test-backup|Switch"],candidates:[],queries:[]})],"backup.json",{type:"application/json"}));document.querySelector("#my-import").files=d.files;document.querySelector("#my-import-apply").click()})()');
+  await waitFor('document.querySelector("#my-backup-status").textContent==="復元しました。"');
+  assert.ok(await evaluate('(()=>{const x=JSON.parse(localStorage.getItem("meva-library"));return x.favorites.includes("test-backup")&&x.favorites.includes("blasphemous")&&x.owned.includes("test-backup|Switch")})()'));
+  await evaluate('(()=>{const d=new DataTransfer();d.items.add(new File([JSON.stringify({schemaVersion:1,favorites:["test-replace"],owned:[],candidates:[],queries:[]})],"backup.json",{type:"application/json"}));document.querySelector("#my-import-mode").value="replace";document.querySelector("#my-import").files=d.files;document.querySelector("#my-import-apply").click()})()');
+  await waitFor('JSON.parse(localStorage.getItem("meva-library")).favorites.includes("test-replace")');
+  assert.ok(await evaluate('JSON.parse(localStorage.getItem("meva-library")).favorites.length===1'));
+  console.log('Browser UI tests passed: J-2 design, compact list, legacy routes, favorites, footer backup, price history and static SEO.');
 }
 main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{socket?.close();chrome?.kill();server.close();await delay(250);try{if(profile)fs.rmSync(profile,{recursive:true,force:true});}catch{}});
 setTimeout(()=>{if(server.listening){console.error('UI tests timed out');chrome?.kill();process.exit(1);}},150000).unref();
