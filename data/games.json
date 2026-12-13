@@ -1996,6 +1996,16 @@
         "url": "https://store.steampowered.com/app/1747760/?cc=jp",
         "checkedAt": "2026-12-09T07:24:14+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1176,
+        "discount": 30,
+        "regular": 1680,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/momodora/9ntn26mgx0mk",
+        "checkedAt": "2026-12-14T06:56:43.000+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Momodora: Moonlit Farewell",
@@ -2496,6 +2506,16 @@
         "url": "https://store-jp.nintendo.com/item/software/D70010000034660",
         "checkedAt": "2026-12-11T06:55:15+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 920,
+        "discount": 50,
+        "regular": 1840,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/851100/Touhou_Luna_Nights/?cc=jp&l=japanese",
+        "checkedAt": "2026-12-14T06:56:43.000+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 105447,
@@ -2628,5 +2648,26 @@
     "igdbQuery": "Fearmonium",
     "igdbId": 118100,
     "igdbImageId": "coacfi"
+  },
+  {
+    "id": "fountains",
+    "title": "ファウンテンズ（FOUNTAINS）: 拡張版",
+    "tags": [],
+    "description": "新たな能力や道具を獲得し、つながり合う迷宮の世界を探索するアクションRPG。本編と「Shattered Shape」拡張コンテンツを収録。",
+    "color": "#437c92",
+    "symbol": "⛲",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 1920,
+        "discount": 20,
+        "regular": 2400,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70070000040026",
+        "checkedAt": "2026-12-14T06:56:43.000+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "FOUNTAINS"
   }
 ]
