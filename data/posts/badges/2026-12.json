@@ -404,5 +404,42 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-15-sales": {
+    "adventure-of-samsara": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "bloodstained-ritual-of-the-night": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "dead-cells": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "frontier-hunter": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "mandragora-whispers-of-the-witch-tree": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "monster-sanctuary": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "torii-beyond-the-gates": {
+      "Steam": {
+        "type": "new"
+      }
+    }
   }
 }

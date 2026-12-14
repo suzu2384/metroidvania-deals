@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "dead-cells",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-15T06:54:43+09:00",
+        "price": 2046,
+        "discount": 40,
+        "regular": 3410,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-06T06:46:34+09:00",

@@ -16,6 +16,20 @@
       }
     },
     {
+      "gameId": "adventure-of-samsara",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "Switch",
+        "price": 1035,
+        "discount": 55,
+        "regular": 2300,
+        "saleEnd": "2026-12-17T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000082013",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "aeterna-noctis",
       "date": "2026-12-07",
       "offer": {
@@ -199,6 +213,20 @@
       }
     },
     {
+      "gameId": "bloodstained-ritual-of-the-night",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "Steam",
+        "price": 1370,
+        "discount": 75,
+        "regular": 5480,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/692850/?cc=jp",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "castlevania-advance-collection",
       "date": "2026-12-07",
       "offer": {
@@ -223,6 +251,20 @@
         "saleEnd": "2026-12-10T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/2369900/?cc=jp",
         "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "dead-cells",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "PS",
+        "price": 2046,
+        "discount": 40,
+        "regular": 3410,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP4016-PPSA15552_00-0596700335617750",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     },
@@ -335,6 +377,20 @@
         "saleEnd": "2027-01-03T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70070000040026",
         "checkedAt": "2026-12-14T06:56:43.000+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "frontier-hunter",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "PS",
+        "price": 907,
+        "discount": 85,
+        "regular": 6050,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP8669-PPSA22393_00-0150626059830940",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     },
@@ -578,6 +634,20 @@
     },
     {
       "gameId": "mandragora-whispers-of-the-witch-tree",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "Steam",
+        "price": 1980,
+        "discount": 60,
+        "regular": 4950,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1721060/?cc=jp",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "mandragora-whispers-of-the-witch-tree",
       "date": "2026-12-09",
       "offer": {
         "platform": "Xbox",
@@ -714,6 +784,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/814370/?cc=jp",
         "checkedAt": "2026-12-10T07:21:23+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "monster-sanctuary",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "Xbox",
+        "price": 512,
+        "discount": 75,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/a/9mzns9nz97pf",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     },
@@ -952,6 +1036,20 @@
         "saleEnd": "2026-12-17T18:59:59+09:00",
         "url": "https://www.xbox.com/ja-JP/games/store/the-knight-witch/9N4TDTC6K4QG",
         "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "torii-beyond-the-gates",
+      "date": "2026-12-15",
+      "offer": {
+        "platform": "Steam",
+        "price": 1575,
+        "discount": 25,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3933180/?cc=jp",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     },
