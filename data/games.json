@@ -203,6 +203,16 @@
         "url": "https://store.steampowered.com/app/588650/?cc=jp",
         "checkedAt": "2026-12-09T07:24:14+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2046,
+        "discount": 40,
+        "regular": 3410,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP4016-PPSA15552_00-0596700335617750",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Dead Cells",
@@ -321,7 +331,18 @@
     "description": "ミリアムが悪魔の城を探索し、多彩な武器やシャードの能力を獲得する。",
     "color": "#74547c",
     "symbol": "晶",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1370,
+        "discount": 75,
+        "regular": 5480,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/692850/?cc=jp",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Bloodstained: Ritual of the Night",
     "igdbId": 10760,
     "igdbImageId": "cobc4a"
@@ -1073,7 +1094,18 @@
     "description": "キャラクターや装備を切り替えながら探索するアクションRPG。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 907,
+        "discount": 85,
+        "regular": 6050,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP8669-PPSA22393_00-0150626059830940",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Frontier Hunter: Erza's Wheel of Fortune",
     "igdbId": 143434,
     "igdbImageId": "co2sx6"
@@ -1398,6 +1430,16 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/814370/?cc=jp",
         "checkedAt": "2026-12-10T07:21:23+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 512,
+        "discount": 75,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/a/9mzns9nz97pf",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     ],
@@ -1786,6 +1828,16 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1292460/?cc=jp",
         "checkedAt": "2026-12-09T07:24:14+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1035,
+        "discount": 55,
+        "regular": 2300,
+        "saleEnd": "2026-12-17T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000082013",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     ],
@@ -2341,12 +2393,12 @@
       },
       {
         "platform": "Steam",
-        "price": 4950,
-        "discount": 0,
+        "price": 1980,
+        "discount": 60,
         "regular": 4950,
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1721060/?cc=jp",
-        "checkedAt": "2026-12-09T07:24:14+09:00",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
         "memberOnly": false
       }
     ],
@@ -2671,5 +2723,26 @@
     "igdbQuery": "FOUNTAINS",
     "igdbId": 203752,
     "igdbImageId": "coczyw"
+  },
+  {
+    "id": "torii-beyond-the-gates",
+    "title": "Torii: Beyond The Gates",
+    "tags": [],
+    "description": "手描きの精霊界を舞台に、新たな技やスキルを習得しながら門でつながる世界を探索する。早期アクセス作品。",
+    "color": "#79649b",
+    "symbol": "門",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1575,
+        "discount": 25,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3933180/?cc=jp",
+        "checkedAt": "2026-12-15T06:54:43.000+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Torii: Beyond The Gates"
   }
 ]

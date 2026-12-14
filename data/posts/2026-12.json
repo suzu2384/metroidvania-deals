@@ -1,5 +1,154 @@
 [
   {
+    "id": "2026-12-15-sales",
+    "date": "2026-12-15",
+    "title": "【12月15日】メトロイドヴァニアの新着セール7作品・最大85%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "PS",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 1作品、PS 2作品、Steam 3作品、Xbox 1作品。最大85%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月15日に確認した、新規掲載・追加値下げのセール7作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "adventure-of-samsara",
+      "bloodstained-ritual-of-the-night",
+      "dead-cells",
+      "frontier-hunter",
+      "mandragora-whispers-of-the-witch-tree",
+      "monster-sanctuary",
+      "torii-beyond-the-gates"
+    ],
+    "entries": [
+      {
+        "gameId": "adventure-of-samsara",
+        "title": "Adventure of Samsara",
+        "description": "死と再生を題材としたピクセルアートの探索アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1035,
+            "discount": 55,
+            "regular": 2300,
+            "saleEnd": "2026-12-17T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000082013",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "bloodstained-ritual-of-the-night",
+        "title": "Bloodstained: Ritual of the Night（ブラッドステインド: リチュアル・オブ・ザ・ナイト）",
+        "description": "ミリアムが悪魔の城を探索し、多彩な武器やシャードの能力を獲得する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1370,
+            "discount": 75,
+            "regular": 5480,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/692850/?cc=jp",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dead-cells",
+        "title": "Dead Cells",
+        "description": "ローグライトの反復プレイと探索を組み合わせる。永続能力を獲得することで進めるルートが増える。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2046,
+            "discount": 40,
+            "regular": 3410,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP4016-PPSA15552_00-0596700335617750",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "frontier-hunter",
+        "title": "フロンティアハンター ～エルザの運命の輪～",
+        "description": "キャラクターや装備を切り替えながら探索するアクションRPG。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 907,
+            "discount": 85,
+            "regular": 6050,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP8669-PPSA22393_00-0150626059830940",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mandragora-whispers-of-the-witch-tree",
+        "title": "Mandragora: Whispers of the Witch Tree",
+        "description": "二段ジャンプなどの移動能力で道を開き、荒廃した世界を探索するソウルライクアクションRPG。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1980,
+            "discount": 60,
+            "regular": 4950,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1721060/?cc=jp",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "monster-sanctuary",
+        "title": "Monster Sanctuary",
+        "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 512,
+            "discount": 75,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/a/9mzns9nz97pf",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "torii-beyond-the-gates",
+        "title": "Torii: Beyond The Gates",
+        "description": "手描きの精霊界を舞台に、新たな技やスキルを習得しながら門でつながる世界を探索する。早期アクセス作品。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1575,
+            "discount": 25,
+            "regular": 2100,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3933180/?cc=jp",
+            "checkedAt": "2026-12-15T06:54:43.000+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-15T06:54:43.000+09:00"
+  },
+  {
     "id": "2026-12-14-sales",
     "date": "2026-12-14",
     "title": "【12月14日】メトロイドヴァニアの新着セール3作品・最大50%OFF",
