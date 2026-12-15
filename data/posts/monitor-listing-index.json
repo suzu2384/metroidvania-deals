@@ -58,6 +58,20 @@
       }
     },
     {
+      "gameId": "aeterna-noctis",
+      "date": "2026-12-16",
+      "offer": {
+        "platform": "Switch",
+        "price": 780,
+        "discount": 80,
+        "regular": 3900,
+        "saleEnd": "2026-12-22T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000052216",
+        "checkedAt": "2026-12-16T06:56:15+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "astalon",
       "date": "2026-12-07",
       "offer": {
@@ -209,6 +223,48 @@
         "saleEnd": "2026-12-15T18:59:59+09:00",
         "url": "https://www.xbox.com/ja-JP/games/store/x/9NQ4J7JMMH8V",
         "checkedAt": "2026-12-08T07:20:33+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "blaster-master-zero",
+      "date": "2026-12-16",
+      "offer": {
+        "platform": "Switch",
+        "price": 490,
+        "discount": 50,
+        "regular": 980,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000000029",
+        "checkedAt": "2026-12-16T06:56:15+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "blaster-master-zero-2",
+      "date": "2026-12-16",
+      "offer": {
+        "platform": "Switch",
+        "price": 490,
+        "discount": 50,
+        "regular": 980,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000017452",
+        "checkedAt": "2026-12-16T06:56:15+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "blaster-master-zero-3",
+      "date": "2026-12-16",
+      "offer": {
+        "platform": "Switch",
+        "price": 740,
+        "discount": 50,
+        "regular": 1480,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000038477",
+        "checkedAt": "2026-12-16T06:56:15+09:00",
         "memberOnly": false
       }
     },
@@ -433,6 +489,20 @@
         "saleEnd": "2026-12-17T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/3253630/?cc=jp",
         "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "grim-guardians-servants-of-the-dark",
+      "date": "2026-12-16",
+      "offer": {
+        "platform": "Switch",
+        "price": 2860,
+        "discount": 35,
+        "regular": 4400,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000091055",
+        "checkedAt": "2026-12-16T06:56:15+09:00",
         "memberOnly": false
       }
     },
@@ -826,6 +896,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1760330/?cc=jp",
         "checkedAt": "2026-12-10T07:21:23+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "odallus-the-dark-call",
+      "date": "2026-12-16",
+      "offer": {
+        "platform": "Switch",
+        "price": 250,
+        "discount": 80,
+        "regular": 1280,
+        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000016682",
+        "checkedAt": "2026-12-16T06:56:15+09:00",
         "memberOnly": false
       }
     },

@@ -441,5 +441,37 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-16-sales": {
+    "aeterna-noctis": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "blaster-master-zero-2": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "blaster-master-zero-3": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "grim-guardians-servants-of-the-dark": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "odallus-the-dark-call": {
+      "Switch": {
+        "type": "new"
+      }
+    }
   }
 }
