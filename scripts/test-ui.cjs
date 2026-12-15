@@ -11,7 +11,7 @@ const server=http.createServer((req,res)=>{
   const file=path.resolve(root,(seo?'_seo':'.')+pathname+(pathname.endsWith('/')?'index.html':''));
   if(!file.startsWith(root+path.sep)){res.writeHead(404).end();return;}
   if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return;}
-  const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.png':'image/png','.svg':'image/svg+xml'};
+  const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.png':'image/png','.svg':'image/svg+xml','.webp':'image/webp'};
   res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
 });
 let chrome,socket;
@@ -97,6 +97,28 @@ async function main(){
     assert.ok(await evaluate('(()=>{const s=getComputedStyle(document.body,"::before"),c=document.querySelector(".game-card"),a=document.querySelector(".site-nav-icon");return s.backgroundImage.includes("site-map-original.svg")&&Math.abs(Number(s.opacity)-(innerWidth<=640?.24:.14))<.001&&parseFloat(getComputedStyle(c).borderTopLeftRadius)===8&&c.querySelectorAll(".card-offer").length===4&&a.getBoundingClientRect().width>0})()'));
     console.log('List viewport',width,height,JSON.stringify(m));
   }
+  // Approved zero-result mascots, deterministic coverage of both random branches.
+  assert.ok(await evaluate('!document.querySelector(".mascot-search-zero")'));
+  await evaluate('window.__originalRandom=Math.random');
+  for(const [width,height] of [[1280,900],[375,667],[320,568]]){
+    await viewport(width,height);
+    for(const [random,name] of [[0.1,'vaal'],[0.9,'medi']]){
+      await evaluate('Math.random=()=>'+random);
+      await evaluate('(()=>{const q=document.querySelector("#g-q");q.value="MEVA_NO_MATCH_20261216";q.dispatchEvent(new Event("input",{bubbles:true}));})()');
+      await waitFor('document.querySelector(".mascot-search-zero img")?.naturalWidth>0');
+      assert.ok(await evaluate('document.querySelector(".mascot-search-zero img").src.endsWith("'+name+'-zero.webp")'));
+      assert.equal(await evaluate('Math.round(document.querySelector(".mascot-search-zero img").getBoundingClientRect().height)'),width<=640?112:144);
+      assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1&&getComputedStyle(document.querySelector(".mascot-search-zero img")).objectFit==="contain"&&!document.querySelector(".game-card")'));
+      await evaluate('document.querySelector("#g-zero-reset").click()');
+      await waitFor('document.querySelectorAll(".game-card").length>10&&!document.querySelector(".mascot-search-zero")');
+    }
+  }
+  await evaluate('Math.random=window.__originalRandom;delete window.__originalRandom');
+  await evaluate('document.querySelector("#g-favoriteOnly").click()');
+  await waitFor('!!document.querySelector("#game-results .empty")');
+  assert.ok(await evaluate('!document.querySelector(".mascot-search-zero")'));
+  await evaluate('document.querySelector("#g-reset").click()');
+  await waitFor('document.querySelectorAll(".game-card").length>10');
   await viewport(1280,900);
   await evaluate('document.querySelector("#g-sale").click()');
   assert.ok(await evaluate('new URLSearchParams(location.hash.split("?")[1]).get("sale")==="1"'));

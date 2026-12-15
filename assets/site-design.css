@@ -167,3 +167,17 @@
 
 .site-footer-backup[hidden]{display:none}
 :root[data-site-design=magazine] .site-nav-icon{flex-shrink:0}
+
+/* Search-empty mascot: only the approved game-search zero-result panel. */
+:root[data-site-design=magazine] .mascot-search-zero{display:flex;align-items:center;justify-content:center;gap:24px;text-align:left;padding:14px 18px;min-height:136px;background:rgba(255,255,255,.92)}
+.mascot-search-zero .mascot-character{display:block;height:144px;width:108px;max-width:108px;flex:none;object-fit:contain;object-position:center;border-radius:0;mix-blend-mode:multiply}
+.mascot-search-zero .mascot-copy{min-width:0;max-width:410px;line-height:1.5}
+.mascot-search-zero .mascot-copy strong{color:#214b91;font-size:16px;display:block}
+.mascot-search-zero .mascot-copy p{font-size:13px;margin:6px 0 10px}
+.mascot-search-zero .mascot-copy .secondary{display:inline-block;max-width:100%;padding:6px 12px;font-size:13px}
+@media(max-width:640px){
+ :root[data-site-design=magazine] .mascot-search-zero{min-height:0;gap:10px;padding:10px 8px}
+ .mascot-search-zero .mascot-character{height:112px;width:84px;max-width:84px}
+ .mascot-search-zero .mascot-copy strong{font-size:14px}
+ .mascot-search-zero .mascot-copy p{font-size:12px}
+}
