@@ -106,7 +106,8 @@ async function main(){
       await evaluate('Math.random=()=>'+random);
       await evaluate('(()=>{const q=document.querySelector("#g-q");q.value="MEVA_NO_MATCH_20261216";q.dispatchEvent(new Event("input",{bubbles:true}));})()');
       await waitFor('document.querySelector(".mascot-search-zero img")?.naturalWidth>0');
-      assert.ok(await evaluate('document.querySelector(".mascot-search-zero img").src.endsWith("'+name+'-zero.webp")'));
+      assert.ok(await evaluate('new URL(document.querySelector(".mascot-search-zero img").src).pathname.endsWith("'+name+'-zero.webp")'));
+      assert.ok(await evaluate('(()=>{const img=document.querySelector(".mascot-search-zero img");return img.naturalWidth>=324&&img.naturalHeight>=432})()'), 'Zero-result illustration resolution is too low: '+name);
       assert.equal(await evaluate('Math.round(document.querySelector(".mascot-search-zero img").getBoundingClientRect().height)'),width<=640?112:144);
       assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1&&getComputedStyle(document.querySelector(".mascot-search-zero img")).objectFit==="contain"&&!document.querySelector(".game-card")'));
       await evaluate('document.querySelector("#g-zero-reset").click()');

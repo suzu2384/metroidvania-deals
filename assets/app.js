@@ -262,7 +262,7 @@ function gameRows(){syncListUrl('games');refreshFilterToggle('g');if(gameState.h
 }const filtered=filterGames();document.querySelector('#game-count').textContent=filtered.length+' / '+games.length+' 作品';const list=document.querySelector('#game-results');if(!filtered.length){
    if(!gameState.q.trim()&&(gameState.favoriteOnly||gameState.sale)){list.innerHTML='<div class="empty">条件に一致するゲームがありません。</div>';return;}
    const name=Math.random()<0.5?'vaal':'medi';
-   list.innerHTML='<div class="empty mascot-search-zero"><img class="mascot-character" src="./assets/'+name+'-zero.webp" alt="" width="108" height="144" decoding="async"><div class="mascot-copy"><strong>条件に一致するゲームがありません。</strong><p>検索キーワードや絞り込み条件を変更して、もう一度お試しください。</p><button type="button" class="secondary" id="g-zero-reset">絞り込みをリセット</button></div></div>';
+   list.innerHTML='<div class="empty mascot-search-zero"><img class="mascot-character" src="./assets/'+name+'-zero.webp?v=1.29.1" alt="" width="108" height="144" decoding="async"><div class="mascot-copy"><strong>条件に一致するゲームがありません。</strong><p>検索キーワードや絞り込み条件を変更して、もう一度お試しください。</p><button type="button" class="secondary" id="g-zero-reset">絞り込みをリセット</button></div></div>';
    const illustration=list.querySelector('.mascot-character');illustration.addEventListener('error',()=>illustration.remove(),{once:true});
    list.querySelector('#g-zero-reset').onclick=()=>document.querySelector('#g-reset').click();return;
  }
