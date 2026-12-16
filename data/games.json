@@ -2647,6 +2647,16 @@
         "url": "https://store-jp.nintendo.com/item/software/D70010000072398",
         "checkedAt": "2026-12-11T06:55:15+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1309,
+        "discount": 30,
+        "regular": 1870,
+        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "url": "https://store.steampowered.com/app/2671230/?cc=jp&l=japanese",
+        "checkedAt": "2026-12-17T06:53:43+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 276508,
@@ -2822,5 +2832,68 @@
     "igdbQuery": "Odallus: The Dark Call",
     "igdbId": 11417,
     "igdbImageId": "co21ey"
+  },
+  {
+    "id": "bioframe-outpost",
+    "title": "Bioframe Outpost",
+    "tags": [],
+    "description": "写真で生態系を調べ、装備の強化と生物の性質を活用してSF世界を探索する。",
+    "color": "#426f76",
+    "symbol": "写",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 750,
+        "discount": 50,
+        "regular": 1500,
+        "saleEnd": "2026-12-31T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000079718",
+        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "Bioframe Outpost"
+  },
+  {
+    "id": "larsgadiel",
+    "title": "LarsGadiel ラースガディエル",
+    "tags": [],
+    "description": "8ビット風の迷宮を巡り、新たな武器や能力を得て探索範囲を広げるアクション。",
+    "color": "#b36f43",
+    "symbol": "剣",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 1349,
+        "discount": 10,
+        "regular": 1499,
+        "saleEnd": "2027-01-01T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000141166",
+        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "LarsGadiel"
+  },
+  {
+    "id": "the-guise",
+    "title": "The Guise",
+    "tags": [],
+    "description": "怪物に変身した少年が、ボスから能力を吸収して不気味な世界の隠し通路を探索する。",
+    "color": "#72558b",
+    "symbol": "仮",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 308,
+        "discount": 60,
+        "regular": 770,
+        "saleEnd": "2026-12-22T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000059061",
+        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "The Guise"
   }
 ]

@@ -1,5 +1,98 @@
 [
   {
+    "id": "2026-12-17-sales",
+    "date": "2026-12-17",
+    "title": "【12月17日】メトロイドヴァニアの新着セール4作品・最大60%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam"
+    ],
+    "summary": "Switch 3作品、Steam 1作品。最大60%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月17日に確認した、新規掲載・追加値下げのセール4作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "bioframe-outpost",
+      "blade-chimera",
+      "larsgadiel",
+      "the-guise"
+    ],
+    "entries": [
+      {
+        "gameId": "bioframe-outpost",
+        "title": "Bioframe Outpost",
+        "description": "写真で生態系を調べ、装備の強化と生物の性質を活用してSF世界を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 750,
+            "discount": 50,
+            "regular": 1500,
+            "saleEnd": "2026-12-31T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000079718",
+            "checkedAt": "2026-12-17T06:55:55+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blade-chimera",
+        "title": "Blade Chimera - ブレードキメラ -",
+        "description": "魔剣で物体を復元し、二段ジャンプなどのスキルを獲得してオオサカの探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1309,
+            "discount": 30,
+            "regular": 1870,
+            "saleEnd": "2026-12-18T03:00:00+09:00",
+            "url": "https://store.steampowered.com/app/2671230/?cc=jp&l=japanese",
+            "checkedAt": "2026-12-17T06:53:43+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "larsgadiel",
+        "title": "LarsGadiel ラースガディエル",
+        "description": "8ビット風の迷宮を巡り、新たな武器や能力を得て探索範囲を広げるアクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1349,
+            "discount": 10,
+            "regular": 1499,
+            "saleEnd": "2027-01-01T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000141166",
+            "checkedAt": "2026-12-17T06:55:55+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-guise",
+        "title": "The Guise",
+        "description": "怪物に変身した少年が、ボスから能力を吸収して不気味な世界の隠し通路を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 308,
+            "discount": 60,
+            "regular": 770,
+            "saleEnd": "2026-12-22T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000059061",
+            "checkedAt": "2026-12-17T06:55:55+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-17T06:55:55+09:00"
+  },
+  {
     "id": "2026-12-16-sales",
     "date": "2026-12-16",
     "title": "【12月16日】メトロイドヴァニアの新着セール6作品・最大80%OFF",
