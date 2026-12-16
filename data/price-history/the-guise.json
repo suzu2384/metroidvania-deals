@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "the-guise",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "price": 308,
+        "discount": 60,
+        "regular": 770,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-22T23:59:00+09:00"
+      }
+    ]
+  }
+}

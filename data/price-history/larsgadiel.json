@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "larsgadiel",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "price": 1349,
+        "discount": 10,
+        "regular": 1499,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-01T23:59:00+09:00"
+      }
+    ]
+  }
+}

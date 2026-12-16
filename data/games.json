@@ -2852,7 +2852,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "Bioframe Outpost"
+    "igdbQuery": "Bioframe Outpost",
+    "igdbId": 211099,
+    "igdbImageId": "co5bn3"
   },
   {
     "id": "larsgadiel",
@@ -2873,7 +2875,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "LarsGadiel"
+    "igdbQuery": "LarsGadiel",
+    "igdbId": 407730,
+    "igdbImageId": "cocaq8"
   },
   {
     "id": "the-guise",
@@ -2894,6 +2898,8 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "The Guise"
+    "igdbQuery": "The Guise",
+    "igdbId": 123960,
+    "igdbImageId": "co1wn8"
   }
 ]

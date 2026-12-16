@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-17-sales",
+    "date": "2026-12-17",
+    "title": "【12月17日】メトロイドヴァニアの新着セール4作品・最大60%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam"
+    ],
+    "summary": "Switch 3作品、Steam 1作品。最大60%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "bioframe-outpost",
+      "blade-chimera",
+      "larsgadiel",
+      "the-guise"
+    ],
+    "checkedAt": "2026-12-17T06:55:55+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "the-guise",
+      "bioframe-outpost",
+      "blade-chimera"
+    ]
+  },
+  {
     "id": "2026-12-16-sales",
     "date": "2026-12-16",
     "title": "【12月16日】メトロイドヴァニアの新着セール6作品・最大80%OFF",
