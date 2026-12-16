@@ -181,3 +181,79 @@
  .mascot-search-zero .mascot-copy strong{font-size:14px}
  .mascot-search-zero .mascot-copy p{font-size:12px}
 }
+
+/* Approved heading mascots: preserve heading/card geometry. */
+:root[data-site-design=magazine] #app>.section-head>.heading-mascot{
+  --mascot-size:56px;
+  display:block;
+  flex:0 1 var(--mascot-size);
+  width:var(--mascot-size);
+  min-width:32px;
+  height:auto;
+  aspect-ratio:1;
+  align-self:flex-end;
+  margin-bottom:-5px;
+  background-size:200% 100%;
+  background-repeat:no-repeat;
+  pointer-events:none;
+}
+:root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot)>h1{min-width:min-content}
+:root[data-site-design=magazine] .heading-mascot-vaal{background-position:left bottom}
+:root[data-site-design=magazine] .heading-mascot-medi{background-position:right bottom}
+@media(max-width:640px){
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:52px}
+}
+@media(max-width:359px){
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:40px}
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){padding-inline:6px;column-gap:3px}
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot)>h1::before{font-size:18px}
+}
+
+/* Approved left-corner placement: the bar begins behind the mascot. */
+:root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){
+  --corner-inset:41px;
+  --corner-shift:9px;
+  column-gap:6px;
+  position:relative;
+  isolation:isolate;
+  background:transparent;
+  border-bottom-color:transparent;
+}
+:root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot)::before{
+  content:"";
+  position:absolute;
+  inset:0 0 -3px var(--corner-inset);
+  border-radius:var(--round) var(--round) 0 0;
+  background:var(--print);
+  border-bottom:3px solid var(--spot);
+  z-index:-1;
+  pointer-events:none;
+}
+:root[data-site-design=magazine] #app>.section-head>.heading-mascot{
+  order:-1;
+  --mascot-size:56px;
+  /* Pre-filtered lossless sprites, sized to each break point and pixel density. */
+  background-image:url("./heading-corner-56-1x.webp");
+  background-image:image-set(url("./heading-corner-56-1x.webp") 1x,url("./heading-corner-56-2x.webp") 2x,url("./heading-corner-56-3x.webp") 3x);
+  image-rendering:auto;
+  margin-inline-start:calc(-1 * var(--corner-shift));
+  position:relative;
+  margin-bottom:-5px;
+}
+/* The right glove lies at about three quarters of the image width. */
+:root[data-site-design=magazine][data-site-page=blog] #app>.section-head:has(>.heading-mascot){--corner-inset:37px}
+@media(min-width:1024px){
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:50px}
+  :root[data-site-design=magazine][data-site-page=blog] #app>.section-head:has(>.heading-mascot){--corner-inset:45px}
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:66px;background-image:url("./heading-corner-66-1x.webp");background-image:image-set(url("./heading-corner-66-1x.webp") 1x,url("./heading-corner-66-2x.webp") 2x,url("./heading-corner-66-3x.webp") 3x)}
+}
+@media(max-width:640px){
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:38px;--corner-shift:8px;column-gap:4px}
+  :root[data-site-design=magazine][data-site-page=blog] #app>.section-head:has(>.heading-mascot){--corner-inset:34px}
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:52px;background-image:url("./heading-corner-52-1x.webp");background-image:image-set(url("./heading-corner-52-1x.webp") 1x,url("./heading-corner-52-2x.webp") 2x,url("./heading-corner-52-3x.webp") 3x)}
+}
+@media(max-width:359px){
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:28px;--corner-shift:6px;column-gap:3px}
+  :root[data-site-design=magazine][data-site-page=blog] #app>.section-head:has(>.heading-mascot){--corner-inset:25px}
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:40px;background-image:url("./heading-corner-40-1x.webp");background-image:image-set(url("./heading-corner-40-1x.webp") 1x,url("./heading-corner-40-2x.webp") 2x,url("./heading-corner-40-3x.webp") 3x)}
+}

@@ -61,7 +61,30 @@ async function main(){
   await call('Network.enable');
   await call('Network.setBlockedURLs',{urls:['https://*','http://images.igdb.com/*']});
   await call('Page.enable');
-  const viewport=(width,height)=>call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
+  const viewport=(width,height,dpr=1)=>call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:dpr,mobile:false});
+  // The approved corner arrangement must preserve the original layout at all screen densities.
+  const headingViewports=[[1920,1080,1],[1280,900,2],[768,900,1],[640,900,2],[375,667,3],[320,568,1]];
+  async function verifyHeading(width,page){
+    const character=page==='games'?'vaal':'medi';
+    const card=page==='games'?'.game-card:not(.skeleton-card)':'.post-card';
+    const size=width>=1024?66:width<=359?40:width<=640?52:56;
+    const result=await evaluate(`(()=>{const h=document.querySelector('#app>.section-head'),a=h.querySelector('.heading-mascot-${character}'),t=h.querySelector('h1'),c=h.querySelector('.compact-counts,#post-count'),r=e=>e.getBoundingClientRect(),hr=r(h),ar=r(a),tr=r(t),cr=r(c),s=getComputedStyle(a),p=getComputedStyle(h,'::before');return {height:hr.height,width:ar.width,artHeight:ar.height,left:ar.left-hr.left,artRight:ar.right,titleLeft:tr.left,titleRight:tr.right,countLeft:cr.left,countRight:cr.right,barRight:hr.right,artBottom:ar.bottom,barBottom:hr.bottom,titleFits:t.scrollWidth<=t.clientWidth+1,overflow:document.documentElement.scrollWidth>innerWidth+1,position:s.backgroundPosition,image:s.backgroundImage,count:document.querySelectorAll('.heading-mascot').length,hidden:a.getAttribute('aria-hidden')==='true',cornerCrosses:hr.left+parseFloat(p.left)>ar.left&&hr.left+parseFloat(p.left)<ar.right,headerCollision:[...document.querySelectorAll('.site-header .brand,.site-header nav')].some(e=>{const er=r(e);return ar.left<er.right&&ar.right>er.left&&ar.top<er.bottom&&ar.bottom>er.top})}})()`);
+    assert.equal(result.height,width<=640?54:50);
+    assert.ok(result.count===1&&result.hidden&&Math.abs(result.left)<=1&&result.width>=32&&Math.abs(result.artHeight-result.width)<1&&result.cornerCrosses&&!result.headerCollision,JSON.stringify(result));
+    assert.ok(result.titleFits&&!result.overflow&&result.artRight<=result.titleLeft+1&&result.titleRight<=result.countLeft+1&&result.countRight<=result.barRight+1&&result.artBottom<=result.barBottom+1,JSON.stringify(result));
+    assert.ok(result.position.startsWith(page==='games'?'0%':'100%')&&result.image.includes('image-set('));
+    for(const density of [1,2,3]){
+      const sprite='heading-corner-'+size+'-'+density+'x.webp',px=size*density;
+      assert.ok(result.image.includes(sprite),result.image);
+      assert.ok(await evaluate('(()=>{const i=new Image();i.src="./assets/'+sprite+'";return i.decode().then(()=>i.naturalWidth==='+2*px+'&&i.naturalHeight==='+px+')})()'));
+    }
+    const geo=`JSON.stringify(['#app>.section-head','.filters',${JSON.stringify(card)}].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [r.x,r.y,r.width,r.height]}))`;
+    const before=await evaluate(geo);
+    await evaluate('document.querySelector(".heading-mascot").style.display="none"');
+    assert.equal(await evaluate(geo),before,'Header mascot changed section/filter/card geometry');
+    await evaluate('document.querySelector(".heading-mascot").style.display=""');
+    console.log('Heading mascot',width,page,JSON.stringify(result));
+  }
   const base='http://127.0.0.1:'+server.address().port+'/index.html';
   await viewport(1280,900);
   const origin=base.replace(/index\.html$/,'');
@@ -77,6 +100,7 @@ async function main(){
   await call('Page.navigate',{url:origin+'games/blasphemous/'});
   await waitFor('!!document.querySelector(".seo-price-table")');
   assert.equal(await evaluate('document.querySelectorAll(".seo-price-table tbody tr").length'),4);
+  assert.ok(await evaluate('!document.querySelector(".heading-mascot")'));
   await viewport(375,667);await delay(100);
   assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1'),'static page mobile overflow');
   await viewport(1280,900);
@@ -90,8 +114,9 @@ async function main(){
   assert.ok(await evaluate('getComputedStyle(document.querySelector(".section-head h1"),"::before").content.includes("GAME CATALOG")'));
   assert.equal((await fetch(origin+'assets/site-cover-approved.svg')).status,200);
   assert.ok(await evaluate('!!document.querySelector(".list-quick #g-sale")&&!!document.querySelector(".list-quick #g-favoriteOnly")'));
-  for(const [width,height] of [[1280,900],[768,900],[375,667],[320,568]]){
-    await viewport(width,height);await delay(100);
+  for(const [width,height,dpr] of headingViewports){
+    await viewport(width,height,dpr);await delay(100);
+    await verifyHeading(width,'games');
     const m=await evaluate(`(()=>{const c=document.querySelector('.game-card');return {overflow:document.documentElement.scrollWidth>innerWidth+1,first:c.getBoundingClientRect().bottom};})()`);
     assert.ok(!m.overflow&&m.first<=height,width+'px list first view '+JSON.stringify(m));
     assert.ok(await evaluate('(()=>{const s=getComputedStyle(document.body,"::before"),c=document.querySelector(".game-card"),a=document.querySelector(".site-nav-icon");return s.backgroundImage.includes("site-map-original.svg")&&Math.abs(Number(s.opacity)-(innerWidth<=640?.24:.14))<.001&&parseFloat(getComputedStyle(c).borderTopLeftRadius)===8&&c.querySelectorAll(".card-offer").length===4&&a.getBoundingClientRect().width>0})()'));
@@ -144,6 +169,11 @@ async function main(){
   await evaluate('location.hash="#blog"');
   await waitFor('document.querySelectorAll(".post-card").length>0&&document.documentElement.dataset.sitePage==="blog"');
   assert.ok(await evaluate('!document.querySelector(".blog-rss")&&document.querySelectorAll("footer .feed-links a").length===7&&getComputedStyle(document.querySelector(".section-head h1"),"::before").content.includes("MEVA JOURNAL")'));
+  for(const [width,height,dpr] of headingViewports){
+    await viewport(width,height,dpr);await delay(100);
+    await verifyHeading(width,'blog');
+  }
+  await viewport(1280,900);
   await evaluate('location.hash="#home"');
   await waitFor('document.querySelectorAll(".game-card").length>10&&location.hash==="#games"');
   await evaluate('document.querySelector(".game-card .game-cover-wrap a").click()');

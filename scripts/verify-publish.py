@@ -15,6 +15,7 @@ ARTICLE_ID = re.compile(r"\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]*")
 SHA = re.compile(r"[0-9a-f]{64}")
 COMMIT = re.compile(r"[0-9a-f]{40}")
 FIXED = {"index.html", "data/posts/index.json", "data/games.json", "feed.xml", "assets/app.js", "assets/style.css", "assets/site-design.css", "assets/site-approved-logo.svg", "assets/site-map-original.svg", "assets/site-cover-approved.svg", "assets/vaal-zero.webp", "assets/medi-zero.webp"}
+FIXED |= {f"assets/heading-corner-{size}-{density}x.webp" for size in (40, 52, 56, 66) for density in (1, 2, 3)}
 
 
 def digest(data):
