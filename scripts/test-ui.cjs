@@ -65,14 +65,14 @@ async function main(){
   // The approved corner arrangement must preserve the original layout at all screen densities.
   const headingViewports=[[1920,1080,1],[1280,900,2],[768,900,1],[640,900,2],[375,667,3],[320,568,1]];
   async function verifyHeading(width,page){
-    const character=page==='games'?'vaal':'medi';
+    const character=page==='games'?'medi':'vaal';
     const card=page==='games'?'.game-card:not(.skeleton-card)':'.post-card';
     const size=width>=1024?66:width<=359?40:width<=640?52:56;
     const result=await evaluate(`(()=>{const h=document.querySelector('#app>.section-head'),a=h.querySelector('.heading-mascot-${character}'),t=h.querySelector('h1'),c=h.querySelector('.compact-counts,#post-count'),r=e=>e.getBoundingClientRect(),hr=r(h),ar=r(a),tr=r(t),cr=r(c),s=getComputedStyle(a),p=getComputedStyle(h,'::before');return {height:hr.height,width:ar.width,artHeight:ar.height,left:ar.left-hr.left,artRight:ar.right,titleLeft:tr.left,titleRight:tr.right,countLeft:cr.left,countRight:cr.right,barRight:hr.right,artBottom:ar.bottom,barBottom:hr.bottom,titleFits:t.scrollWidth<=t.clientWidth+1,overflow:document.documentElement.scrollWidth>innerWidth+1,position:s.backgroundPosition,image:s.backgroundImage,count:document.querySelectorAll('.heading-mascot').length,hidden:a.getAttribute('aria-hidden')==='true',cornerCrosses:hr.left+parseFloat(p.left)>ar.left&&hr.left+parseFloat(p.left)<ar.right,headerCollision:[...document.querySelectorAll('.site-header .brand,.site-header nav')].some(e=>{const er=r(e);return ar.left<er.right&&ar.right>er.left&&ar.top<er.bottom&&ar.bottom>er.top})}})()`);
     assert.equal(result.height,width<=640?54:50);
     assert.ok(result.count===1&&result.hidden&&Math.abs(result.left)<=1&&result.width>=32&&Math.abs(result.artHeight-result.width)<1&&result.cornerCrosses&&!result.headerCollision,JSON.stringify(result));
     assert.ok(result.titleFits&&!result.overflow&&result.artRight<=result.titleLeft+1&&result.titleRight<=result.countLeft+1&&result.countRight<=result.barRight+1&&result.artBottom<=result.barBottom+1,JSON.stringify(result));
-    assert.ok(result.position.startsWith(page==='games'?'0%':'100%')&&result.image.includes('image-set('));
+    assert.ok(result.position.startsWith(page==='games'?'100%':'0%')&&result.image.includes('image-set('));
     for(const density of [1,2,3]){
       const sprite='heading-corner-'+size+'-'+density+'x.webp',px=size*density;
       assert.ok(result.image.includes(sprite),result.image);
@@ -99,15 +99,32 @@ async function main(){
   assert.ok(sitemap.includes('/games/blasphemous/')&&sitemap.includes('/articles/'));
   await call('Page.navigate',{url:origin+'games/blasphemous/'});
   await waitFor('!!document.querySelector(".seo-price-table")');
+  assert.deepEqual(await evaluate('[...document.querySelectorAll("nav .site-nav-label")].map(a=>a.textContent)'),['ブログ','ゲーム一覧']);
+  assert.ok(await evaluate('document.querySelector("nav a:last-child").hash==="#games"'));
   assert.equal(await evaluate('document.querySelectorAll(".seo-price-table tbody tr").length'),4);
   assert.ok(await evaluate('!document.querySelector(".heading-mascot")'));
   await viewport(375,667);await delay(100);
   assert.ok(await evaluate('document.documentElement.scrollWidth<=innerWidth+1'),'static page mobile overflow');
   await viewport(1280,900);
   await call('Page.navigate',{url:base});
+  await waitFor('document.querySelectorAll(".post-card:not(.skeleton-card)").length>0&&document.documentElement.dataset.sitePage==="blog"');
+  assert.equal(await evaluate('location.hash'),'');
+  assert.equal(await evaluate('document.querySelector("[data-nav=blog]").getAttribute("aria-current")'),'page');
+  assert.deepEqual(await evaluate('[...document.querySelectorAll("nav [data-nav]")].map(a=>a.dataset.nav)'),['blog','games']);
+  assert.ok(await evaluate('!!document.querySelector(".heading-mascot-vaal")'));
+  for(const [width,height] of [[1280,900],[375,667],[320,568]]){
+    await viewport(width,height);await delay(100);
+    assert.ok(await evaluate('document.querySelector("[data-nav=blog]").getBoundingClientRect().left<document.querySelector("[data-nav=games]").getBoundingClientRect().left'));
+  }
+  await viewport(1280,900);
+  await evaluate('document.querySelector("[data-nav=games]").click()');
   await waitFor('document.querySelectorAll(".game-card").length>10');
   assert.equal(await evaluate('document.querySelector("[data-nav=games]").getAttribute("aria-current")'),'page');
-  assert.deepEqual(await evaluate('[...document.querySelectorAll("nav [data-nav]")].map(a=>a.dataset.nav)'),['games','blog']);
+  assert.ok(await evaluate('!!document.querySelector(".heading-mascot-medi")'));
+  await evaluate('document.querySelector(".brand").click()');
+  await waitFor('!!document.querySelector(".heading-mascot-vaal")&&location.hash==="#blog"');
+  await evaluate('document.querySelector("[data-nav=games]").click()');
+  await waitFor('document.querySelectorAll(".game-card").length>10');
   assert.equal(await evaluate('document.querySelectorAll("footer .feed-links a").length'),7);
   assert.ok(await evaluate('document.documentElement.dataset.theme==="light"&&getComputedStyle(document.documentElement).colorScheme==="light"&&!document.querySelector(".theme-control")&&!!document.querySelector(".site-approved-logo")'));
   assert.ok(await evaluate('getComputedStyle(document.querySelector(".game-card .thumb")).backgroundImage.includes("site-cover-approved.svg")&&getComputedStyle(document.querySelector(".game-card .thumb"),"::after").content==="none"'));
