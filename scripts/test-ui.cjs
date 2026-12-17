@@ -75,7 +75,7 @@ async function main(){
     assert.ok(result.position.startsWith(page==='games'?'100%':'0%')&&result.image.includes('image-set('));
     for(const density of [1,2,3]){
       const sprite='heading-corner-'+size+'-'+density+'x.webp',px=size*density;
-      assert.ok(result.image.includes(sprite),result.image);
+      assert.ok(result.image.includes(sprite+'?v=1.30.2'),result.image);
       assert.ok(await evaluate('(()=>{const i=new Image();i.src="./assets/'+sprite+'";return i.decode().then(()=>i.naturalWidth==='+2*px+'&&i.naturalHeight==='+px+')})()'));
     }
     const geo=`JSON.stringify(['#app>.section-head','.filters',${JSON.stringify(card)}].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [r.x,r.y,r.width,r.height]}))`;
