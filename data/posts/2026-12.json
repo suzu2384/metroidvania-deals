@@ -1,5 +1,169 @@
 [
   {
+    "id": "2026-12-18-sales",
+    "date": "2026-12-18",
+    "title": "【12月18日】メトロイドヴァニアの新着セール8作品・最大75%OFF",
+    "tags": [
+      "セール情報",
+      "Xbox"
+    ],
+    "summary": "Xbox 8作品。最大75%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月18日に確認した、新規掲載・追加値下げのセール8作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "biomorph",
+      "grime-2",
+      "mars-2120",
+      "mio-memories-in-orbit",
+      "primal-planet",
+      "shadow-labyrinth",
+      "ultros",
+      "voidwrought"
+    ],
+    "entries": [
+      {
+        "gameId": "biomorph",
+        "title": "バイオモーフ",
+        "description": "倒した敵に変身し、その能力で未踏の場所を開拓する。手描きの世界を巡り、街を再建する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1527,
+            "discount": 35,
+            "regular": 2350,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/44oq44kk44kq44oi44o844ov/9p6z7cr81sh4",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grime-2",
+        "title": "GRIME II",
+        "description": "敵を吸収して得たモールドや触手を使い、奇妙な文明が広がる世界と秘密の道を探索する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 2177,
+            "discount": 33,
+            "regular": 3250,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/grime-ii/9n1hcmvbcv3s",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mars-2120",
+        "title": "MARS 2120",
+        "description": "火星の施設を舞台にした探索型アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1175,
+            "discount": 50,
+            "regular": 2350,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/mars-2120/9pf9x63p8gsl",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mio-memories-in-orbit",
+        "title": "MIO: Memories in Orbit",
+        "description": "ロボットMIOが巨大宇宙船を探索。壁登りや浮遊などの能力を獲得して、失われた記憶をたどる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1617,
+            "discount": 30,
+            "regular": 2310,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/mio-memories-in-orbit/9np86k57sqm3",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "primal-planet",
+        "title": "Primal Planet",
+        "description": "原始時代とSFを組み合わせた探索型アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1997,
+            "discount": 15,
+            "regular": 2350,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/primal-planet/9nq63xhlg0s1",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "shadow-labyrinth",
+        "title": "シャドウラビリンス",
+        "description": "パックマンの要素を取り入れた異世界探索アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1584,
+            "discount": 60,
+            "regular": 3960,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/shadow-labyrinth/9nxxng1062m1",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ultros",
+        "title": "ULTROS",
+        "description": "サイケデリックな宇宙世界で戦闘と植物育成を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 725,
+            "discount": 75,
+            "regular": 2900,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/ultros/9n38w9wn089l",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "voidwrought",
+        "title": "Voidwrought",
+        "description": "異形の世界を探索し、遺物と能力を集める。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 675,
+            "discount": 70,
+            "regular": 2250,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/voidwrought/9p7cfjs2dd3v",
+            "checkedAt": "2026-12-18T06:56:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-18T06:56:00+09:00"
+  },
+  {
     "id": "2026-12-17-sales",
     "date": "2026-12-17",
     "title": "【12月17日】メトロイドヴァニアの新着セール4作品・最大60%OFF",

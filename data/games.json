@@ -476,7 +476,18 @@
     "description": "異形の世界を探索し、遺物と能力を集める。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 675,
+        "discount": 70,
+        "regular": 2250,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/voidwrought/9p7cfjs2dd3v",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Voidwrought",
     "igdbId": 288487,
     "igdbImageId": "coag73"
@@ -542,6 +553,16 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2386310/?cc=jp",
         "checkedAt": "2026-12-09T07:24:14+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 725,
+        "discount": 75,
+        "regular": 2900,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/ultros/9n38w9wn089l",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
         "memberOnly": false
       }
     ],
@@ -886,6 +907,16 @@
         "url": "https://store.steampowered.com/app/1859430/?cc=jp",
         "checkedAt": "2026-12-11T06:55:15+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1584,
+        "discount": 60,
+        "regular": 3960,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/shadow-labyrinth/9nxxng1062m1",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Shadow Labyrinth"
@@ -1043,7 +1074,18 @@
     "description": "原始時代とSFを組み合わせた探索型アクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1997,
+        "discount": 15,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/primal-planet/9nq63xhlg0s1",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Primal Planet",
     "igdbId": 243924,
     "igdbImageId": "coa6u1"
@@ -1152,7 +1194,18 @@
     "description": "火星の施設を舞台にした探索型アクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1175,
+        "discount": 50,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/mars-2120/9pf9x63p8gsl",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "MARS 2120",
     "igdbId": 154293,
     "igdbImageId": "co98qz"
@@ -2901,5 +2954,68 @@
     "igdbQuery": "The Guise",
     "igdbId": 123960,
     "igdbImageId": "co1wn8"
+  },
+  {
+    "id": "biomorph",
+    "title": "バイオモーフ",
+    "tags": [],
+    "description": "倒した敵に変身し、その能力で未踏の場所を開拓する。手描きの世界を巡り、街を再建する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1527,
+        "discount": 35,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/44oq44kk44kq44oi44o844ov/9p6z7cr81sh4",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "BIOMORPH"
+  },
+  {
+    "id": "grime-2",
+    "title": "GRIME II",
+    "tags": [],
+    "description": "敵を吸収して得たモールドや触手を使い、奇妙な文明が広がる世界と秘密の道を探索する。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 2177,
+        "discount": 33,
+        "regular": 3250,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/grime-ii/9n1hcmvbcv3s",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "GRIME II"
+  },
+  {
+    "id": "mio-memories-in-orbit",
+    "title": "MIO: Memories in Orbit",
+    "tags": [],
+    "description": "ロボットMIOが巨大宇宙船を探索。壁登りや浮遊などの能力を獲得して、失われた記憶をたどる。",
+    "color": "#578a89",
+    "symbol": "◇",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1617,
+        "discount": 30,
+        "regular": 2310,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/mio-memories-in-orbit/9np86k57sqm3",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    ],
+    "igdbQuery": "MIO: Memories in Orbit"
   }
 ]
