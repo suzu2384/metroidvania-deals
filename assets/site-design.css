@@ -247,13 +247,14 @@
   :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot-medi){--corner-inset:45px}
   :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:66px;background-image:url("./heading-corner-66-1x.webp?v=1.30.2");background-image:image-set(url("./heading-corner-66-1x.webp?v=1.30.2") 1x,url("./heading-corner-66-2x.webp?v=1.30.2") 2x,url("./heading-corner-66-3x.webp?v=1.30.2") 3x)}
 }
-@media(max-width:640px){
-  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:38px;--corner-shift:8px;column-gap:4px}
-  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot-medi){--corner-inset:34px}
-  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:52px;background-image:url("./heading-corner-52-1x.webp?v=1.30.2");background-image:image-set(url("./heading-corner-52-1x.webp?v=1.30.2") 1x,url("./heading-corner-52-2x.webp?v=1.30.2") 2x,url("./heading-corner-52-3x.webp?v=1.30.2") 3x)}
+@media(max-width:656px){
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:50px;--corner-shift:8px;column-gap:4px;margin-top:16px}
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot-medi){--corner-inset:45px}
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:66px;background-image:url("./heading-corner-66-1x.webp?v=1.30.2");background-image:image-set(url("./heading-corner-66-1x.webp?v=1.30.2") 1x,url("./heading-corner-66-2x.webp?v=1.30.2") 2x,url("./heading-corner-66-3x.webp?v=1.30.2") 3x)}
 }
 @media(max-width:359px){
-  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:28px;--corner-shift:6px;column-gap:3px}
-  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot-medi){--corner-inset:25px}
-  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:40px;background-image:url("./heading-corner-40-1x.webp?v=1.30.2");background-image:image-set(url("./heading-corner-40-1x.webp?v=1.30.2") 1x,url("./heading-corner-40-2x.webp?v=1.30.2") 2x,url("./heading-corner-40-3x.webp?v=1.30.2") 3x)}
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot)>h1::before{font-size:16px}
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot){--corner-inset:41px;--corner-shift:6px;column-gap:3px;margin-top:8px}
+  :root[data-site-design=magazine] #app>.section-head:has(>.heading-mascot-medi){--corner-inset:37px}
+  :root[data-site-design=magazine] #app>.section-head>.heading-mascot{--mascot-size:56px;background-image:url("./heading-corner-56-1x.webp?v=1.30.2");background-image:image-set(url("./heading-corner-56-1x.webp?v=1.30.2") 1x,url("./heading-corner-56-2x.webp?v=1.30.2") 2x,url("./heading-corner-56-3x.webp?v=1.30.2") 3x)}
 }
