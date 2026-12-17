@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-18-sales",
+    "date": "2026-12-18",
+    "title": "【12月18日】メトロイドヴァニアの新着セール8作品・最大75%OFF",
+    "tags": [
+      "セール情報",
+      "Xbox"
+    ],
+    "summary": "Xbox 8作品。最大75%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "biomorph",
+      "grime-2",
+      "mars-2120",
+      "mio-memories-in-orbit",
+      "primal-planet",
+      "shadow-labyrinth",
+      "ultros",
+      "voidwrought"
+    ],
+    "checkedAt": "2026-12-18T06:56:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "ultros",
+      "voidwrought",
+      "shadow-labyrinth"
+    ]
+  },
+  {
     "id": "2026-12-17-sales",
     "date": "2026-12-17",
     "title": "【12月17日】メトロイドヴァニアの新着セール4作品・最大60%OFF",

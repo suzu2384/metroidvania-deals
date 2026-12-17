@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "mars-2120",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "price": 1175,
+        "discount": 50,
+        "regular": 2350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

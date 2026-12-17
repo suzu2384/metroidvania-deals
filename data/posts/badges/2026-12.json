@@ -495,5 +495,47 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-18-sales": {
+    "biomorph": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "grime-2": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "mars-2120": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "mio-memories-in-orbit": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "primal-planet": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "shadow-labyrinth": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "ultros": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "voidwrought": {
+      "Xbox": {
+        "type": "new"
+      }
+    }
   }
 }

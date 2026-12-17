@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "biomorph",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "price": 1527,
+        "discount": 35,
+        "regular": 2350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

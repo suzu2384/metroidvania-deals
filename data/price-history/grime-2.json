@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "grime-2",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "price": 2177,
+        "discount": 33,
+        "regular": 3250,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -2974,7 +2974,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "BIOMORPH"
+    "igdbQuery": "BIOMORPH",
+    "igdbId": 213287,
+    "igdbImageId": "co7ds6"
   },
   {
     "id": "grime-2",
@@ -2995,7 +2997,9 @@
         "memberOnly": false
       }
     ],
-    "igdbQuery": "GRIME II"
+    "igdbQuery": "GRIME II",
+    "igdbId": 262671,
+    "igdbImageId": "cocsdg"
   },
   {
     "id": "mio-memories-in-orbit",

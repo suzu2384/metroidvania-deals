@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "voidwrought",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "price": 675,
+        "discount": 70,
+        "regular": 2250,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

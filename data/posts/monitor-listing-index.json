@@ -142,6 +142,20 @@
       }
     },
     {
+      "gameId": "biomorph",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1527,
+        "discount": 35,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/44oq44kk44kq44oi44o844ov/9p6z7cr81sh4",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "blade-chimera",
       "date": "2026-12-17",
       "offer": {
@@ -549,6 +563,20 @@
       }
     },
     {
+      "gameId": "grime-2",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 2177,
+        "discount": 33,
+        "regular": 3250,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/grime-ii/9n1hcmvbcv3s",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "guns-of-fury",
       "date": "2026-12-07",
       "offer": {
@@ -773,6 +801,20 @@
       }
     },
     {
+      "gameId": "mars-2120",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1175,
+        "discount": 50,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/mars-2120/9pf9x63p8gsl",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "maseylia-echoes-of-the-past",
       "date": "2026-12-09",
       "offer": {
@@ -826,6 +868,20 @@
         "saleEnd": "2026-12-17T23:00:00+09:00",
         "url": "https://store.steampowered.com/app/940910/?cc=jp",
         "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "mio-memories-in-orbit",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1617,
+        "discount": 30,
+        "regular": 2310,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/mio-memories-in-orbit/9np86k57sqm3",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
         "memberOnly": false
       }
     },
@@ -1012,6 +1068,20 @@
       }
     },
     {
+      "gameId": "primal-planet",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1997,
+        "discount": 15,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/primal-planet/9nq63xhlg0s1",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "prince-of-persia-lost-crown",
       "date": "2026-12-07",
       "offer": {
@@ -1078,6 +1148,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1859430/?cc=jp",
         "checkedAt": "2026-12-11T06:55:15+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "shadow-labyrinth",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1584,
+        "discount": 60,
+        "regular": 3960,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/shadow-labyrinth/9nxxng1062m1",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
         "memberOnly": false
       }
     },
@@ -1251,6 +1335,20 @@
       }
     },
     {
+      "gameId": "ultros",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 725,
+        "discount": 75,
+        "regular": 2900,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/ultros/9n38w9wn089l",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "vernal-edge",
       "date": "2026-12-07",
       "offer": {
@@ -1275,6 +1373,20 @@
         "saleEnd": "2026-12-08T03:00:00+09:00",
         "url": "https://store.steampowered.com/app/720560/?cc=jp",
         "checkedAt": "2026-12-07T07:24:13+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "voidwrought",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Xbox",
+        "price": 675,
+        "discount": 70,
+        "regular": 2250,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/voidwrought/9p7cfjs2dd3v",
+        "checkedAt": "2026-12-18T06:56:00+09:00",
         "memberOnly": false
       }
     },
