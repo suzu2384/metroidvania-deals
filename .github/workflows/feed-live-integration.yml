@@ -2,7 +2,7 @@ name: Live feed integration test
 on:
   push:
     branches: [feed-import-prototype]
-    paths: ['.github/workflows/feed-live-integration.yml']
+    paths: ['.github/workflows/feed-live-integration.yml', 'scripts/assemble-feed-input.cjs']
 permissions:
   contents: read
 jobs:
