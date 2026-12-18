@@ -32,6 +32,11 @@ jobs:
           BUSINESS_DATE: ${{ inputs.business_date }}
         run: |
           node -e 'const fs=require("node:fs"),cp=require("node:child_process");const sha=cp.execFileSync("git",["-C","feed-source","rev-parse","HEAD"],{encoding:"utf8"}).trim();const r=require("./scripts/feed-preflight.cjs").preflight({prod:".",source:"feed-source",date:process.env.BUSINESS_DATE,feedCommit:sha});fs.writeFileSync("feed-input.json",JSON.stringify(r.input),{flag:"wx"})'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r scripts/feed-contract/requirements.txt
+      - run: python scripts/validate-feed-input.py feed-input.json
       - run: node scripts/run-feed-dry-run.cjs feed-input.json feed-preview
       - uses: actions/upload-artifact@v4
         with:

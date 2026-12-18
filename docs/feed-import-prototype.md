@@ -13,3 +13,6 @@ Price coverage and discovery coverage are reported separately. The eleven requir
 
 ## Live dry-run and price-only readiness
 The latest pointer may be partial; priceUpdateReady is separate from discovery completion and never authorizes publication. Preflight checks local origin/main snapshots and JST freshness. The manual live workflow needs a read-only FEED_READ_TOKEN secret for the private feed repository and must be available on the default branch before dispatch. No write permissions or publication. Schema validation, remote-head race protection, and end-to-end verification remain required.
+
+## Trusted contract validation
+The schema and validator are vendored from feed commit 4069238eaeeeb54333e599281ee217f90fcb81df. The production-side dry run validates assembled inputs with this reviewed copy, rather than executing code from a newly fetched feed commit. Contract upgrades require review. Live authentication and final publication remain disabled pending integration testing.
