@@ -10,3 +10,5 @@ test('real four-store partial feed: safe replay',()=>{const r=prepareFeedImport(
 test('four-store replay preserves all five member observations separately',()=>{const r=prepareFeedImport(full);assert.equal(r.memberOffers.length,5);assert.equal(r.countMatches,true);assert.equal(r.eligibleForAutomaticPublication,false)});
 
 test('real general sales retain priority over five member discounts',()=>{const r=prepareFeedImport(full);assert.equal(r.memberDecisions.length,5);assert.ok(r.memberDecisions.every(x=>x.decision==='general-sale-priority'));for(const m of r.memberOffers){const o=r.games.find(g=>g.id===m.gameId).offers.find(o=>o.platform==='PS');assert.equal(o.memberOnly,false)}});
+
+test('price and discovery coverage are reported independently for real partial feed',()=>{const r=prepareFeedImport(full);assert.equal(r.priceCoverageComplete,true);assert.equal(r.discoveryCoverageComplete,false);assert.equal(r.eligibleForAutomaticPublication,false)});

@@ -7,3 +7,6 @@ Creates a new directory with games.preview.json, posts.preview.json and report.j
 
 ## Pinned input assembly
 Use authenticated local clones and `node scripts/assemble-feed-input.cjs PROD_CLONE FEED_CLONE FEED_SHA YYYY-MM-DD NEW_INPUT.json`. Only a matching complete pointer is accepted. No network fetch, credentials, or publication is performed. General discounted prices retain priority in the existing single-offer-per-platform model; PS Plus-only discounts may be mapped when the general price is regular and the membership is unambiguous. All membership observations remain in the report. Displaying both prices simultaneously would require a separate catalog/UI change. Schema/CI verification and current-head checks remain required before publication.
+
+## Independent coverage gates
+Price coverage and discovery coverage are reported separately. The eleven required discovery scopes follow the feed repository's 2026-12-18 discovery operations proposal. A partial discovery does not invalidate verified prices, but automatic publication remains disabled until an explicit partial-publication policy and live validation are implemented. Dry-run override always disables automatic publication.
