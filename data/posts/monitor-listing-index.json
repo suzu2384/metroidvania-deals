@@ -156,6 +156,20 @@
       }
     },
     {
+      "gameId": "and-all-would-cry-beware",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 240,
+        "regular": 1200,
+        "discount": 80,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1071510/And_All_Would_Cry_Beware/",
+        "checkedAt": "2026-12-18T14:16:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "astalon",
       "date": "2026-12-18",
       "offer": {
@@ -685,6 +699,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/236090/Dust_An_Elysian_Tail/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "ebenezer-and-the-invisible-world",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 1150,
+        "regular": 2300,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2351120/Ebenezer_and_the_Invisible_World/",
+        "checkedAt": "2026-12-18T14:16:00+09:00",
         "memberOnly": false
       }
     },
@@ -1245,6 +1273,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1674780/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "lootbox-lyfe",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 130,
+        "regular": 520,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1033780/Lootbox_Lyfe/",
+        "checkedAt": "2026-12-18T14:16:00+09:00",
         "memberOnly": false
       }
     },

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "and-all-would-cry-beware",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:16:00+09:00",
+        "price": 240,
+        "discount": 80,
+        "regular": 1200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

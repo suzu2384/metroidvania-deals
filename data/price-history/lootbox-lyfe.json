@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "lootbox-lyfe",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:16:00+09:00",
+        "price": 130,
+        "discount": 75,
+        "regular": 520,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
