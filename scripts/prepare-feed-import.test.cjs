@@ -13,3 +13,5 @@ test('failed observation preserves old price',()=>{const a=fixture(),r=prepareFe
 test('reject mismatched catalog SHA',()=>{const a=fixture();a.master.catalog_sha='c'.repeat(40);assert.throws(()=>prepareFeedImport(a),/SHA mismatch/)});
 test('reject duplicate and invalid URL',()=>{const a=fixture();a.feed.offers.push(a.feed.offers[0]);assert.throws(()=>prepareFeedImport(a),/duplicate/);a.feed.offers.pop();a.feed.offers[0].store_url='https://example.com/app/123/';assert.throws(()=>prepareFeedImport(a),/URL/)});
 test('complete label alone cannot publish',()=>{const a=fixture();a.feed.status='complete';assert.equal(prepareFeedImport(a).eligibleForAutomaticPublication,false)});
+
+test('explicit mismatch dry run never publishes',()=>{const a=fixture();a.master.catalog_sha='c'.repeat(40);a.allowCatalogMismatchForDryRun=true;const r=prepareFeedImport(a);assert.equal(r.catalogMismatch,true);assert.equal(r.eligibleForAutomaticPublication,false);assert.equal(r.observationCount,1)});

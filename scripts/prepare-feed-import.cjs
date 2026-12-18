@@ -6,10 +6,12 @@ const hosts={steam:['store.steampowered.com'],nintendo:['store-jp.nintendo.com']
 const assert=(x,m)=>{if(!x)throw Error(m)};
 const key=x=>x.store+'|'+x.product_id;
 const day=x=>new Date(Date.parse(x)+32400000).toISOString().slice(0,10);
-function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha,masterSha}){
+function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha,masterSha,allowCatalogMismatchForDryRun=false}){
  assert(feed.schema_version==='1.0.0'&&master.schema_version==='1.0.0','unsupported schema');
  assert(feed.business_date===date&&feed.region==='JP'&&feed.currency==='JPY','wrong date/region/currency');
- assert(feed.catalog_sha===catalogSha&&master.catalog_sha===catalogSha&&feed.master_sha===masterSha,'pinned SHA mismatch');
+ assert(feed.catalog_sha===catalogSha&&feed.master_sha===masterSha,'pinned SHA mismatch');
+ const catalogMismatch=master.catalog_sha!==catalogSha;
+ assert(!catalogMismatch||allowCatalogMismatchForDryRun===true,'pinned SHA mismatch');
  const enabled=master.products.filter(x=>x.enabled), byKey=new Map(enabled.map(x=>[key(x),x]));
  assert(byKey.size===enabled.length,'duplicate master key');
  const seen=new Set(), groups=new Map(), held=[];
@@ -38,8 +40,8 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  }
  const missing=enabled.filter(x=>!seen.has(key(x))).map(key);
  const stores=feed.stores||[];
- const complete=feed.status==='complete'&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.status==='complete'&&s.failed_count===0&&s.discovery.length>0&&s.discovery.every(d=>d.status==='complete'))&&held.length===0;
+ const complete=!catalogMismatch&&feed.status==='complete'&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.status==='complete'&&s.failed_count===0&&s.discovery.length>0&&s.discovery.every(d=>d.status==='complete'))&&held.length===0;
  const result=prepareMonitorUpdate({games,monthPosts,history,date,observations});
- return {...result,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:complete&&result.issues.length===0&&result.tagWarnings.length===0};
+ return {...result,catalogMismatch,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:complete&&result.issues.length===0&&result.tagWarnings.length===0};
 }
 module.exports={prepareFeedImport};
