@@ -1,0 +1,45 @@
+'use strict';
+// Offline adapter. No network, writes or publication. Caller must verify pinned Git blobs and schema/CI.
+const {prepareMonitorUpdate}=require('./prepare-monitor-update.cjs');
+const platform={steam:'Steam',nintendo:'Switch',playstation:'PS',xbox:'Xbox'};
+const hosts={steam:['store.steampowered.com'],nintendo:['store-jp.nintendo.com'],playstation:['store.playstation.com'],xbox:['xbox.com','www.xbox.com','microsoft.com','www.microsoft.com']};
+const assert=(x,m)=>{if(!x)throw Error(m)};
+const key=x=>x.store+'|'+x.product_id;
+const day=x=>new Date(Date.parse(x)+32400000).toISOString().slice(0,10);
+function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha,masterSha}){
+ assert(feed.schema_version==='1.0.0'&&master.schema_version==='1.0.0','unsupported schema');
+ assert(feed.business_date===date&&feed.region==='JP'&&feed.currency==='JPY','wrong date/region/currency');
+ assert(feed.catalog_sha===catalogSha&&master.catalog_sha===catalogSha&&feed.master_sha===masterSha,'pinned SHA mismatch');
+ const enabled=master.products.filter(x=>x.enabled), byKey=new Map(enabled.map(x=>[key(x),x]));
+ assert(byKey.size===enabled.length,'duplicate master key');
+ const seen=new Set(), groups=new Map(), held=[];
+ for(const x of feed.offers){
+  const k=key(x);assert(!seen.has(k),'duplicate observation '+k);seen.add(k);
+  const p=byKey.get(k);
+  if(x.catalog_status!=='registered'){held.push({key:k,reason:'candidate requires editorial review'});continue}
+  assert(p&&p.game_id===x.game_id&&p.product_type===x.product_type,'master mismatch '+k);
+  assert(day(x.observed_at)===date,'wrong observation date '+k);
+  const u=new URL(x.store_url);assert(u.protocol==='https:'&&hosts[x.store]?.includes(u.hostname),'invalid store URL '+k);
+  assert(x.store_url===p.store_url||x.store==='steam'&&u.pathname.match(/^\/app\/(\d+)(?:\/|$)/)?.[1]===x.product_id,'URL mismatch '+k);
+  if(x.store==='steam')assert(u.pathname.match(/^\/app\/(\d+)(?:\/|$)/)?.[1]===x.product_id,'Steam ID mismatch '+k);
+  if(!['on_sale','regular_price'].includes(x.sale_status)||!x.pricing||!Number.isInteger(x.pricing.discount_percent)){held.push({key:k,reason:'no verified general price'});continue}
+  const q=x.pricing;assert(Number.isSafeInteger(q.current_price)&&q.current_price>=0&&(q.regular_price===null||Number.isSafeInteger(q.regular_price)&&q.regular_price>=q.current_price)&&q.discount_percent>=0&&q.discount_percent<=100,'invalid pricing '+k);
+  assert((x.sale_status==='on_sale')===(q.discount_percent>0),'sale status mismatch '+k);
+  const g=games.find(g=>g.id===x.game_id);if(!g){held.push({key:k,reason:'unknown catalog game'});continue}
+  const o={platform:platform[x.store],price:q.current_price,regular:q.regular_price,discount:q.discount_percent,saleEnd:x.sale_end.precision==='datetime'?x.sale_end.value:null,url:x.store_url,checkedAt:x.observed_at,memberOnly:false};
+  if(x.sale_start.precision!=='unknown')o.saleStart=x.sale_start.value;
+  const group=x.game_id+'|'+o.platform;const list=groups.get(group)||[];list.push({gameId:x.game_id,offer:o,product:p});groups.set(group,list);
+ }
+ const observations=[];
+ for(const [k,list] of groups){const g=games.find(g=>g.id===list[0].gameId),old=g.offers.find(o=>o.platform===list[0].offer.platform);
+ const match=list.filter(x=>x.offer.url===old?.url||x.offer.platform==='Steam'&&old?.url.match(/\/app\/(\d+)/)?.[1]===x.product.product_id);
+ const chosen=match.length===1?match[0]:!old&&list.length===1&&['base_game','remake','remaster'].includes(list[0].product.product_type)?list[0]:null;
+ if(chosen)observations.push({gameId:chosen.gameId,offer:chosen.offer});else held.push({key:k,reason:'product/edition selection requires review'});
+ }
+ const missing=enabled.filter(x=>!seen.has(key(x))).map(key);
+ const stores=feed.stores||[];
+ const complete=feed.status==='complete'&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.status==='complete'&&s.failed_count===0&&s.discovery.length>0&&s.discovery.every(d=>d.status==='complete'))&&held.length===0;
+ const result=prepareMonitorUpdate({games,monthPosts,history,date,observations});
+ return {...result,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:complete&&result.issues.length===0&&result.tagWarnings.length===0};
+}
+module.exports={prepareFeedImport};
