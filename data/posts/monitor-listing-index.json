@@ -605,6 +605,20 @@
       }
     },
     {
+      "gameId": "clunky-hero",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 170,
+        "regular": 1700,
+        "discount": 90,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1687990/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "cosmos-bit",
       "date": "2026-12-18",
       "offer": {
@@ -615,6 +629,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1823170/Cosmos_Bit/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "crypt-custodian",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 1716,
+        "regular": 2860,
+        "discount": 40,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2394650/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
     },
@@ -1039,6 +1067,20 @@
       }
     },
     {
+      "gameId": "haak",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 736,
+        "regular": 1840,
+        "discount": 60,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1352930/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "haiku-the-robot",
       "date": "2026-12-18",
       "offer": {
@@ -1081,6 +1123,20 @@
       }
     },
     {
+      "gameId": "iconoclasts",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 345,
+        "regular": 2300,
+        "discount": 85,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/393520/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "imp-of-the-sun",
       "date": "2026-12-10",
       "offer": {
@@ -1105,6 +1161,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/421170/Indivisible/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "infernax",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 999,
+        "regular": 2499,
+        "discount": 60,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/374190/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
     },
@@ -1586,6 +1656,20 @@
       }
     },
     {
+      "gameId": "nine-sols",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 1700,
+        "regular": 3400,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1809540/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "noreya-the-gold-project",
       "date": "2026-12-10",
       "offer": {
@@ -1712,6 +1796,20 @@
       }
     },
     {
+      "gameId": "phoenotopia-awakening",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 500,
+        "regular": 2000,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1436590/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "pine-hearts",
       "date": "2026-12-09",
       "offer": {
@@ -1824,6 +1922,20 @@
       }
     },
     {
+      "gameId": "rabi-ribi",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 800,
+        "regular": 2000,
+        "discount": 60,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/400910/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "rusted-moss",
       "date": "2026-12-18",
       "offer": {
@@ -1834,6 +1946,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1772830/?cc=jp",
         "checkedAt": "2026-12-18T08:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "salt-and-sanctuary",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 445,
+        "regular": 1780,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/283640/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
     },
@@ -1992,6 +2118,20 @@
       }
     },
     {
+      "gameId": "tevi",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 1990,
+        "regular": 3980,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2230650/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "the-guise",
       "date": "2026-12-17",
       "offer": {
@@ -2072,6 +2212,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/653060/The_Siege_and_the_Sandfox/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "timespinner",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 650,
+        "regular": 2600,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/368620/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
     },
@@ -2171,6 +2325,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/ultros/9n38w9wn089l",
         "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "unbound-worlds-apart",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 307,
+        "regular": 2050,
+        "discount": 85,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/814680/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
     },

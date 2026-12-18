@@ -3737,7 +3737,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 194821,
+    "igdbImageId": "co4l2s"
   },
   {
     "id": "timespinner",
@@ -3762,7 +3764,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 28952,
+    "igdbImageId": "co24ag"
   },
   {
     "id": "tevi",
@@ -3786,7 +3790,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 237349,
+    "igdbImageId": "co6luj"
   },
   {
     "id": "rabi-ribi",
@@ -3810,7 +3816,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 28545,
+    "igdbImageId": "co4eck"
   },
   {
     "id": "haak",
@@ -3834,7 +3842,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 138242,
+    "igdbImageId": "co2g4k"
   },
   {
     "id": "infernax",
@@ -3858,7 +3868,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 122386,
+    "igdbImageId": "co46fb"
   },
   {
     "id": "salt-and-sanctuary",
@@ -3882,7 +3894,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 7709,
+    "igdbImageId": "cobwoj"
   },
   {
     "id": "crypt-custodian",
@@ -3906,7 +3920,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 252362,
+    "igdbImageId": "co6lf7"
   },
   {
     "id": "iconoclasts",
@@ -3930,7 +3946,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 34705,
+    "igdbImageId": "co2ug9"
   },
   {
     "id": "unbound-worlds-apart",
@@ -3954,7 +3972,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 89597,
+    "igdbImageId": "co1k9c"
   },
   {
     "id": "phoenotopia-awakening",
@@ -3978,7 +3998,9 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 136805,
+    "igdbImageId": "co2n5s"
   },
   {
     "id": "clunky-hero",
@@ -4002,6 +4024,8 @@
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 163820,
+    "igdbImageId": "co3nby"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "salt-and-sanctuary",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "price": 445,
+        "discount": 75,
+        "regular": 1780,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

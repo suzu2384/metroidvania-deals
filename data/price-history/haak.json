@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "haak",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "price": 736,
+        "discount": 60,
+        "regular": 1840,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "tevi",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "price": 1990,
+        "discount": 50,
+        "regular": 3980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

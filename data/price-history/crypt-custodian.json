@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "crypt-custodian",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "price": 1716,
+        "discount": 40,
+        "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "timespinner",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "price": 650,
+        "discount": 75,
+        "regular": 2600,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
