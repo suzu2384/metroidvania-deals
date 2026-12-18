@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "fearmonium",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 237,
+        "discount": 82,
+        "regular": 1320,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-13T06:56:29+09:00",

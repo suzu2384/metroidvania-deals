@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "the-messenger",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 460,
+        "discount": 80,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

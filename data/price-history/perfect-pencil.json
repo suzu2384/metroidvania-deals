@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "perfect-pencil",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 1788,
+        "discount": 40,
+        "regular": 2980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-05T07:16:17+09:00",

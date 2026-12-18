@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "sundered",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 260,
+        "discount": 90,
+        "regular": 2600,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

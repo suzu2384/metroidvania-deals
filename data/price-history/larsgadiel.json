@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "larsgadiel",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 810,
+        "discount": 40,
+        "regular": 1350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-17T06:55:55+09:00",

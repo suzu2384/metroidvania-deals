@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "blaster-master-zero-2",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 498,
+        "discount": 50,
+        "regular": 997,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-16T06:56:15+09:00",

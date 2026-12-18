@@ -500,25 +500,40 @@
     "biomorph": {
       "Xbox": {
         "type": "new"
+      },
+      "Steam": {
+        "type": "new"
       }
     },
     "grime-2": {
       "Xbox": {
+        "type": "new"
+      },
+      "Steam": {
         "type": "new"
       }
     },
     "mars-2120": {
       "Xbox": {
         "type": "new"
+      },
+      "Steam": {
+        "type": "new"
       }
     },
     "mio-memories-in-orbit": {
       "Xbox": {
         "type": "new"
+      },
+      "Steam": {
+        "type": "new"
       }
     },
     "primal-planet": {
       "Xbox": {
+        "type": "new"
+      },
+      "Steam": {
         "type": "new"
       }
     },
@@ -534,6 +549,9 @@
     },
     "voidwrought": {
       "Xbox": {
+        "type": "new"
+      },
+      "Steam": {
         "type": "new"
       }
     },
@@ -591,6 +609,271 @@
       "Steam": {
         "type": "drop",
         "amount": 112
+      }
+    },
+    "8doors": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "9-years-of-shadows": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "afterimage": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "aggelos": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "alwas-awakening": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "alwas-legacy": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "awita-journey-of-hope": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "beaked-buccaneer": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "beholgar-2": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "bioframe-outpost": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero-2": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero-3": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "bo-path-of-the-teal-lotus": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "catmaze": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "chasm": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "cosmos-bit": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "dandara": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "deaths-gambit": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "dust-an-elysian-tail": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "ender-lilies": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "ender-magnolia": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "fearmonium": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "fist-forged-in-shadow-torch": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "fountains": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "frontier-hunter": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "gato-roboto": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "indivisible": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "isles-of-sea-and-sky": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "islets": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "larsgadiel": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "lone-fungus": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "magical-delicacy": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "moonscars": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "odallus-the-dark-call": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "ori-and-the-blind-forest": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "ori-and-the-will-of-the-wisps": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "perfect-pencil": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "plus-ultra-legado": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "pronty": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "stardust-demon": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "sundered": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "teslagrad-2": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "the-last-faith": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "the-messenger": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "the-siege-and-the-sandfox": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "twilight-monk": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "unsighted": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "unworthy": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "witch-and-66-mushrooms": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "wonder-boy-dragons-trap": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "zapling-bygone": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "zau": {
+      "Steam": {
+        "type": "new"
       }
     }
   }

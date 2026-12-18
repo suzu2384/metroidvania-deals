@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "twilight-monk",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 1100,
+        "discount": 50,
+        "regular": 2200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

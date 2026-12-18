@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "bo-path-of-the-teal-lotus",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 1485,
+        "discount": 50,
+        "regular": 2970,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

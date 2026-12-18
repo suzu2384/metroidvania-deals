@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "zau",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 700,
+        "discount": 65,
+        "regular": 2000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

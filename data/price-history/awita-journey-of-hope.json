@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "awita-journey-of-hope",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 560,
+        "discount": 60,
+        "regular": 1400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "witch-and-66-mushrooms",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 400,
+        "discount": 50,
+        "regular": 800,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

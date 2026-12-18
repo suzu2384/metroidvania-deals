@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "unworthy",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 400,
+        "discount": 75,
+        "regular": 1600,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

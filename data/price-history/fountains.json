@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "fountains",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 1140,
+        "discount": 40,
+        "regular": 1900,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-14T06:56:43+09:00",

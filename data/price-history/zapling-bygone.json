@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "zapling-bygone",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 492,
+        "discount": 70,
+        "regular": 1640,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

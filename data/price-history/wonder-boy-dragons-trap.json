@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "wonder-boy-dragons-trap",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 396,
+        "discount": 80,
+        "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

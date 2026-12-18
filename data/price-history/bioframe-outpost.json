@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "bioframe-outpost",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 750,
+        "discount": 50,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-17T06:55:55+09:00",

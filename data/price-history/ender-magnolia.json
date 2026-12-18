@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "ender-magnolia",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 1802,
+        "discount": 45,
+        "regular": 3278,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-08T07:20:33+09:00",

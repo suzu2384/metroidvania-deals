@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "deaths-gambit",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 1165,
+        "discount": 60,
+        "regular": 2914,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

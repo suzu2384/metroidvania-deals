@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "shantae-and-the-seven-sirens",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 3090,
+        "discount": 0,
+        "regular": 3090,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

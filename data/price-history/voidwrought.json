@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "voidwrought",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 575,
+        "discount": 75,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2026-12-18T06:56:00+09:00",

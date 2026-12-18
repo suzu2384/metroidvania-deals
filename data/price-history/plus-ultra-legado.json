@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "plus-ultra-legado",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 255,
+        "discount": 85,
+        "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

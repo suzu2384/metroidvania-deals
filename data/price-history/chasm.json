@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "chasm",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-18T14:15:00+09:00",
+        "price": 307,
+        "discount": 85,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
