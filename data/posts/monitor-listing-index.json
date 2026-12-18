@@ -3,15 +3,15 @@
   "entries": [
     {
       "gameId": "adventure-of-samsara",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 55,
-        "price": 1035,
+        "price": 920,
         "regular": 2300,
-        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "discount": 60,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1292460/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -45,15 +45,15 @@
     },
     {
       "gameId": "aeterna-noctis",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 80,
         "price": 680,
         "regular": 3400,
-        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "discount": 80,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1517970/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -73,43 +73,43 @@
     },
     {
       "gameId": "astalon",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 60,
         "price": 920,
         "regular": 2300,
-        "saleEnd": "2026-12-17T23:00:00+09:00",
+        "discount": 60,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1046400/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "awaken-astral-blade",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "price": 1400,
+        "price": 1150,
+        "regular": 2300,
         "discount": 50,
-        "regular": 2800,
-        "saleEnd": "2026-12-12T03:00:00+09:00",
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1716310/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "axiom-verge",
-      "date": "2026-12-06",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 75,
         "price": 495,
-        "regular": null,
-        "saleEnd": "2026-12-12T03:00:00+09:00",
+        "regular": 1980,
+        "discount": 75,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/332200/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -157,15 +157,15 @@
     },
     {
       "gameId": "blade-chimera",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 1309,
-        "discount": 30,
         "regular": 1870,
-        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "discount": 30,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/2671230/?cc=jp&l=japanese",
-        "checkedAt": "2026-12-17T06:53:43+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -200,15 +200,15 @@
     },
     {
       "gameId": "blasphemous",
-      "date": "2026-12-06",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 90,
         "price": 257,
-        "regular": null,
-        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "regular": 2570,
+        "discount": 90,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/774361/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-18T08:35:00+09:00",
         "memberOnly": false
       }
     },
@@ -228,15 +228,15 @@
     },
     {
       "gameId": "blasphemous-2",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 75,
         "price": 874,
         "regular": 3499,
-        "saleEnd": "2026-12-11T03:00:00+09:00",
+        "discount": 75,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/2114740/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -326,29 +326,29 @@
     },
     {
       "gameId": "castlevania-advance-collection",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 1100,
-        "discount": 50,
         "regular": 2200,
-        "saleEnd": "2026-12-10T03:00:00+09:00",
+        "discount": 50,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1552550/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "castlevania-dominus-collection",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 1925,
-        "discount": 30,
         "regular": 2750,
-        "saleEnd": "2026-12-10T03:00:00+09:00",
+        "discount": 30,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/2369900/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -368,15 +368,15 @@
     },
     {
       "gameId": "dead-cells",
-      "date": "2026-12-06",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 50,
         "price": 1240,
-        "regular": null,
-        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "regular": 2480,
+        "discount": 50,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/588650/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -507,6 +507,20 @@
       }
     },
     {
+      "gameId": "ghost-song",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 990,
+        "regular": 1980,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/347800/?cc=jp",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "gigasword",
       "date": "2026-12-11",
       "offer": {
@@ -522,15 +536,15 @@
     },
     {
       "gameId": "grim-guardians-servants-of-the-dark",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 2420,
-        "discount": 45,
         "regular": 4400,
-        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "discount": 45,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/3253630/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -550,15 +564,15 @@
     },
     {
       "gameId": "grime",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 60,
         "price": 1028,
         "regular": 2570,
-        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "discount": 60,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1123050/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -578,15 +592,29 @@
     },
     {
       "gameId": "guns-of-fury",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 935,
-        "discount": 45,
         "regular": 1700,
-        "saleEnd": "2026-12-10T03:00:00+09:00",
+        "discount": 45,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/3099000/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "haiku-the-robot",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 512,
+        "regular": 2050,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1231880/?cc=jp",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -648,15 +676,15 @@
     },
     {
       "gameId": "la-mulana",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 80,
         "price": 296,
         "regular": 1480,
-        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "discount": 80,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/230700/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -676,15 +704,15 @@
     },
     {
       "gameId": "la-mulana-2",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 60,
         "price": 992,
         "regular": 2480,
-        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "discount": 60,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/835430/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -718,15 +746,15 @@
     },
     {
       "gameId": "laika-aged-through-blood",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 85,
         "price": 345,
         "regular": 2300,
-        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "discount": 85,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1796220/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -816,29 +844,29 @@
     },
     {
       "gameId": "maseylia-echoes-of-the-past",
-      "date": "2026-12-09",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "price": 1075,
-        "discount": 50,
+        "price": 537,
         "regular": 2150,
+        "discount": 75,
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2938870/?cc=jp",
-        "checkedAt": "2026-12-09T07:24:14+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "mega-man-zero-zx-legacy-collection",
-      "date": "2026-12-06",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 67,
         "price": 986,
-        "regular": null,
-        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "regular": 2990,
+        "discount": 67,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/999020/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -859,15 +887,15 @@
     },
     {
       "gameId": "minoria",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "price": 920,
-        "discount": 60,
+        "price": 690,
         "regular": 2300,
-        "saleEnd": "2026-12-17T23:00:00+09:00",
+        "discount": 70,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/940910/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -887,15 +915,15 @@
     },
     {
       "gameId": "momodora-moonlit-farewell",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 1008,
-        "discount": 40,
         "regular": 1680,
-        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "discount": 40,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1747760/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -929,15 +957,15 @@
     },
     {
       "gameId": "momodora-reverie-under-the-moonlight",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 80,
         "price": 196,
         "regular": 980,
-        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "discount": 80,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/428550/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -1097,15 +1125,15 @@
     },
     {
       "gameId": "prince-of-persia-lost-crown",
-      "date": "2026-12-06",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 60,
-        "price": 1672,
-        "regular": null,
-        "saleEnd": "2026-12-18T03:00:00+09:00",
+        "price": 836,
+        "regular": 4180,
+        "discount": 80,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/2751000/?cc=jp",
-        "checkedAt": "2026-12-06T06:46:34+09:00",
+        "checkedAt": "2026-12-18T08:37:00+09:00",
         "memberOnly": false
       }
     },
@@ -1125,15 +1153,15 @@
     },
     {
       "gameId": "rusted-moss",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 60,
         "price": 792,
         "regular": 1980,
-        "saleEnd": "2026-12-15T03:00:00+09:00",
+        "discount": 60,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1772830/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
@@ -1181,15 +1209,15 @@
     },
     {
       "gameId": "souldiers",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 307,
-        "discount": 85,
         "regular": 2050,
-        "saleEnd": "2026-12-08T02:00:00+09:00",
+        "discount": 85,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1419160/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
@@ -1218,6 +1246,34 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/571310/?cc=jp",
         "checkedAt": "2026-12-08T07:20:33+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "supraland",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 299,
+        "regular": 1999,
+        "discount": 85,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/813630/?cc=jp",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "supraland-six-inches-under",
+      "date": "2026-12-18",
+      "offer": {
+        "platform": "Steam",
+        "price": 499,
+        "regular": 1999,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1522870/?cc=jp",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
@@ -1350,29 +1406,29 @@
     },
     {
       "gameId": "vernal-edge",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 345,
-        "discount": 85,
         "regular": 2300,
-        "saleEnd": "2026-12-08T02:00:00+09:00",
+        "discount": 85,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1546710/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "vigil-the-longest-night",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 55,
-        "price": 1014,
+        "price": 902,
         "regular": 2255,
-        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "discount": 60,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/720560/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
@@ -1392,57 +1448,57 @@
     },
     {
       "gameId": "worldless",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 726,
-        "discount": 70,
         "regular": 2420,
-        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "discount": 70,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1898500/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "yars-rising",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 75,
         "price": 850,
         "regular": 3400,
-        "saleEnd": "2026-12-08T03:00:00+09:00",
+        "discount": 75,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/2534370/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "yohane-blaze-in-the-deepblue",
-      "date": "2026-12-07",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
-        "discount": 65,
         "price": 1848,
         "regular": 5280,
-        "saleEnd": "2026-12-17T03:00:00+09:00",
+        "discount": 65,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/2404370/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     },
     {
       "gameId": "yokus-island-express",
-      "date": "2026-12-10",
+      "date": "2026-12-18",
       "offer": {
         "platform": "Steam",
         "price": 410,
-        "discount": 80,
         "regular": 2050,
-        "saleEnd": "2026-12-11T03:00:00+09:00",
+        "discount": 80,
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/334940/?cc=jp",
-        "checkedAt": "2026-12-10T07:21:23+09:00",
+        "checkedAt": "2026-12-18T08:38:00+09:00",
         "memberOnly": false
       }
     }

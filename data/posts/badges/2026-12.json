@@ -536,6 +536,62 @@
       "Xbox": {
         "type": "new"
       }
+    },
+    "adventure-of-samsara": {
+      "Steam": {
+        "type": "drop",
+        "amount": 115
+      }
+    },
+    "awaken-astral-blade": {
+      "Steam": {
+        "type": "drop",
+        "amount": 250
+      }
+    },
+    "ghost-song": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "haiku-the-robot": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "maseylia-echoes-of-the-past": {
+      "Steam": {
+        "type": "drop",
+        "amount": 538
+      }
+    },
+    "minoria": {
+      "Steam": {
+        "type": "drop",
+        "amount": 230
+      }
+    },
+    "prince-of-persia-lost-crown": {
+      "Steam": {
+        "type": "drop",
+        "amount": 836
+      }
+    },
+    "supraland": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "supraland-six-inches-under": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "vigil-the-longest-night": {
+      "Steam": {
+        "type": "drop",
+        "amount": 112
+      }
     }
   }
 }

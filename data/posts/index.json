@@ -2,12 +2,13 @@
   {
     "id": "2026-12-18-sales",
     "date": "2026-12-18",
-    "title": "【12月18日】メトロイドヴァニアの新着セール8作品・最大75%OFF",
+    "title": "【12月18日】メトロイドヴァニアの新着セール43作品・最大90%OFF",
     "tags": [
       "セール情報",
-      "Xbox"
+      "Xbox",
+      "Steam"
     ],
-    "summary": "Xbox 8作品。最大75%OFF。新規掲載・追加値下げの確認結果です。",
+    "summary": "Steam 35作品、Xbox 8作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
     "games": [
       "biomorph",
       "grime-2",
@@ -16,14 +17,49 @@
       "primal-planet",
       "shadow-labyrinth",
       "ultros",
-      "voidwrought"
+      "voidwrought",
+      "adventure-of-samsara",
+      "aeterna-noctis",
+      "astalon",
+      "awaken-astral-blade",
+      "axiom-verge",
+      "blade-chimera",
+      "blasphemous",
+      "blasphemous-2",
+      "castlevania-advance-collection",
+      "castlevania-dominus-collection",
+      "dead-cells",
+      "ghost-song",
+      "grim-guardians-servants-of-the-dark",
+      "grime",
+      "guns-of-fury",
+      "haiku-the-robot",
+      "la-mulana",
+      "la-mulana-2",
+      "laika-aged-through-blood",
+      "maseylia-echoes-of-the-past",
+      "mega-man-zero-zx-legacy-collection",
+      "minoria",
+      "momodora-moonlit-farewell",
+      "momodora-reverie-under-the-moonlight",
+      "prince-of-persia-lost-crown",
+      "rusted-moss",
+      "souldiers",
+      "supraland",
+      "supraland-six-inches-under",
+      "vernal-edge",
+      "vigil-the-longest-night",
+      "worldless",
+      "yars-rising",
+      "yohane-blaze-in-the-deepblue",
+      "yokus-island-express"
     ],
-    "checkedAt": "2026-12-18T06:56:00+09:00",
+    "checkedAt": "2026-12-18T08:38:00+09:00",
     "month": "2026-12",
     "coverGameIds": [
-      "ultros",
-      "voidwrought",
-      "shadow-labyrinth"
+      "blasphemous",
+      "laika-aged-through-blood",
+      "souldiers"
     ]
   },
   {

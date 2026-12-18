@@ -31,6 +31,15 @@
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": "2026-12-18T03:00:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-18T08:35:00+09:00",
+        "price": 257,
+        "discount": 90,
+        "regular": 2570,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
       }
     ],
     "Switch": [
