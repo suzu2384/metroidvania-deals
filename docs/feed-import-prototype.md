@@ -16,3 +16,6 @@ The latest pointer may be partial; priceUpdateReady is separate from discovery c
 
 ## Trusted contract validation
 The schema and validator are vendored from feed commit 4069238eaeeeb54333e599281ee217f90fcb81df. The production-side dry run validates assembled inputs with this reviewed copy, rather than executing code from a newly fetched feed commit. Contract upgrades require review. Live authentication and final publication remain disabled pending integration testing.
+
+## Publication plan (no write)
+preparePublicationPlan checks expected catalog/feed heads, price readiness and discovery policy, and returns only changed canonical game/month files. Partial discovery requires an explicit opt-in. It never authorizes publication, commits, or pushes. The caller must validate schema, freshness and remote heads, then use atomic compare-and-swap when implementing a real publisher. Successful-path testing awaits a suitable full feed.
