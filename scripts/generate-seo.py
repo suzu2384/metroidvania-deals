@@ -200,7 +200,7 @@ def article_page(p, games, version):
     pid = valid_id(p["id"])
     title, url = p["title"], page_url("articles", pid)
     selected = [games[i] for i in generator.cover_game_ids(p) if i in games]
-    image = next((cover(g) for g in selected if cover(g) != FALLBACK), FALLBACK)
+    image = BASE + p["coverImage"] if p.get("articleType") == "comic" and p.get("coverImage") else next((cover(g) for g in selected if cover(g) != FALLBACK), FALLBACK)
     entries = []
     for e in p.get("entries", []):
         gid = valid_id(e["gameId"])
@@ -209,14 +209,16 @@ def article_page(p, games, version):
                        f'<p>{esc(e["description"])}</p>' + price_table(e.get("offers", [])) + "</section>")
     if not entries:
         entries = [f'<p><a href="{rel_url("games", gid)}">{esc(games[gid]["title"])}</a></p>' for gid in p["games"]]
-    body = (f'<a class="back" href="../../articles/">← ブログ一覧</a><article class="detail">'
-            f'<time datetime="{esc(p["date"])}">{esc(p["date"])}</time><h1>{esc(title)}</h1>{tag_html(p["tags"])}'
+    comic = (f'<figure class="comic-figure"><img src="../../{esc(p["comicImage"])}" alt="{esc(p.get("comicAlt") or title)}" '
+             'width="1520" height="3080" decoding="async"></figure>') if p.get("articleType") == "comic" and p.get("comicImage") else ""
+    body = (f'<a class="back" href="../../articles/">← ブログ一覧</a><article class="detail{" comic-article" if comic else ""}">'
+            f'<time datetime="{esc(p.get("publishedAt") or p["date"])}">{esc(p["date"])}</time><h1>{esc(title)}</h1>{tag_html(p["tags"])}'
             f'<p>{esc(p["summary"])}</p>' + "".join(f"<p>{esc(t)}</p>" for t in p.get("body", [])) +
-            f'<p><a class="primary" href="../../#post/{quote(pid, safe="")}">機種別絞り込み・共有機能を開く</a></p>'
+            comic + ("" if comic else f'<p><a class="primary" href="../../#post/{quote(pid, safe="")}">機種別絞り込み・共有機能を開く</a></p>'
             '<h2>掲載作品・掲載時点の価格</h2><p class="note">記事掲載時点の記録です。現在価格は各作品詳細・公式ストアでご確認ください。</p>'
-            + "".join(entries) + "</article>")
+            + "".join(entries)) + "</article>")
     schema = graph({"@type": "BlogPosting", "headline": title, "description": p["summary"], "url": url,
-                    "mainEntityOfPage": url, "datePublished": p["date"], "inLanguage": "ja", "image": image,
+                    "mainEntityOfPage": url, "datePublished": p.get("publishedAt") or p["date"], "inLanguage": "ja", "image": image,
                     "author": {"@type": "Organization", "name": "メヴァディール", "url": BASE},
                     "publisher": {"@type": "Organization", "name": "メヴァディール", "url": BASE}},
                    [("ホーム", BASE), ("ブログ", page_url("articles")), (title, url)])

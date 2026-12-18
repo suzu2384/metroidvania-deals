@@ -49,6 +49,27 @@ def validate_taxonomy(games):
                 print(f"WARNING: Noncanonical game tag: {game['id']}: {name}")
 
 
+def lossless_webp_size(path):
+    data = Path(path).read_bytes()
+    assert data[:4] == b"RIFF" and data[8:16] == b"WEBPVP8L" and data[20] == 0x2f, f"Invalid lossless WebP: {path}"
+    packed = int.from_bytes(data[21:25], "little")
+    return (packed & 0x3fff) + 1, ((packed >> 14) & 0x3fff) + 1
+
+
+def validate_comics(posts):
+    for post in (p for p in posts if p.get("articleType") == "comic"):
+        match = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-comic-(\d{3})", post["id"])
+        assert match and match.group(1) == post["date"], f"Invalid comic article ID: {post['id']}"
+        episode = match.group(2)
+        assert post["title"].startswith(f"【4コマ漫画 第{int(episode)}話】") and "4コマ漫画" in post["tags"], f"Invalid comic title or tag: {post['id']}"
+        image = f"assets/comics/meva-comic-{episode}.webp"
+        cover = f"assets/comics/meva-comic-{episode}-cover.webp"
+        assert post.get("comicImage") == image and post.get("coverImage") == cover, f"Invalid comic paths: {post['id']}"
+        size = lossless_webp_size(image)
+        assert size == (1520, 3080) if episode == "001" else all(n > 0 for n in size), f"Invalid comic dimensions: {image}"
+        assert lossless_webp_size(cover) == (600, 300), f"Invalid comic cover dimensions: {cover}"
+
+
 def main():
     games = load("data/games.json")
     validate_taxonomy(games)
@@ -58,6 +79,7 @@ def main():
     assert len(ids) == len(games), "Duplicate game IDs"
     months = generator.monthly_posts()
     posts = generator.ordered_posts(months)
+    validate_comics(posts)
     assert load("data/posts/monitor-listing-index.json") == generator.monitor_listing_index(posts), "Monitor listing index mismatch"
     assert all(set(p["games"]) <= ids for p in posts), "Unknown game reference"
     assert all(e["gameId"] in ids for p in posts for e in p.get("entries", [])), "Unknown entry game"

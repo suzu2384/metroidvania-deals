@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-18-comic-001",
+    "date": "2026-12-18",
+    "title": "【4コマ漫画 第1話】セールの魔力",
+    "tags": [
+      "4コマ漫画",
+      "MEVA MANGA"
+    ],
+    "summary": "半額のお宝を見つけたヴァール。ついつい欲しいゲームが増えていき……？",
+    "games": [],
+    "checkedAt": null,
+    "month": "2026-12",
+    "coverGameIds": [],
+    "publishedAt": "2026-12-18T20:00:00+09:00",
+    "articleType": "comic",
+    "coverImage": "assets/comics/meva-comic-001-cover.webp",
+    "comicImage": "assets/comics/meva-comic-001.webp",
+    "comicAlt": "半額のお宝を見つけたヴァールとメディの4コマ漫画「セールの魔力」"
+  },
+  {
     "id": "2026-12-18-sales",
     "date": "2026-12-18",
     "title": "【12月18日】メトロイドヴァニアの新着セール111作品・最大90%OFF",

@@ -32,13 +32,22 @@ def monthly_posts():
             datetime.strptime(p["date"], "%Y-%m-%d")
             if p["date"][:7] != path.stem or not re.fullmatch(re.escape(p["date"]) + r"-[a-z0-9][a-z0-9-]*", p["id"]) or p["id"] in seen:
                 raise ValueError(f"Duplicate or mismatched article ID: {p['id']}")
+            if p.get("publishedAt"):
+                published = datetime.fromisoformat(p["publishedAt"])
+                if published.tzinfo is None or published.astimezone(JST).date().isoformat() != p["date"]:
+                    raise ValueError(f"Invalid publication time: {p['id']}")
             seen.add(p["id"])
-        months[path.stem] = sorted(posts, key=lambda p: (p["date"], p["id"]), reverse=True)
+        months[path.stem] = sorted(posts, key=post_sort_key, reverse=True)
     return months
 
 
+def post_sort_key(p):
+    published = p.get("publishedAt") or ""
+    return p["date"], bool(published), published, p["id"]
+
+
 def ordered_posts(months):
-    return sorted((p for rows in months.values() for p in rows), key=lambda p: (p["date"], p["id"]), reverse=True)
+    return sorted((p for rows in months.values() for p in rows), key=post_sort_key, reverse=True)
 
 
 def cover_game_ids(p):
@@ -53,8 +62,12 @@ def cover_game_ids(p):
 
 
 def index_entry(p):
-    return {**{k: p[k] for k in ("id", "date", "title", "tags", "summary", "games")},
-            "checkedAt": p.get("checkedAt"), "month": p["date"][:7], "coverGameIds": cover_game_ids(p)}
+    row = {**{k: p[k] for k in ("id", "date", "title", "tags", "summary", "games")},
+           "checkedAt": p.get("checkedAt"), "month": p["date"][:7], "coverGameIds": cover_game_ids(p)}
+    for key in ("publishedAt", "articleType", "coverImage", "comicImage", "comicAlt"):
+        if p.get(key):
+            row[key] = p[key]
+    return row
 
 
 def search_text(p):
@@ -164,7 +177,7 @@ def rss(posts, filename="feed.xml"):
         ET.SubElement(item, "title").text = title
         ET.SubElement(item, "link").text = BASE + "articles/" + p["id"] + "/"
         ET.SubElement(item, "guid", {"isPermaLink": "true"}).text = url
-        dt = datetime.fromisoformat((p.get("checkedAt") or p["date"] + "T07:00:00+09:00").replace("Z", "+00:00"))
+        dt = datetime.fromisoformat((p.get("publishedAt") or p.get("checkedAt") or p["date"] + "T07:00:00+09:00").replace("Z", "+00:00"))
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=JST)
         ET.SubElement(item, "pubDate").text = format_datetime(dt.astimezone(timezone.utc), usegmt=True)

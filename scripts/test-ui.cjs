@@ -96,6 +96,8 @@ async function main(){
   assert.ok(gameHtml.includes('The Game Kitchen')&&gameHtml.includes('2019-09-10')&&gameHtml.includes('Steam公式商品ページ'));
   assert.equal((await fetch(origin+'games/')).status,200);
   assert.equal((await fetch(origin+'articles/')).status,200);
+  const comicStatic=await (await fetch(origin+'articles/2026-12-18-comic-001/')).text();
+  assert.ok(comicStatic.includes('【4コマ漫画 第1話】セールの魔力')&&comicStatic.includes('../../assets/comics/meva-comic-001.webp')&&comicStatic.includes('MEVA MANGA'));
   const sitemap=await (await fetch(origin+'sitemap.xml')).text();
   assert.ok(sitemap.includes('/games/blasphemous/')&&sitemap.includes('/articles/'));
   await call('Page.navigate',{url:origin+'games/blasphemous/'});
@@ -110,13 +112,23 @@ async function main(){
   await call('Page.navigate',{url:base});
   await waitFor('document.querySelectorAll(".post-card:not(.skeleton-card)").length>0&&document.documentElement.dataset.sitePage==="blog"');
   assert.equal(await evaluate('location.hash'),'');
+  assert.equal(await evaluate('document.querySelector(".post-card:first-child h3").textContent'),'【4コマ漫画 第1話】セールの魔力');
+  assert.equal(await evaluate('document.querySelector(".post-card:first-child .post-cover-label").textContent'),'4コマ漫画 / MEVA MANGA');
+  assert.ok(await evaluate('(()=>{const i=document.querySelector(".post-card:first-child .post-comic-cover");return i.complete&&i.naturalWidth===600&&i.naturalHeight===300})()'));
   assert.equal(await evaluate('document.querySelector("[data-nav=blog]").getAttribute("aria-current")'),'page');
   assert.deepEqual(await evaluate('[...document.querySelectorAll("nav [data-nav]")].map(a=>a.dataset.nav)'),['blog','games']);
   assert.ok(await evaluate('!!document.querySelector(".heading-mascot-vaal")'));
   for(const [width,height] of [[1280,900],[375,667],[320,568]]){
     await viewport(width,height);await delay(100);
     assert.ok(await evaluate('document.querySelector("[data-nav=blog]").getBoundingClientRect().left<document.querySelector("[data-nav=games]").getBoundingClientRect().left'));
+    assert.ok(await evaluate('(()=>{const a=document.querySelector(".post-card:first-child .post-cover-art").getBoundingClientRect(),l=document.querySelector(".post-card:first-child .post-cover-label").getBoundingClientRect();return innerWidth>800||a.right<=l.left+1})()'));
   }
+  await viewport(375,667);
+  await evaluate('location.hash="#post/2026-12-18-comic-001"');
+  await waitFor('document.querySelector(".comic-figure img")?.complete');
+  assert.ok(await evaluate('(()=>{const i=document.querySelector(".comic-figure img"),r=i.getBoundingClientRect();return i.naturalWidth===1520&&i.naturalHeight===3080&&getComputedStyle(i).objectFit==="contain"&&r.width<=document.querySelector("article.detail").clientWidth&&document.documentElement.scrollWidth<=innerWidth+1&&getComputedStyle(document.querySelector("article.detail>time"),"::before").content.includes("MEVA MANGA")})()'));
+  await evaluate('location.hash="#blog"');
+  await waitFor('document.querySelectorAll(".post-card").length>0');
   await viewport(1280,900);
   await evaluate('document.querySelector("[data-nav=games]").click()');
   await waitFor('document.querySelectorAll(".game-card").length>10');

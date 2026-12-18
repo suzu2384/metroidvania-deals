@@ -37,6 +37,7 @@
 :root[data-site-design=magazine][data-site-page=blog] .section-head .muted{color:#fff}
 :root[data-site-design=magazine][data-site-page=article] article.detail>time{display:block;color:var(--print);font-weight:850;border-top:3px solid var(--print);border-bottom:1px solid var(--rule);padding:4px 0;letter-spacing:.07em}
 :root[data-site-design=magazine][data-site-page=article] article.detail>time::before{content:"MEVA JOURNAL / ";font-weight:950}
+:root[data-site-design=magazine][data-site-page=article] article.detail.comic-article>time::before{content:"MEVA MANGA / ";font-weight:950}
 :root[data-site-design=magazine][data-site-page=article] article.detail>h1{border-bottom:3px solid var(--spot);padding-bottom:8px;font-weight:900;color:var(--print)}
 :root[data-site-design=magazine] .game-detail h2,:root[data-site-design=magazine][data-site-page=game] .seo-page .detail h2{border-top:2px solid var(--print);border-bottom:1px solid var(--rule);background:#fff;padding:3px 5px;font-weight:850}
 :root[data-site-design=magazine] .game-detail h2::after,:root[data-site-design=magazine][data-site-page=game] .seo-page .detail h2::after{display:none}
@@ -46,6 +47,7 @@
 :root[data-site-design=magazine] .posts>.post-card:first-child{grid-column:span 2;display:grid;grid-template-columns:minmax(155px,30%) minmax(0,1fr)}
 :root[data-site-design=magazine] .posts>.post-card:first-child .post-cover{height:100%;min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:10px;gap:8px;border-bottom:0;border-right:3px solid var(--spot)}
 :root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-art{height:84px;justify-content:center;gap:3px}
+:root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-comic .post-cover-art{width:100%}
 :root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-art .thumb{width:min(31%,60px);height:84px}
 :root[data-site-design=magazine] .posts>.post-card:first-child .post-cover-label{flex:0;text-align:center;font-size:12px}
 :root[data-site-design=magazine] .posts>.post-card:first-child h3{font-size:24px}

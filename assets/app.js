@@ -313,6 +313,9 @@ function loadSearchMonth(month){
   return searchMonths.get(month);
 }
 function articleCover(p){
+  if(p.articleType==='comic'&&p.coverImage){
+    return '<a class="post-cover post-cover-games post-cover-comic" href="./articles/'+encodeURIComponent(p.id)+'/" aria-label="'+esc(p.title)+'"><span class="post-cover-art"><img class="post-comic-cover" src="./'+esc(p.coverImage)+'" alt="" width="600" height="300" loading="lazy" decoding="async"></span><span class="post-cover-label">4コマ漫画 / MEVA MANGA</span></a>';
+  }
   const selected=(p.coverGameIds||[]).map(id=>games.find(g=>g.id===id)).filter(Boolean);
   const label=esc(p.tags[0]||'記事')+' / MEVA JOURNAL';
   return '<a class="post-cover'+(selected.length?' post-cover-games':'')+'" href="./articles/'+encodeURIComponent(p.id)+'/" aria-label="'+esc(p.title)+'">'+(selected.length?'<span class="post-cover-art">'+selected.map(g=>thumb(g)).join('')+'</span><span class="post-cover-label">'+label+'</span>':label)+'</a>';
@@ -345,7 +348,7 @@ async function blogRows(restore=false){
     }
   }
   if(!current())return;
-  list=[...list].sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id));
+  list=[...list].sort((a,b)=>b.date.localeCompare(a.date)||Number(Boolean(b.publishedAt))-Number(Boolean(a.publishedAt))||(b.publishedAt||'').localeCompare(a.publishedAt||'')||b.id.localeCompare(a.id));
   document.querySelector('#post-count').textContent=list.length+' 件';document.querySelector('#post-results').innerHTML=list.length?'<div class="posts">'+list.slice(0,blogLimit).map(p=>'<article class="post-card">'+articleCover(p)+'<div class="post-body"><time datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h3><a href="./articles/'+encodeURIComponent(p.id)+'/">'+esc(p.title)+'</a></h3><p>'+esc(p.summary)+'</p>'+tags(p.tags)+'</div></article>').join('')+'</div>'+(list.length>blogLimit?'<div class="more-posts"><button type="button" class="secondary" id="more-posts">もっと見る（'+Math.min(blogLimit,list.length)+' / '+list.length+'件）</button></div>':''):'<div class="empty">条件に一致する記事がありません。</div>';
   const more=document.querySelector('#more-posts');
   if(more)more.onclick=()=>{blogLimit+=12;blogRows();};
@@ -408,7 +411,8 @@ async function renderPost(id,token){
   catch(e){if(token!==baseRenderToken)return;app.innerHTML='<a class="back" href="'+esc(listHash('blog'))+'">← ブログ一覧</a><div class="empty">記事を読み込めませんでした。<p><button type="button" id="retry-post" class="secondary">再試行</button></p></div>';document.querySelector('#retry-post').onclick=()=>renderPost(id,token);console.error(e);return;}
   if(token!==baseRenderToken)return;
   if(!p)return missing('blog');
-  app.innerHTML='<a class="back" href="'+esc(listHash('blog'))+'">← ブログ一覧</a><article class="detail"><time class="muted" datetime="'+esc(p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+shareBar(p.title,'#post/'+encodeURIComponent(p.id))+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+(Array.isArray(p.entries)?articleEntries(p,badges):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';if(Array.isArray(p.entries))bindArticleFilter(p,badges);}
+  const comic=p.articleType==='comic'&&p.comicImage?'<figure class="comic-figure"><img src="./'+esc(p.comicImage)+'" alt="'+esc(p.comicAlt||p.title)+'" width="1520" height="3080" decoding="async"></figure>':'';
+  app.innerHTML='<a class="back" href="'+esc(listHash('blog'))+'">← ブログ一覧</a><article class="detail'+(comic?' comic-article':'')+'"><time class="muted" datetime="'+esc(p.publishedAt||p.date)+'">'+esc(p.date)+'</time><h1>'+esc(p.title)+'</h1>'+tags(p.tags)+shareBar(p.title,'#post/'+encodeURIComponent(p.id))+p.body.map(t=>'<p>'+esc(t)+'</p>').join('')+comic+(Array.isArray(p.entries)?articleEntries(p,badges):p.games.length?'<h2>紹介作品</h2>'+gameLinks(p.games):'')+'</article>';if(Array.isArray(p.entries))bindArticleFilter(p,badges);}
 const historyCache=new Map();
 function loadPriceHistory(id){
   if(!/^[a-z0-9][a-z0-9_-]*$/.test(id))return Promise.resolve(null);
