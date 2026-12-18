@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "catalog_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "game_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9_-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "candidate_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^candidate-[a-z0-9-]+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "catalog_status": {
+            "enum": [
+              "registered",
+              "candidate"
+            ]
+          },
+          "title_ja": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title_en": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "store": {
+            "enum": [
+              "nintendo",
+              "playstation",
+              "steam",
+              "xbox"
+            ]
+          },
+          "product_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "platforms": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "switch",
+                "ps4",
+                "ps5",
+                "pc",
+                "xbox_one",
+                "xbox_series"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "product_type": {
+            "enum": [
+              "base_game",
+              "remake",
+              "remaster",
+              "collection",
+              "deluxe",
+              "bundle"
+            ]
+          },
+          "store_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "url",
+                "description"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "game_id",
+          "candidate_id",
+          "catalog_status",
+          "title_ja",
+          "title_en",
+          "store",
+          "product_id",
+          "platforms",
+          "product_type",
+          "store_url",
+          "enabled",
+          "evidence"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "catalog_status": {
+                  "const": "registered"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "game_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9_-]*$"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "game_id": {
+                  "type": "null"
+                },
+                "candidate_id": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "catalog_sha",
+    "products"
+  ]
+}
