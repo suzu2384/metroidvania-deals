@@ -1,5 +1,1107 @@
 [
   {
+    "id": "2026-12-19-sales",
+    "date": "2026-12-19",
+    "title": "【12月19日】メトロイドヴァニアの新着セール55作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "PS",
+      "Xbox"
+    ],
+    "summary": "Switch 20作品、PS 12作品、Xbox 32作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月19日に確認した、新規掲載・追加値下げのセール55作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "aeterna-noctis",
+      "afterimage",
+      "alwas-awakening",
+      "alwas-legacy",
+      "axiom-verge",
+      "beaked-buccaneer",
+      "beholgar-2",
+      "biomorph",
+      "bloodstained-ritual-of-the-night",
+      "castlevania-advance-collection",
+      "castlevania-dominus-collection",
+      "dandara",
+      "dead-cells",
+      "deaths-gambit",
+      "deedlit-in-wonder-labyrinth",
+      "ender-lilies",
+      "ender-magnolia",
+      "fearmonium",
+      "forma-8",
+      "fountains",
+      "grim-guardians-servants-of-the-dark",
+      "grime",
+      "imp-of-the-sun",
+      "indivisible",
+      "infernax",
+      "la-mulana",
+      "la-mulana-2",
+      "laika-aged-through-blood",
+      "magical-delicacy",
+      "mandragora-whispers-of-the-witch-tree",
+      "mega-man-zero-zx-legacy-collection",
+      "mio-memories-in-orbit",
+      "momodora-moonlit-farewell",
+      "monster-sanctuary",
+      "moonscars",
+      "never-grave",
+      "ori-and-the-will-of-the-wisps",
+      "outbuddies-dx",
+      "phoenotopia-awakening",
+      "pine-hearts",
+      "prince-of-persia-lost-crown",
+      "queens-domain",
+      "rusted-moss",
+      "silver-pines",
+      "supraland-six-inches-under",
+      "teslagrad-2",
+      "the-guise",
+      "the-knight-witch",
+      "transiruby",
+      "ultros",
+      "unsighted",
+      "worldless",
+      "yohane-blaze-in-the-deepblue",
+      "yokus-island-express",
+      "zapling-bygone"
+    ],
+    "entries": [
+      {
+        "gameId": "aeterna-noctis",
+        "title": "Aeterna Noctis",
+        "description": "精密な足場アクションと広大な探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 780,
+            "discount": 80,
+            "regular": 3900,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/aeterna-noctis/9pdzc7sb4cc1",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "afterimage",
+        "title": "アフターイメージ (Afterimage)",
+        "description": "手描きの広大な世界を探索し、武器や移動能力を獲得しながら物語を進める。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 280,
+            "discount": 90,
+            "regular": 2800,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/afterimage/9n26vc8f7mzt",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "alwas-awakening",
+        "title": "アルワの覚醒",
+        "description": "魔法の杖を使って仕掛けを攻略するレトロ風アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 600,
+            "discount": 40,
+            "regular": 1000,
+            "saleEnd": "2027-01-06T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000014333",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 117,
+            "discount": 90,
+            "regular": 1170,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/alwas-awakening/9n4pwwsqpdcf",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "alwas-legacy",
+        "title": "アルワの遺産",
+        "description": "魔法を使って仕掛けを解くレトロ風探索アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1080,
+            "discount": 40,
+            "regular": 1800,
+            "saleEnd": "2027-01-06T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000035152",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "axiom-verge",
+        "title": "Axiom Verge",
+        "description": "異星世界を舞台に、武器や環境を書き換える能力で探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 550,
+            "discount": 75,
+            "regular": 2200,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/axiom-verge/bxsgs7t2crh1",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "beaked-buccaneer",
+        "title": "Beaked Buccaneer",
+        "description": "海賊を目指すオウムが4つの世界を探索。装備を集めて強化し、分岐した道や宝箱を探す小規模なメトロイドヴァニア。日本語非対応。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 330,
+            "discount": 50,
+            "regular": 660,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP0896-PPSA33079_00-BEAKEDBUCCANEERG",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "beholgar-2",
+        "title": "Beholgar 2",
+        "description": "剣と魔法を使うレトロ風の探索型アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1470,
+            "discount": 30,
+            "regular": 2100,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/beholgar-2/9p91r5hg0r41",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "biomorph",
+        "title": "バイオモーフ",
+        "description": "倒した敵に変身し、その能力で未踏の場所を開拓する。手描きの世界を巡り、街を再建する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1495,
+            "discount": 35,
+            "regular": 2300,
+            "saleEnd": "2027-01-12T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000095404",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "bloodstained-ritual-of-the-night",
+        "title": "Bloodstained: Ritual of the Night（ブラッドステインド: リチュアル・オブ・ザ・ナイト）",
+        "description": "ミリアムが悪魔の城を探索し、多彩な武器やシャードの能力を獲得する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1500,
+            "discount": 75,
+            "regular": 6000,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/bloodstained-ritual-of-the-night/9p9k78101lcw",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "castlevania-advance-collection",
+        "title": "悪魔城ドラキュラ Advance Collection",
+        "description": "ゲームボーイアドバンスの探索型作品を中心としたコレクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1100,
+            "discount": 50,
+            "regular": 2200,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/castlevania-advance-collection/9mxw6jmgncxw",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "castlevania-dominus-collection",
+        "title": "悪魔城ドラキュラ Dominus Collection",
+        "description": "探索型の悪魔城ドラキュラシリーズ3作品を中心に収録したコレクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1925,
+            "discount": 30,
+            "regular": 2750,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/castlevania-dominus-collection/9p07h5jq4r5q",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dandara",
+        "title": "Dandara: Trials of Fear Edition",
+        "description": "壁や床へ飛び移る独特の移動システムで世界を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 338,
+            "discount": 80,
+            "regular": 1690,
+            "saleEnd": "2027-01-04T08:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000004801",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dead-cells",
+        "title": "Dead Cells",
+        "description": "ローグライトの反復プレイと探索を組み合わせる。永続能力を獲得することで進めるルートが増える。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1160,
+            "discount": 60,
+            "regular": 2900,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/dead-cells/bqscns1t8phq",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "deaths-gambit",
+        "title": "Death's Gambit: Afterlife",
+        "description": "死と不死をめぐるダークファンタジーの探索型アクションRPG。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 940,
+            "discount": 60,
+            "regular": 2350,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/deaths-gambit-afterlife/9mv537xvlvxr",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "deedlit-in-wonder-labyrinth",
+        "title": "ロードス島戦記ーディードリット・イン・ワンダーラビリンスー",
+        "description": "風と炎の精霊を切り替えて戦い、スライディングやホバリングを獲得して迷宮の探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1116,
+            "discount": 55,
+            "regular": 2480,
+            "saleEnd": "2027-01-05T02:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000046028",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ender-lilies",
+        "title": "ENDER LILIES: Quietus of the Knights",
+        "description": "白巫女リリィが騎士たちの力を借り、滅びた王国の謎に迫る。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1091,
+            "discount": 60,
+            "regular": 2728,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/ender-lilies-quietus-of-the-knights/9plgrprmtqjt",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ender-magnolia",
+        "title": "ENDER MAGNOLIA: Bloom in the Mist",
+        "description": "調律師ライラックがホムンクルスの力を借り、霧に覆われた国を探索する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1802,
+            "discount": 45,
+            "regular": 3278,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/ender-magnolia-bloom-in-the-mist/9pffs71hnmgg",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "fearmonium",
+        "title": "Fearmonium",
+        "description": "少年の心に芽生えた恐怖症となり、悪夢のような精神世界を探索。独特の能力を使って進む、手描きアートのメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 836,
+            "discount": 60,
+            "regular": 2090,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP0896-PPSA17523_00-FEARMONIUMRATGAM",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "forma-8",
+        "title": "forma.8",
+        "description": "小型探査機で未知の惑星を探索。墜落した探査機から機能を獲得し、爆弾やブーストで道を開く。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 305,
+            "discount": 70,
+            "regular": 1019,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1309-CUSA09982_00-FORMA00000000000",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "fountains",
+        "title": "ファウンテンズ（FOUNTAINS）: 拡張版",
+        "description": "新たな能力や道具を獲得し、つながり合う迷宮の世界を探索するアクションRPG。本編と「Shattered Shape」拡張コンテンツを収録。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1425,
+            "discount": 25,
+            "regular": 1900,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/fountains/9pb5ncphbbd7",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grim-guardians-servants-of-the-dark",
+        "title": "グリム・ガーディアンズ サーヴァント・オブ・ザ・ダーク",
+        "description": "悪魔のメイド姉妹を切り替え、能力やアイテムを駆使して魔王城の再建を目指す。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 2640,
+            "discount": 40,
+            "regular": 4400,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/グリム-ガーディアンズ-サーヴァント-オブ-ザ-ダーク/9n40jc5hntt3",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grime",
+        "title": "GRIME",
+        "description": "異形の世界で敵の能力を取り込みながら探索する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 2030,
+            "discount": 30,
+            "regular": 2900,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/grime/9n6km0c14tv2",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "imp-of-the-sun",
+        "title": "Imp of the Sun",
+        "description": "ペルー文化を基にした手描きの世界を巡り、新しい力を得て探索する2Dアクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 235,
+            "discount": 90,
+            "regular": 2350,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/imp-of-the-sun/9mzg0kq795ns",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "indivisible",
+        "title": "インディヴィジブル 闇を祓う魂たち",
+        "description": "仲間と戦うRPG要素と横スクロール探索を組み合わせた作品。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 412,
+            "discount": 85,
+            "regular": 2750,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/indivisible/9nbfqmp69n1s",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "infernax",
+        "title": "Infernax",
+        "description": "呪われた土地を巡り、装備や魔法を強化しながら怪物と戦う探索型アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1000,
+            "discount": 60,
+            "regular": 2500,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/infernax/9nk7hncg0r8d",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "la-mulana",
+        "title": "LA-MULANA",
+        "description": "遺跡の謎解きと考古学的な探索が特徴のアクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 296,
+            "discount": 80,
+            "regular": 1480,
+            "saleEnd": "2027-01-04T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000029373",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "la-mulana-2",
+        "title": "LA-MULANA 2",
+        "description": "古代遺跡の謎を解きながら探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 643,
+            "discount": 80,
+            "regular": 3218,
+            "saleEnd": "2027-01-04T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000016803",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "laika-aged-through-blood",
+        "title": "Laika: Aged Through Blood",
+        "description": "バイクの操作と射撃を組み合わせた荒野の探索アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 352,
+            "discount": 85,
+            "regular": 2350,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/laika-aged-through-blood/9p26vhdg66pj",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "magical-delicacy",
+        "title": "マジカルデリカシー",
+        "description": "食材の収集と料理、街の探索を組み合わせた作品。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1450,
+            "discount": 50,
+            "regular": 2900,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/magical-delicacy/9pcrbqg481q1",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mandragora-whispers-of-the-witch-tree",
+        "title": "Mandragora: Whispers of the Witch Tree",
+        "description": "二段ジャンプなどの移動能力で道を開き、荒廃した世界を探索するソウルライクアクションRPG。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 2200,
+            "discount": 60,
+            "regular": 5500,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-jp/games/store/-/9PDK46P3PTQM",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mega-man-zero-zx-legacy-collection",
+        "title": "ロックマン ゼロ＆ゼクス ダブルヒーローコレクション",
+        "description": "6作品を収録したコレクション。「ゼクス」「ゼクス アドベント」では能力獲得によって探索範囲が広がる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 986,
+            "discount": 67,
+            "regular": 2990,
+            "saleEnd": "2026-12-20T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0102-CUSA15015_00-MMZZLC0000000001",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": true
+          },
+          {
+            "platform": "Xbox",
+            "price": 986,
+            "discount": 67,
+            "regular": 2990,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/ロックマン-ゼロゼクス-ダブルヒーローコレクション/c46k1sm5wkkl",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mio-memories-in-orbit",
+        "title": "MIO: Memories in Orbit",
+        "description": "ロボットMIOが巨大宇宙船を探索。壁登りや浮遊などの能力を獲得して、失われた記憶をたどる。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1617,
+            "discount": 30,
+            "regular": 2310,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000111479",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "momodora-moonlit-farewell",
+        "title": "Momodora: 月影のエンドロール",
+        "description": "新たな能力と紋章を使い、悪魔に脅かされた世界を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1176,
+            "discount": 30,
+            "regular": 1680,
+            "saleEnd": "2027-01-04T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000082120",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "monster-sanctuary",
+        "title": "Monster Sanctuary",
+        "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 512,
+            "discount": 75,
+            "regular": 2050,
+            "saleEnd": "2027-01-13T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000033947",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 410,
+            "discount": 80,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/a/9mzns9nz97pf",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "moonscars",
+        "title": "Moonscars",
+        "description": "荒廃した世界で剣と魔法を使う探索型アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 792,
+            "discount": 60,
+            "regular": 1980,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP3864-PPSA08801_00-MOONSCARS000PS5A",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "never-grave",
+        "title": "Never Grave: The Witch and The Curse",
+        "description": "敵への憑依や二段ジャンプを使って探索範囲を広げるメトロイドヴァニア×ローグライト。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1386,
+            "discount": 30,
+            "regular": 1980,
+            "saleEnd": "2026-12-20T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP6360-CUSA51746_00-0756053259517685",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": true
+          }
+        ]
+      },
+      {
+        "gameId": "ori-and-the-will-of-the-wisps",
+        "title": "Ori and the Will of the Wisps",
+        "description": "多彩な移動能力と戦闘スキルを駆使し、広大な世界を冒険する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 787,
+            "discount": 75,
+            "regular": 3150,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/ori-and-the-will-of-the-wisps/9n8cd0xzklp4",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "outbuddies-dx",
+        "title": "アウトバディーズDX",
+        "description": "海底都市を舞台に、武器や能力を獲得して道を切り開く。相棒ロボットとの協力プレイにも対応する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 198,
+            "discount": 90,
+            "regular": 1980,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0211-CUSA20372_00-CHOR00000000011D",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "phoenotopia-awakening",
+        "title": "フェノトピア(Phoenotopia: Awakening)",
+        "description": "少女が町や遺跡を巡り、道具を集めて仕掛けを解く探索型アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1200,
+            "discount": 40,
+            "regular": 2000,
+            "saleEnd": "2027-01-06T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000035217",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 1221,
+            "discount": 40,
+            "regular": 2036,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/phoenotopia-awakening/9npz6ffxxlft",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "pine-hearts",
+        "title": "Pine Hearts",
+        "description": "装備と能力を解放して自然保護区の新たな場所へ進む、穏やかな探索アドベンチャー。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 900,
+            "discount": 40,
+            "regular": 1500,
+            "saleEnd": "2026-12-26T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000105135",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "prince-of-persia-lost-crown",
+        "title": "プリンス オブ ペルシャ 失われた王冠",
+        "description": "時間・空間を操る能力で道を開き、軽快な戦闘と足場アクションを組み合わせて攻略する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 840,
+            "discount": 80,
+            "regular": 4200,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/プリンス-オブ-ペルシャ-失われた王冠/9p4lslg7b8ct",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "queens-domain",
+        "title": "Queen’s Domain |クイーンズ ドメイン",
+        "description": "聖剣による滑空能力を強化し、つながり合う島を探索する一人称アクションRPG。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1880,
+            "discount": 20,
+            "regular": 2350,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000129934",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 2079,
+            "discount": 10,
+            "regular": 2310,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP7107-PPSA38239_00-0207824653085036",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "rusted-moss",
+        "title": "ラスティッド・モス",
+        "description": "伸縮するグラップリングと射撃を使って探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1188,
+            "discount": 40,
+            "regular": 1980,
+            "saleEnd": "2027-01-04T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000067935",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 1584,
+            "discount": 20,
+            "regular": 1980,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP0969-PPSA17361_00-0011226281304057",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "silver-pines",
+        "title": "Silver Pines",
+        "description": "町を舞台に、新たな道具や武器で探索範囲を広げるサバイバルホラー。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 2000,
+            "discount": 20,
+            "regular": 2500,
+            "saleEnd": "2027-01-05T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000130805",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 2000,
+            "discount": 20,
+            "regular": 2500,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/silver-pines/9npj71qqc6q3",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "supraland-six-inches-under",
+        "title": "Supraland Six Inches Under",
+        "description": "地下世界の仕掛けを解く一人称探索アドベンチャー。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 594,
+            "discount": 70,
+            "regular": 1980,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP3864-PPSA13783_00-SUPRALANDSIUP5NA",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "teslagrad-2",
+        "title": "Teslagrad 2",
+        "description": "磁力や電気の能力を使って仕掛けを解く探索アクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 400,
+            "discount": 80,
+            "regular": 2000,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/teslagrad-2/9mv8zpxm6b84",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-guise",
+        "title": "The Guise",
+        "description": "怪物に変身した少年が、ボスから能力を吸収して不気味な世界の隠し通路を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 308,
+            "discount": 60,
+            "regular": 770,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP0896-PPSA10701_00-RATAGAMETHEGUISE",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-knight-witch",
+        "title": "The Knight Witch",
+        "description": "飛行と射撃、カード式魔法を組み合わせる探索アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 205,
+            "discount": 90,
+            "regular": 2050,
+            "saleEnd": "2027-01-13T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000058518",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "transiruby",
+        "title": "トランシルビィ",
+        "description": "サイボーグの少女が、剣とショット、変形能力を使い分けて次元大陸を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 900,
+            "discount": 40,
+            "regular": 1500,
+            "saleEnd": "2027-01-06T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000038355",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 900,
+            "discount": 40,
+            "regular": 1500,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/transiruby/9n5pqqq34bsr",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ultros",
+        "title": "ULTROS",
+        "description": "サイケデリックな宇宙世界で戦闘と植物育成を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 880,
+            "discount": 75,
+            "regular": 3520,
+            "saleEnd": "2027-01-04T08:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000082230",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "unsighted",
+        "title": "UNSIGHTED",
+        "description": "時間制限や装備の選択を伴う見下ろし型探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 836,
+            "discount": 60,
+            "regular": 2090,
+            "saleEnd": "2026-12-21T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP3864-CUSA29757_00-UNSIGHTED000000A",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "worldless",
+        "title": "Worldless",
+        "description": "抽象的な世界を舞台に、タイミングを重視した戦闘と探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 726,
+            "discount": 70,
+            "regular": 2420,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/worldless/9nzvk11drfrz",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yohane-blaze-in-the-deepblue",
+        "title": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
+        "description": "仲間の力や装備のクラフトを使って海底ダンジョンを探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1848,
+            "discount": 65,
+            "regular": 5280,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000068804",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 2112,
+            "discount": 60,
+            "regular": 5280,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/blaze-in-the-deepblue/9nqcqsb1wrc3",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yokus-island-express",
+        "title": "Yoku's Island Express",
+        "description": "ピンボールの仕組みを活かして島を探索する。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 438,
+            "discount": 80,
+            "regular": 2190,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/yokus-island-express/bp63mt1vjv6x",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "zapling-bygone",
+        "title": "Zapling Bygone",
+        "description": "異星の生物を操作し、倒した敵の能力を活用する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 600,
+            "discount": 60,
+            "regular": 1500,
+            "saleEnd": "2026-12-31T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000063573",
+            "checkedAt": "2026-12-19T05:55:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-19T05:55:00+09:00"
+  },
+  {
     "id": "2026-12-18-comic-001",
     "date": "2026-12-18",
     "publishedAt": "2026-12-18T20:00:00+09:00",
