@@ -112,16 +112,29 @@ async function main(){
   await call('Page.navigate',{url:base});
   await waitFor('document.querySelectorAll(".post-card:not(.skeleton-card)").length>0&&document.documentElement.dataset.sitePage==="blog"');
   assert.equal(await evaluate('location.hash'),'');
-  assert.equal(await evaluate('document.querySelector(".post-card:first-child h3").textContent'),'【4コマ漫画 第1話】セールの魔力');
-  assert.equal(await evaluate('document.querySelector(".post-card:first-child .post-cover-label").textContent'),'4コマ漫画 / MEVA MANGA');
-  assert.ok(await evaluate('(()=>{const i=document.querySelector(".post-card:first-child .post-comic-cover");return i.complete&&i.naturalWidth===600&&i.naturalHeight===300})()'));
+  // Check chronological order independently of the comic's position.
+  const postDates=await evaluate('[...document.querySelectorAll(".post-card time")].map(t=>t.dateTime)');
+  assert.ok(postDates.length>0&&postDates.every((d,i)=>i===0||postDates[i-1]>=d),'Posts must be newest first');
+  // Locate the comic by its stable article link, expanding pagination if needed.
+  const comicCard=String.raw`[...document.querySelectorAll('.post-card')].find(c=>c.querySelector('h3 a[href="./articles/2026-12-18-comic-001/"]'))`;
+  while(!await evaluate('!!('+comicCard+')')){
+    assert.ok(await evaluate('!!document.querySelector("#more-posts")'),'Comic article missing from list');
+    const count=await evaluate('document.querySelectorAll(".post-card").length');
+    await evaluate('document.querySelector("#more-posts").click()');
+    await waitFor('document.querySelectorAll(".post-card").length>'+count);
+  }
+  await evaluate('('+comicCard+').scrollIntoView({block:"center"})');
+  await waitFor('('+comicCard+').querySelector(".post-comic-cover")?.complete');
+  assert.equal(await evaluate('('+comicCard+').querySelector("h3").textContent'),'【4コマ漫画 第1話】セールの魔力');
+  assert.equal(await evaluate('('+comicCard+').querySelector(".post-cover-label").textContent'),'4コマ漫画 / MEVA MANGA');
+  assert.ok(await evaluate('(()=>{const i=('+comicCard+').querySelector(".post-comic-cover");return i.complete&&i.naturalWidth===600&&i.naturalHeight===300})()'));
   assert.equal(await evaluate('document.querySelector("[data-nav=blog]").getAttribute("aria-current")'),'page');
   assert.deepEqual(await evaluate('[...document.querySelectorAll("nav [data-nav]")].map(a=>a.dataset.nav)'),['blog','games']);
   assert.ok(await evaluate('!!document.querySelector(".heading-mascot-vaal")'));
   for(const [width,height] of [[1280,900],[375,667],[320,568]]){
     await viewport(width,height);await delay(100);
     assert.ok(await evaluate('document.querySelector("[data-nav=blog]").getBoundingClientRect().left<document.querySelector("[data-nav=games]").getBoundingClientRect().left'));
-    assert.ok(await evaluate('(()=>{const a=document.querySelector(".post-card:first-child .post-cover-art").getBoundingClientRect(),l=document.querySelector(".post-card:first-child .post-cover-label").getBoundingClientRect();return innerWidth>800||a.right<=l.left+1})()'));
+    assert.ok(await evaluate('(()=>{const c=('+comicCard+'),a=c.querySelector(".post-cover-art").getBoundingClientRect(),l=c.querySelector(".post-cover-label").getBoundingClientRect();return innerWidth>800||a.right<=l.left+1})()'));
   }
   await viewport(375,667);
   await evaluate('location.hash="#post/2026-12-18-comic-001"');
