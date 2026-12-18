@@ -839,7 +839,18 @@
     "description": "一人称視点で未知のエリアを探索するアクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 240,
+        "regular": 1200,
+        "discount": 80,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1071510/And_All_Would_Cry_Beware/",
+        "checkedAt": "2026-12-18T14:16:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "And All Would Cry Beware!",
     "igdbId": 117627,
     "igdbImageId": "co2csr",
@@ -990,7 +1001,18 @@
     "description": "幽霊の力を借りながらヴィクトリア朝のロンドンを探索する。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1150,
+        "regular": 2300,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2351120/Ebenezer_and_the_Invisible_World/",
+        "checkedAt": "2026-12-18T14:16:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Ebenezer and the Invisible World",
     "igdbId": 244457,
     "igdbImageId": "co6m28"
@@ -1539,7 +1561,18 @@
     "description": "移動能力を獲得して探索範囲を広げるアクション。",
     "color": "#578a89",
     "symbol": "◇",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 130,
+        "regular": 520,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1033780/Lootbox_Lyfe/",
+        "checkedAt": "2026-12-18T14:16:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbQuery": "Lootbox Lyfe+"
   },
   {
