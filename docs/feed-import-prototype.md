@@ -1,2 +1,6 @@
 # Feed import prototype
 Offline adapter only; not connected to monitoring or deployment. Invoke prepareFeedImport with verified schema v1 inputs, pinned catalog/master SHAs and existing listing history. Partial runs can produce a dry-run result but cannot qualify for automatic publication. Caller must independently verify Git blob provenance, schema, CI, latest pointer, freshness and discovery scope. Candidate registration, member-only pricing, ambiguous editions and unavailable products require review. Date-only sale ends are not converted to timestamps. No files are written. Tests and integration are required before activation.
+
+## Offline replay command
+`node scripts/run-feed-dry-run.cjs scripts/fixtures/feed-import-dec18-four-stores.json feed-preview`
+Creates a new directory with games.preview.json, posts.preview.json and report.json. Never overwrites an existing directory or authorizes publication. CI uploads the preview for review. Input is an assembled pinned fixture, not a live feed fetch. Member offers are reported separately and require editorial handling until production mapping is implemented.

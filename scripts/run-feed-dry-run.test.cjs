@@ -1,0 +1,4 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const {run}=require('./run-feed-dry-run.cjs');
+test('offline CLI writes isolated previews and refuses overwrite',()=>{const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'feed-test-'));try{const input=path.join(__dirname,'fixtures/feed-import-dec18-four-stores.json'),out=path.join(tmp,'preview'),before=fs.readFileSync(input);const r=run(input,out);assert.equal(r.publicationAuthorized,false);assert.equal(r.memberOffers.length,5);assert.ok(fs.existsSync(path.join(out,'games.preview.json')));assert.ok(fs.existsSync(path.join(out,'posts.preview.json')));assert.equal(JSON.parse(fs.readFileSync(path.join(out,'report.json'))).publicationAuthorized,false);assert.throws(()=>run(input,out),/EEXIST/);assert.deepEqual(fs.readFileSync(input),before)}finally{fs.rmSync(tmp,{recursive:true,force:true})}});
