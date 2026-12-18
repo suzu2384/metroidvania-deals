@@ -6,7 +6,7 @@ const hosts={steam:['store.steampowered.com'],nintendo:['store-jp.nintendo.com']
 const assert=(x,m)=>{if(!x)throw Error(m)};
 const key=x=>x.store+'|'+x.product_id;
 // Explicit catalog-equivalent editions; never automatically accept unrelated bundles.
-const equivalent=new Set(['playstation|JP0101-CUSA28357_00-CASTLEVANIAGAMES','xbox|9mxw6jmgncxw','nintendo|D70010000065728','playstation|JP0101-PPSA15645_00-DOMINUSCOLLECTIO','xbox|9p07h5jq4r5q','playstation|JP0102-CUSA15015_00-MMZZLC0000000001','xbox|c46k1sm5wkkl']);
+const equivalent=new Set(["nintendo|D70010000047293","xbox|9mw9469v91lm","steam|387290","nintendo|D70010000018711","nintendo|D70010000011565","playstation|UP2388-CUSA07282_00-JPPS400000000001","xbox|9p6qqg59n2p3",'playstation|JP0101-CUSA28357_00-CASTLEVANIAGAMES','xbox|9mxw6jmgncxw','nintendo|D70010000065728','playstation|JP0101-PPSA15645_00-DOMINUSCOLLECTIO','xbox|9p07h5jq4r5q','playstation|JP0102-CUSA15015_00-MMZZLC0000000001','xbox|c46k1sm5wkkl']);
 const day=x=>new Date(Date.parse(x)+32400000).toISOString().slice(0,10);
 function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha,masterSha,allowCatalogMismatchForDryRun=false}){
  assert(feed.schema_version==='1.0.0'&&master.schema_version==='1.0.0','unsupported schema');
@@ -14,6 +14,8 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  assert(feed.catalog_sha===catalogSha&&feed.master_sha===masterSha,'pinned SHA mismatch');
  const catalogMismatch=master.catalog_sha!==catalogSha;
  assert(!catalogMismatch||allowCatalogMismatchForDryRun===true,'pinned SHA mismatch');
+ const excluded=new Set(['xbox|9p5gr743b2dn','playstation|EP5360-PPSA21954_00-0782872315760662']);
+ const excludedOffers=[];
  const enabled=master.products.filter(x=>x.enabled), byKey=new Map(enabled.map(x=>[key(x),x]));
  assert(byKey.size===enabled.length,'duplicate master key');
  const seen=new Set(), groups=new Map(), held=[], memberOffers=[], unavailable=[];
@@ -26,6 +28,7 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
   const u=new URL(x.store_url);assert(u.protocol==='https:'&&hosts[x.store]?.includes(u.hostname),'invalid store URL '+k);
   assert(x.store_url===p.store_url||x.store==='steam'&&u.pathname.match(/^\/app\/(\d+)(?:\/|$)/)?.[1]===x.product_id,'URL mismatch '+k);
   if(x.store==='steam')assert(u.pathname.match(/^\/app\/(\d+)(?:\/|$)/)?.[1]===x.product_id,'Steam ID mismatch '+k);
+  if(excluded.has(k)){excludedOffers.push({key:k,reason:'different multi-game package'});continue}
   for(const member of x.member_pricing||[]){const q=member.pricing;assert(Number.isSafeInteger(q.current_price)&&q.current_price>=0&&Number.isInteger(q.discount_percent)&&q.discount_percent>=0&&q.discount_percent<=100&&(q.regular_price===null||Number.isSafeInteger(q.regular_price)&&q.regular_price>=q.current_price),'invalid member pricing '+k);memberOffers.push({key:k,gameId:x.game_id,membership:member.membership,pricing:q,saleStart:member.sale_start,saleEnd:member.sale_end,observedAt:x.observed_at,url:x.store_url});}
   if(x.sale_status==='not_available'){unavailable.push({key:k,gameId:x.game_id,url:x.store_url});continue}
   if(!['on_sale','regular_price'].includes(x.sale_status)||!x.pricing||!Number.isInteger(x.pricing.discount_percent)){held.push({key:k,reason:'no verified general price'});continue}
@@ -62,6 +65,6 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  const discoveryCoverageComplete=stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>requiredScopes[s.store]?.every(id=>s.discovery.some(d=>d.scope_id===id&&d.status==='complete')));
  const result=prepareMonitorUpdate({games,monthPosts,history,date,observations});
  const priceUpdateReady=priceCoverageComplete&&['complete','partial'].includes(feed.status)&&held.length===0&&memberOffers.length===memberDecisions.length&&result.issues.length===0&&result.tagWarnings.length===0;
- return {...result,priceUpdateReady,priceCoverageComplete,discoveryCoverageComplete,catalogMismatch,countMatches,memberOffers,memberDecisions,unavailable,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:!allowCatalogMismatchForDryRun&&complete&&discoveryCoverageComplete&&result.issues.length===0&&result.tagWarnings.length===0};
+ return {...result,priceUpdateReady,priceCoverageComplete,discoveryCoverageComplete,catalogMismatch,countMatches,memberOffers,memberDecisions,unavailable,excludedOffers,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:!allowCatalogMismatchForDryRun&&complete&&discoveryCoverageComplete&&result.issues.length===0&&result.tagWarnings.length===0};
 }
 module.exports={prepareFeedImport};

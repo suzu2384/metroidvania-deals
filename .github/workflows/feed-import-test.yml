@@ -25,3 +25,4 @@ jobs:
       - run: python -m pip install -r scripts/feed-contract/requirements.txt
       - run: python scripts/validate-feed-input.py scripts/fixtures/feed-import-dec18-four-stores.json
       - run: python scripts/validate-feed-input.py scripts/fixtures/feed-import-dec18-454.json
+      - run: python scripts/validate-feed-input.py scripts/fixtures/feed-import-dec18-006.json
