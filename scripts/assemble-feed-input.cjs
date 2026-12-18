@@ -5,9 +5,9 @@ const sha=x=>{if(!/^[0-9a-f]{40}$/.test(x))throw Error('invalid SHA');return x};
 function read(repo,ref,file){return JSON.parse(execFileSync('git',['-C',repo,'show',sha(ref)+':'+file],{encoding:'utf8',maxBuffer:64*1024*1024}));}
 function assemble(prod,source,feedCommit,date){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(date))throw Error('invalid date');
- const pointer=read(source,feedCommit,'latest-complete.json');
+ const pointer=read(source,feedCommit,'latest.json');
  const file='feeds/'+date.slice(0,4)+'/'+date.slice(5,7)+'/'+date+'.json';
- if(pointer.business_date!==date||pointer.status!=='complete'||pointer.feed_path!==file)throw Error('no complete feed for requested date');
+ if(pointer.business_date!==date||!['complete','partial'].includes(pointer.status)||pointer.feed_path!==file)throw Error('no usable feed for requested date');
  const feed=read(source,feedCommit,file);
  for(const k of ['schema_version','run_id','revision','business_date','status','completed_at'])if(pointer[k]!==feed[k])throw Error('pointer mismatch '+k);
  const catalogSha=sha(feed.catalog_sha),masterSha=sha(feed.master_sha);

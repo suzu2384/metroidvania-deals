@@ -10,3 +10,6 @@ Use authenticated local clones and `node scripts/assemble-feed-input.cjs PROD_CL
 
 ## Independent coverage gates
 Price coverage and discovery coverage are reported separately. The eleven required discovery scopes follow the feed repository's 2026-12-18 discovery operations proposal. A partial discovery does not invalidate verified prices, but automatic publication remains disabled until an explicit partial-publication policy and live validation are implemented. Dry-run override always disables automatic publication.
+
+## Live dry-run and price-only readiness
+The latest pointer may be partial; priceUpdateReady is separate from discovery completion and never authorizes publication. Preflight checks local origin/main snapshots and JST freshness. The manual live workflow needs a read-only FEED_READ_TOKEN secret for the private feed repository and must be available on the default branch before dispatch. No write permissions or publication. Schema validation, remote-head race protection, and end-to-end verification remain required.

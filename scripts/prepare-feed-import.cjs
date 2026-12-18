@@ -58,6 +58,7 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  const priceCoverageComplete=!catalogMismatch&&countMatches&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.failed_count===0)&&feed.offers.filter(x=>byKey.has(key(x))).every(x=>['on_sale','regular_price'].includes(x.sale_status)&&x.pricing&&Number.isInteger(x.pricing.discount_percent));
  const discoveryCoverageComplete=stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>requiredScopes[s.store]?.every(id=>s.discovery.some(d=>d.scope_id===id&&d.status==='complete')));
  const result=prepareMonitorUpdate({games,monthPosts,history,date,observations});
- return {...result,priceCoverageComplete,discoveryCoverageComplete,catalogMismatch,countMatches,memberOffers,memberDecisions,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:!allowCatalogMismatchForDryRun&&complete&&discoveryCoverageComplete&&result.issues.length===0&&result.tagWarnings.length===0};
+ const priceUpdateReady=priceCoverageComplete&&['complete','partial'].includes(feed.status)&&held.length===0&&memberOffers.length===memberDecisions.length&&result.issues.length===0&&result.tagWarnings.length===0;
+ return {...result,priceUpdateReady,priceCoverageComplete,discoveryCoverageComplete,catalogMismatch,countMatches,memberOffers,memberDecisions,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:!allowCatalogMismatchForDryRun&&complete&&discoveryCoverageComplete&&result.issues.length===0&&result.tagWarnings.length===0};
 }
 module.exports={prepareFeedImport};

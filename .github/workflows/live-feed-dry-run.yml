@@ -1,0 +1,39 @@
+name: Live feed dry run
+on:
+  workflow_dispatch:
+    inputs:
+      business_date:
+        description: JST business date (YYYY-MM-DD)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: suzu2384/metroidvania-deals-feed
+          ref: main
+          token: ${{ secrets.FEED_READ_TOKEN }}
+          path: feed-source
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Assemble and preflight pinned input
+        env:
+          BUSINESS_DATE: ${{ inputs.business_date }}
+        run: |
+          node -e 'const fs=require("node:fs"),cp=require("node:child_process");const sha=cp.execFileSync("git",["-C","feed-source","rev-parse","HEAD"],{encoding:"utf8"}).trim();const r=require("./scripts/feed-preflight.cjs").preflight({prod:".",source:"feed-source",date:process.env.BUSINESS_DATE,feedCommit:sha});fs.writeFileSync("feed-input.json",JSON.stringify(r.input),{flag:"wx"})'
+      - run: node scripts/run-feed-dry-run.cjs feed-input.json feed-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-feed-preview
+          path: feed-preview/
