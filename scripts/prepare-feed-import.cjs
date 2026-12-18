@@ -33,17 +33,28 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
   if(x.sale_start.precision!=='unknown')o.saleStart=x.sale_start.value;
   const group=x.game_id+'|'+o.platform;const list=groups.get(group)||[];list.push({gameId:x.game_id,offer:o,product:p});groups.set(group,list);
  }
- const observations=[];
+ const observations=[], memberDecisions=[];
  for(const [k,list] of groups){const g=games.find(g=>g.id===list[0].gameId),old=g.offers.find(o=>o.platform===list[0].offer.platform);
  const match=list.filter(x=>x.offer.url===old?.url||x.offer.platform==='Steam'&&old?.url.match(/\/app\/(\d+)/)?.[1]===x.product.product_id);
  const chosen=match.length===1?match[0]:!old&&list.length===1&&['base_game','remake','remaster'].includes(list[0].product.product_type)?list[0]:null;
- if(chosen)observations.push({gameId:chosen.gameId,offer:chosen.offer});else held.push({key:k,reason:'product/edition selection requires review'});
+ if(chosen){
+ const members=memberOffers.filter(m=>m.key===key(chosen.product));
+ let offer=chosen.offer;
+ if(members.length){
+  if(offer.discount>0){for(const m of members)memberDecisions.push({key:m.key,decision:'general-sale-priority'});}
+  else if(members.length===1&&members[0].membership==='PlayStation Plus'&&offer.platform==='PS'&&members[0].pricing.discount_percent>0&&members[0].pricing.current_price<offer.price){
+   const m=members[0];offer={...offer,price:m.pricing.current_price,regular:m.pricing.regular_price,discount:m.pricing.discount_percent,memberOnly:true,saleEnd:m.saleEnd.precision==='datetime'?m.saleEnd.value:null};delete offer.saleStart;if(m.saleStart.precision!=='unknown')offer.saleStart=m.saleStart.value;
+   memberDecisions.push({key:m.key,decision:'member-only-sale'});
+  }else{held.push({key:k,reason:'membership selection requires review'});}
+ }
+ observations.push({gameId:chosen.gameId,offer});
+ }else held.push({key:k,reason:'product/edition selection requires review'});
  }
  const missing=enabled.filter(x=>!seen.has(key(x))).map(key);
  const stores=feed.stores||[];
  const countMatches=stores.every(s=>{const expected=enabled.filter(p=>p.store===s.store).length;const observed=feed.offers.filter(x=>x.store===s.store&&byKey.has(key(x)));return s.expected_count===expected&&s.checked_count===observed.length&&s.failed_count===observed.filter(x=>x.sale_status==='check_failed').length;});
- const complete=countMatches&&memberOffers.length===0&&!catalogMismatch&&feed.status==='complete'&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.status==='complete'&&s.failed_count===0&&s.discovery.length>0&&s.discovery.every(d=>d.status==='complete'))&&held.length===0;
+ const complete=countMatches&&memberOffers.length===memberDecisions.length&&!catalogMismatch&&feed.status==='complete'&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.status==='complete'&&s.failed_count===0&&s.discovery.length>0&&s.discovery.every(d=>d.status==='complete'))&&held.length===0;
  const result=prepareMonitorUpdate({games,monthPosts,history,date,observations});
- return {...result,catalogMismatch,countMatches,memberOffers,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:complete&&result.issues.length===0&&result.tagWarnings.length===0};
+ return {...result,catalogMismatch,countMatches,memberOffers,memberDecisions,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:complete&&result.issues.length===0&&result.tagWarnings.length===0};
 }
 module.exports={prepareFeedImport};

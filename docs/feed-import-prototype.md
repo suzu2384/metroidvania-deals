@@ -4,3 +4,6 @@ Offline adapter only; not connected to monitoring or deployment. Invoke prepareF
 ## Offline replay command
 `node scripts/run-feed-dry-run.cjs scripts/fixtures/feed-import-dec18-four-stores.json feed-preview`
 Creates a new directory with games.preview.json, posts.preview.json and report.json. Never overwrites an existing directory or authorizes publication. CI uploads the preview for review. Input is an assembled pinned fixture, not a live feed fetch. Member offers are reported separately and require editorial handling until production mapping is implemented.
+
+## Pinned input assembly
+Use authenticated local clones and `node scripts/assemble-feed-input.cjs PROD_CLONE FEED_CLONE FEED_SHA YYYY-MM-DD NEW_INPUT.json`. Only a matching complete pointer is accepted. No network fetch, credentials, or publication is performed. General discounted prices retain priority in the existing single-offer-per-platform model; PS Plus-only discounts may be mapped when the general price is regular and the membership is unambiguous. All membership observations remain in the report. Displaying both prices simultaneously would require a separate catalog/UI change. Schema/CI verification and current-head checks remain required before publication.
