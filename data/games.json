@@ -3713,5 +3713,295 @@
       }
     ],
     "igdbQuery": "MIO: Memories in Orbit"
+  },
+  {
+    "id": "nine-sols",
+    "title": "九日ナインソール",
+    "tags": [
+      "パリィ",
+      "高難度",
+      "手描き"
+    ],
+    "description": "東洋風の世界を探索し、敵の攻撃を弾く戦闘と能力の獲得で道を切り開く。",
+    "color": "#526b80",
+    "symbol": "九",
+    "igdbQuery": "Nine Sols",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1700,
+        "regular": 3400,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1809540/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "timespinner",
+    "title": "Timespinner",
+    "tags": [
+      "時間操作",
+      "ドット絵",
+      "ファンタジー"
+    ],
+    "description": "時間を止める能力や魔法を使い、過去と現在を行き来しながらつながった世界を探索する。",
+    "color": "#526b80",
+    "symbol": "時",
+    "igdbQuery": "Timespinner",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 650,
+        "regular": 2600,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/368620/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "tevi",
+    "title": "TEVI",
+    "tags": [
+      "コンボ戦闘",
+      "探索重視"
+    ],
+    "description": "多彩な装備とコンボを組み合わせ、弾幕をかわしながら広い世界を探索する。",
+    "color": "#526b80",
+    "symbol": "兎",
+    "igdbQuery": "TEVI",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1990,
+        "regular": 3980,
+        "discount": 50,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2230650/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "rabi-ribi",
+    "title": "Rabi-Ribi",
+    "tags": [
+      "高難度",
+      "ドット絵"
+    ],
+    "description": "ウサギの少女と妖精が、能力を集めながら島を探索し、弾幕の激しいボスに挑む。",
+    "color": "#526b80",
+    "symbol": "兎",
+    "igdbQuery": "Rabi-Ribi",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 800,
+        "regular": 2000,
+        "discount": 60,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/400910/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "haak",
+    "title": "荒野のハーク （HAAK）",
+    "tags": [
+      "SF",
+      "移動アクション"
+    ],
+    "description": "荒廃した世界でフックなどの能力を駆使し、障害物を越えて探索範囲を広げる。",
+    "color": "#526b80",
+    "symbol": "鉤",
+    "igdbQuery": "HAAK",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 736,
+        "regular": 1840,
+        "discount": 60,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1352930/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "infernax",
+    "title": "Infernax",
+    "tags": [
+      "ダークファンタジー",
+      "ドット絵"
+    ],
+    "description": "呪われた土地を巡り、装備や魔法を強化しながら怪物と戦う探索型アクション。",
+    "color": "#526b80",
+    "symbol": "騎",
+    "igdbQuery": "Infernax",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 999,
+        "regular": 2499,
+        "discount": 60,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/374190/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "salt-and-sanctuary",
+    "title": "Salt and Sanctuary",
+    "tags": [
+      "ソウルライク",
+      "高難度"
+    ],
+    "description": "不気味な島を探索し、武器や育成の選択を重ねながら強敵に挑む。",
+    "color": "#526b80",
+    "symbol": "塩",
+    "igdbQuery": "Salt and Sanctuary",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 445,
+        "regular": 1780,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/283640/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "crypt-custodian",
+    "title": "Crypt Custodian（クリプトカストディアン)",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "死後の世界で掃除を任された猫が、能力を獲得しながら各地を探索する。",
+    "color": "#526b80",
+    "symbol": "猫",
+    "igdbQuery": "Crypt Custodian",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1716,
+        "regular": 2860,
+        "discount": 40,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2394650/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "iconoclasts",
+    "title": "Iconoclasts",
+    "tags": [
+      "ドット絵",
+      "パズル"
+    ],
+    "description": "整備士の少女が工具を使って仕掛けを解き、各地を探索するアクションアドベンチャー。",
+    "color": "#526b80",
+    "symbol": "機",
+    "igdbQuery": "Iconoclasts",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 345,
+        "regular": 2300,
+        "discount": 85,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/393520/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "unbound-worlds-apart",
+    "title": "Unbound: Worlds Apart",
+    "tags": [
+      "パズル",
+      "足場アクション"
+    ],
+    "description": "異なる性質を持つ世界へのポータルを開き、仕掛けや足場を攻略する。",
+    "color": "#526b80",
+    "symbol": "門",
+    "igdbQuery": "Unbound: Worlds Apart",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 307,
+        "regular": 2050,
+        "discount": 85,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/814680/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "phoenotopia-awakening",
+    "title": "フェノトピア(Phoenotopia: Awakening)",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "description": "少女が町や遺跡を巡り、道具を集めて仕掛けを解く探索型アクション。",
+    "color": "#526b80",
+    "symbol": "旅",
+    "igdbQuery": "Phoenotopia: Awakening",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 500,
+        "regular": 2000,
+        "discount": 75,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1436590/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "clunky-hero",
+    "title": "Clunky Hero",
+    "tags": [
+      "ファンタジー",
+      "探索重視"
+    ],
+    "description": "ほうきを武器にした主人公が、ユーモラスな世界を探索し能力を獲得する。",
+    "color": "#526b80",
+    "symbol": "箒",
+    "igdbQuery": "Clunky Hero",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 170,
+        "regular": 1700,
+        "discount": 90,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1687990/",
+        "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]
