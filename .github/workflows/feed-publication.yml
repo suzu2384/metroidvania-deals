@@ -12,6 +12,7 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: meva-feed-publication
   cancel-in-progress: false
@@ -49,4 +50,8 @@ jobs:
           node scripts/run-feed-publication.cjs . "$RUNNER_TEMP/feed-source" "$BUSINESS_DATE" "$mode" "$RUNNER_TEMP/feed-input.json"
       - name: Push only explicitly authorized commit
         if: inputs.publish
-        run: git push origin HEAD:refs/heads/main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git push origin HEAD:refs/heads/main
+          gh workflow run publish-site.yml --ref main

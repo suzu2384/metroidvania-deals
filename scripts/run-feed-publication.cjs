@@ -7,6 +7,7 @@ const git=(repo,...args)=>execFileSync('git',['-C',repo,...args],{encoding:'utf8
 if(require.main===module){
  const [prod,source,date,mode,output]=process.argv.slice(2);
  if(!['preview','commit'].includes(mode)||!output)throw Error('invalid arguments');
+ if(mode==='commit'&&process.env.FEED_TRIAL_PATH)throw Error('trial feed cannot publish');
  const feedCommit=git(source,'rev-parse','HEAD');
  const {input,result}=preflight({prod,source,date,feedCommit});
  fs.writeFileSync(output,JSON.stringify(input),{flag:'wx'});

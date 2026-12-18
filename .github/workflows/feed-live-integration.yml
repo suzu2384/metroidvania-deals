@@ -1,0 +1,41 @@
+name: Live feed integration test
+on:
+  push:
+    branches: [feed-import-prototype]
+    paths: ['.github/workflows/feed-live-integration.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: suzu2384/metroidvania-deals
+          ref: main
+          path: production
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: suzu2384/metroidvania-deals-feed
+          ref: main
+          token: ${{ secrets.FEED_READ_TOKEN }}
+          path: feed-source
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r scripts/feed-contract/requirements.txt
+      - name: Preview latest full trial against current production
+        env:
+          FEED_TRIAL_PATH: attempts/2026-12-18/2026-12-18-006.json
+        run: node scripts/run-feed-publication.cjs production feed-source 2026-12-18 preview "$RUNNER_TEMP/feed-input.json"
