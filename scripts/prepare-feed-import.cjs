@@ -14,7 +14,7 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  assert(!catalogMismatch||allowCatalogMismatchForDryRun===true,'pinned SHA mismatch');
  const enabled=master.products.filter(x=>x.enabled), byKey=new Map(enabled.map(x=>[key(x),x]));
  assert(byKey.size===enabled.length,'duplicate master key');
- const seen=new Set(), groups=new Map(), held=[], memberOffers=[];
+ const seen=new Set(), groups=new Map(), held=[], memberOffers=[], unavailable=[];
  for(const x of feed.offers){
   const k=key(x);assert(!seen.has(k),'duplicate observation '+k);seen.add(k);
   const p=byKey.get(k);
@@ -25,6 +25,7 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
   assert(x.store_url===p.store_url||x.store==='steam'&&u.pathname.match(/^\/app\/(\d+)(?:\/|$)/)?.[1]===x.product_id,'URL mismatch '+k);
   if(x.store==='steam')assert(u.pathname.match(/^\/app\/(\d+)(?:\/|$)/)?.[1]===x.product_id,'Steam ID mismatch '+k);
   for(const member of x.member_pricing||[]){const q=member.pricing;assert(Number.isSafeInteger(q.current_price)&&q.current_price>=0&&Number.isInteger(q.discount_percent)&&q.discount_percent>=0&&q.discount_percent<=100&&(q.regular_price===null||Number.isSafeInteger(q.regular_price)&&q.regular_price>=q.current_price),'invalid member pricing '+k);memberOffers.push({key:k,gameId:x.game_id,membership:member.membership,pricing:q,saleStart:member.sale_start,saleEnd:member.sale_end,observedAt:x.observed_at,url:x.store_url});}
+  if(x.sale_status==='not_available'){unavailable.push({key:k,gameId:x.game_id,url:x.store_url});continue}
   if(!['on_sale','regular_price'].includes(x.sale_status)||!x.pricing||!Number.isInteger(x.pricing.discount_percent)){held.push({key:k,reason:'no verified general price'});continue}
   const q=x.pricing;assert(Number.isSafeInteger(q.current_price)&&q.current_price>=0&&(q.regular_price===null||Number.isSafeInteger(q.regular_price)&&q.regular_price>=q.current_price)&&q.discount_percent>=0&&q.discount_percent<=100,'invalid pricing '+k);
   assert((x.sale_status==='on_sale')===(q.discount_percent>0),'sale status mismatch '+k);
@@ -55,10 +56,10 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  const countMatches=stores.every(s=>{const expected=enabled.filter(p=>p.store===s.store).length;const observed=feed.offers.filter(x=>x.store===s.store&&byKey.has(key(x)));return s.expected_count===expected&&s.checked_count===observed.length&&s.failed_count===observed.filter(x=>x.sale_status==='check_failed').length;});
  const complete=countMatches&&memberOffers.length===memberDecisions.length&&!catalogMismatch&&feed.status==='complete'&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.status==='complete'&&s.failed_count===0&&s.discovery.length>0&&s.discovery.every(d=>d.status==='complete'))&&held.length===0;
  const requiredScopes={steam:['steam-metroidvania-tag-specials','steam-metroidvania-tag-new-releases'],nintendo:['nintendo-keyword-search','nintendo-new-releases','nintendo-publisher-sales'],playstation:['playstation-keyword-search','playstation-deals','playstation-new-releases'],xbox:['xbox-keyword-search','xbox-deals','xbox-new-releases']};
- const priceCoverageComplete=!catalogMismatch&&countMatches&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.failed_count===0)&&feed.offers.filter(x=>byKey.has(key(x))).every(x=>['on_sale','regular_price'].includes(x.sale_status)&&x.pricing&&Number.isInteger(x.pricing.discount_percent));
+ const priceCoverageComplete=!catalogMismatch&&countMatches&&missing.length===0&&stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>platform[s.store]&&s.failed_count===0)&&feed.offers.filter(x=>byKey.has(key(x))).every(x=>x.sale_status==='not_available'||(['on_sale','regular_price'].includes(x.sale_status)&&x.pricing&&Number.isInteger(x.pricing.discount_percent)));
  const discoveryCoverageComplete=stores.length===4&&new Set(stores.map(s=>s.store)).size===4&&stores.every(s=>requiredScopes[s.store]?.every(id=>s.discovery.some(d=>d.scope_id===id&&d.status==='complete')));
  const result=prepareMonitorUpdate({games,monthPosts,history,date,observations});
  const priceUpdateReady=priceCoverageComplete&&['complete','partial'].includes(feed.status)&&held.length===0&&memberOffers.length===memberDecisions.length&&result.issues.length===0&&result.tagWarnings.length===0;
- return {...result,priceUpdateReady,priceCoverageComplete,discoveryCoverageComplete,catalogMismatch,countMatches,memberOffers,memberDecisions,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:!allowCatalogMismatchForDryRun&&complete&&discoveryCoverageComplete&&result.issues.length===0&&result.tagWarnings.length===0};
+ return {...result,priceUpdateReady,priceCoverageComplete,discoveryCoverageComplete,catalogMismatch,countMatches,memberOffers,memberDecisions,unavailable,held,missing,observationCount:observations.length,eligibleForAutomaticPublication:!allowCatalogMismatchForDryRun&&complete&&discoveryCoverageComplete&&result.issues.length===0&&result.tagWarnings.length===0};
 }
 module.exports={prepareFeedImport};
