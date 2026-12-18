@@ -2,16 +2,18 @@
   {
     "id": "2026-12-18-sales",
     "date": "2026-12-18",
-    "title": "【12月18日】メトロイドヴァニアの新着セール8作品・最大75%OFF",
+    "title": "【12月18日】メトロイドヴァニアの新着セール43作品・最大90%OFF",
     "tags": [
       "セール情報",
-      "Xbox"
+      "Xbox",
+      "Steam"
     ],
-    "summary": "Xbox 8作品。最大75%OFF。新規掲載・追加値下げの確認結果です。",
+    "summary": "Steam 35作品、Xbox 8作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
     "body": [
-      "2026年12月18日に確認した、新規掲載・追加値下げのセール8作品です。掲載日は割引開始日とは限りません。",
+      "2026年12月18日に確認した、新規掲載・追加値下げのセール43作品です。掲載日は割引開始日とは限りません。",
       "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
-      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。",
+      "Steamウィンターセール追記：12月18日朝に既存59商品を確認し、57商品がセール中、2商品が通常価格でした。新規掲載・追加値下げ等の掲載条件を満たす作品を追記しました。終了日は商品ごとの公式表示で2027年1月4日または5日ですが、時刻は未確認のため機種別終了日時には反映していません。追加登録された65商品および新規発見範囲は未確認です。"
     ],
     "games": [
       "biomorph",
@@ -21,7 +23,42 @@
       "primal-planet",
       "shadow-labyrinth",
       "ultros",
-      "voidwrought"
+      "voidwrought",
+      "adventure-of-samsara",
+      "aeterna-noctis",
+      "astalon",
+      "awaken-astral-blade",
+      "axiom-verge",
+      "blade-chimera",
+      "blasphemous",
+      "blasphemous-2",
+      "castlevania-advance-collection",
+      "castlevania-dominus-collection",
+      "dead-cells",
+      "ghost-song",
+      "grim-guardians-servants-of-the-dark",
+      "grime",
+      "guns-of-fury",
+      "haiku-the-robot",
+      "la-mulana",
+      "la-mulana-2",
+      "laika-aged-through-blood",
+      "maseylia-echoes-of-the-past",
+      "mega-man-zero-zx-legacy-collection",
+      "minoria",
+      "momodora-moonlit-farewell",
+      "momodora-reverie-under-the-moonlight",
+      "prince-of-persia-lost-crown",
+      "rusted-moss",
+      "souldiers",
+      "supraland",
+      "supraland-six-inches-under",
+      "vernal-edge",
+      "vigil-the-longest-night",
+      "worldless",
+      "yars-rising",
+      "yohane-blaze-in-the-deepblue",
+      "yokus-island-express"
     ],
     "entries": [
       {
@@ -159,9 +196,604 @@
             "memberOnly": false
           }
         ]
+      },
+      {
+        "gameId": "adventure-of-samsara",
+        "title": "Adventure of Samsara",
+        "description": "死と再生を題材としたピクセルアートの探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 920,
+            "regular": 2300,
+            "discount": 60,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1292460/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "aeterna-noctis",
+        "title": "Aeterna Noctis",
+        "description": "精密な足場アクションと広大な探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 680,
+            "regular": 3400,
+            "discount": 80,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1517970/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "astalon",
+        "title": "アスタロン -地球の涙-",
+        "description": "3人の主人公の能力を切り替えて塔を攻略する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 920,
+            "regular": 2300,
+            "discount": 60,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1046400/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "awaken-astral-blade",
+        "title": "AWAKEN - Astral Blade",
+        "description": "コンボアクションを駆使して異変の起きた世界を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1150,
+            "regular": 2300,
+            "discount": 50,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1716310/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "axiom-verge",
+        "title": "Axiom Verge",
+        "description": "異星世界を舞台に、武器や環境を書き換える能力で探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 495,
+            "regular": 1980,
+            "discount": 75,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/332200/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blade-chimera",
+        "title": "Blade Chimera - ブレードキメラ -",
+        "description": "魔剣で物体を復元し、二段ジャンプなどのスキルを獲得してオオサカの探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1309,
+            "regular": 1870,
+            "discount": 30,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2671230/?cc=jp&l=japanese",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blasphemous",
+        "title": "Blasphemous（ブラスフェマス）",
+        "description": "不気味な宗教世界を巡り、遺物や能力で探索範囲を広げる高難度アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 257,
+            "regular": 2570,
+            "discount": 90,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/774361/?cc=jp",
+            "checkedAt": "2026-12-18T08:35:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blasphemous-2",
+        "title": "ブラスフェマス 2",
+        "description": "多彩な武器と能力を使い分け、宗教的な幻想世界を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 874,
+            "regular": 3499,
+            "discount": 75,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2114740/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "castlevania-advance-collection",
+        "title": "悪魔城ドラキュラ Advance Collection",
+        "description": "ゲームボーイアドバンスの探索型作品を中心としたコレクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1100,
+            "regular": 2200,
+            "discount": 50,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1552550/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "castlevania-dominus-collection",
+        "title": "悪魔城ドラキュラ Dominus Collection",
+        "description": "探索型の悪魔城ドラキュラシリーズ3作品を中心に収録したコレクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1925,
+            "regular": 2750,
+            "discount": 30,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2369900/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dead-cells",
+        "title": "Dead Cells",
+        "description": "ローグライトの反復プレイと探索を組み合わせる。永続能力を獲得することで進めるルートが増える。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1240,
+            "regular": 2480,
+            "discount": 50,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/588650/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ghost-song",
+        "title": "Ghost Song",
+        "description": "未知の衛星を探索し、武器と能力を獲得する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 990,
+            "regular": 1980,
+            "discount": 50,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/347800/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grim-guardians-servants-of-the-dark",
+        "title": "グリム・ガーディアンズ サーヴァント・オブ・ザ・ダーク",
+        "description": "悪魔のメイド姉妹を切り替え、能力やアイテムを駆使して魔王城の再建を目指す。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 2420,
+            "regular": 4400,
+            "discount": 45,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3253630/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grime",
+        "title": "GRIME",
+        "description": "異形の世界で敵の能力を取り込みながら探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1028,
+            "regular": 2570,
+            "discount": 60,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1123050/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "guns-of-fury",
+        "title": "Guns of Fury",
+        "description": "ラン＆ガンと探索型アクションの融合。新しい武器や能力で道を切り開く。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 935,
+            "regular": 1700,
+            "discount": 45,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3099000/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "haiku-the-robot",
+        "title": "Haiku, the Robot",
+        "description": "小さなロボットが機械世界を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 512,
+            "regular": 2050,
+            "discount": 75,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1231880/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "la-mulana",
+        "title": "LA-MULANA",
+        "description": "遺跡の謎解きと考古学的な探索が特徴のアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 296,
+            "regular": 1480,
+            "discount": 80,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/230700/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "la-mulana-2",
+        "title": "LA-MULANA 2",
+        "description": "古代遺跡の謎を解きながら探索範囲を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 992,
+            "regular": 2480,
+            "discount": 60,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/835430/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "laika-aged-through-blood",
+        "title": "Laika: Aged Through Blood",
+        "description": "バイクの操作と射撃を組み合わせた荒野の探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 345,
+            "regular": 2300,
+            "discount": 85,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1796220/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "maseylia-echoes-of-the-past",
+        "title": "Maseylia: Echoes of the Past",
+        "description": "二段ジャンプ、空中ダッシュ、グラップルで立体的な異星世界を探索する3Dメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 537,
+            "regular": 2150,
+            "discount": 75,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2938870/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mega-man-zero-zx-legacy-collection",
+        "title": "ロックマン ゼロ＆ゼクス ダブルヒーローコレクション",
+        "description": "6作品を収録したコレクション。「ゼクス」「ゼクス アドベント」では能力獲得によって探索範囲が広がる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 986,
+            "regular": 2990,
+            "discount": 67,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/999020/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "minoria",
+        "title": "ミノリア",
+        "description": "剣と香の魔法を使って進む探索型アクション。パリィや回避を駆使する戦闘が特徴。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 690,
+            "regular": 2300,
+            "discount": 70,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/940910/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "momodora-moonlit-farewell",
+        "title": "Momodora: 月影のエンドロール",
+        "description": "新たな能力と紋章を使い、悪魔に脅かされた世界を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1008,
+            "regular": 1680,
+            "discount": 40,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1747760/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "momodora-reverie-under-the-moonlight",
+        "title": "Momodora: 月下のレクイエム",
+        "description": "巫女カホが呪いに侵された土地を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 196,
+            "regular": 980,
+            "discount": 80,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/428550/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "prince-of-persia-lost-crown",
+        "title": "プリンス オブ ペルシャ 失われた王冠",
+        "description": "時間・空間を操る能力で道を開き、軽快な戦闘と足場アクションを組み合わせて攻略する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 836,
+            "regular": 4180,
+            "discount": 80,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2751000/?cc=jp",
+            "checkedAt": "2026-12-18T08:37:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "rusted-moss",
+        "title": "ラスティッド・モス",
+        "description": "伸縮するグラップリングと射撃を使って探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 792,
+            "regular": 1980,
+            "discount": 60,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1772830/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "souldiers",
+        "title": "Souldiers",
+        "description": "クラスや装備を選び、幻想世界を探索するアクションRPG。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 307,
+            "regular": 2050,
+            "discount": 85,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1419160/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "supraland",
+        "title": "Supraland",
+        "description": "一人称視点で能力を獲得し、仕掛けを解きながら探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 299,
+            "regular": 1999,
+            "discount": 85,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/813630/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "supraland-six-inches-under",
+        "title": "Supraland Six Inches Under",
+        "description": "地下世界の仕掛けを解く一人称探索アドベンチャー。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 499,
+            "regular": 1999,
+            "discount": 75,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1522870/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "vernal-edge",
+        "title": "Vernal Edge",
+        "description": "浮遊島を巡り、コンボを駆使して戦う探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 345,
+            "regular": 2300,
+            "discount": 85,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1546710/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "vigil-the-longest-night",
+        "title": "ヴィジル・ザ・ロンゲストナイト",
+        "description": "暗い世界を巡り装備や能力を強化する探索型アクションRPG。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 902,
+            "regular": 2255,
+            "discount": 60,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/720560/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "worldless",
+        "title": "Worldless",
+        "description": "抽象的な世界を舞台に、タイミングを重視した戦闘と探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 726,
+            "regular": 2420,
+            "discount": 70,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1898500/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yars-rising",
+        "title": "Yars Rising",
+        "description": "企業施設への潜入とハッキングを組み合わせた探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 850,
+            "regular": 3400,
+            "discount": 75,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2534370/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yohane-blaze-in-the-deepblue",
+        "title": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
+        "description": "仲間の力や装備のクラフトを使って海底ダンジョンを探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1848,
+            "regular": 5280,
+            "discount": 65,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2404370/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yokus-island-express",
+        "title": "Yoku's Island Express",
+        "description": "ピンボールの仕組みを活かして島を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 410,
+            "regular": 2050,
+            "discount": 80,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/334940/?cc=jp",
+            "checkedAt": "2026-12-18T08:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
       }
     ],
-    "checkedAt": "2026-12-18T06:56:00+09:00"
+    "checkedAt": "2026-12-18T08:38:00+09:00"
   },
   {
     "id": "2026-12-17-sales",
