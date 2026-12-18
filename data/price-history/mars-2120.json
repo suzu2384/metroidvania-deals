@@ -2,11 +2,33 @@
   "schemaVersion": 1,
   "gameId": "mars-2120",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2310,
+        "discount": 0,
+        "regular": 2310,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 681,
         "discount": 70,
+        "regular": 2270,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2270,
+        "discount": 0,
         "regular": 2270,
         "memberOnly": false,
         "saleStart": null,

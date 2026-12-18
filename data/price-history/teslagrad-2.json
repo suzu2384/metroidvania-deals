@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "teslagrad-2",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2500,
+        "discount": 0,
+        "regular": 2500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 198,
         "discount": 90,
         "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2500,
+        "discount": 0,
+        "regular": 2500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 400,
+        "discount": 80,
+        "regular": 2000,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

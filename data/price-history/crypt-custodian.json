@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "crypt-custodian",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2860,
+        "discount": 0,
+        "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "price": 1716,
         "discount": 40,
         "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2860,
+        "discount": 0,
+        "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

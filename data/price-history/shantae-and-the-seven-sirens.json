@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "shantae-and-the-seven-sirens",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 5001,
+        "discount": 0,
+        "regular": 5001,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 3090,
         "discount": 0,
         "regular": 3090,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 5000,
+        "discount": 0,
+        "regular": 5000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 3500,
+        "discount": 0,
+        "regular": 3500,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

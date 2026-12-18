@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "zapling-bygone",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1499,
+        "discount": 0,
+        "regular": 1499,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 492,
         "discount": 70,
         "regular": 1640,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 600,
+        "discount": 60,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-31T23:59:00+09:00"
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1500,
+        "discount": 0,
+        "regular": 1500,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "dandara",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1722,
+        "discount": 0,
+        "regular": 1722,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 340,
         "discount": 80,
         "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 338,
+        "discount": 80,
+        "regular": 1690,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-04T08:59:00+09:00"
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1620,
+        "discount": 0,
+        "regular": 1620,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

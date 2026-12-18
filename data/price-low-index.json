@@ -4,7 +4,7 @@
       "platform": "Switch",
       "price": 440,
       "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
+      "checkedAt": "2026-12-19T05:55:00+09:00"
     },
     {
       "platform": "Steam",
@@ -32,7 +32,7 @@
       "platform": "Switch",
       "price": 275,
       "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
+      "checkedAt": "2026-12-19T05:55:00+09:00"
     }
   ],
   "prince-of-persia-lost-crown": [
@@ -55,6 +55,12 @@
       "price": 986,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 986,
+      "memberOnly": false,
+      "checkedAt": "2026-12-19T05:55:00+09:00"
     }
   ],
   "dead-cells": [
@@ -91,22 +97,8 @@
   ],
   "ender-lilies": [
     {
-      "platform": "Switch",
-      "price": 1091,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
-    },
-    {
       "platform": "PS",
       "price": 1091,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
-    }
-  ],
-  "ender-magnolia": [
-    {
-      "platform": "Switch",
-      "price": 1802,
       "memberOnly": false,
       "checkedAt": "2026-12-09T07:24:14+09:00"
     }
@@ -187,12 +179,6 @@
       "price": 205,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
-    },
-    {
-      "platform": "Xbox",
-      "price": 512,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "vernal-edge": [
@@ -231,6 +217,12 @@
       "price": 410,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "Xbox",
+      "price": 410,
+      "memberOnly": false,
+      "checkedAt": "2026-12-19T05:55:00+09:00"
     }
   ],
   "worldless": [
@@ -313,12 +305,6 @@
       "price": 1287,
       "memberOnly": false,
       "checkedAt": "2026-12-09T07:24:14+09:00"
-    },
-    {
-      "platform": "Xbox",
-      "price": 643,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "momodora-reverie-under-the-moonlight": [
@@ -388,7 +374,7 @@
       "platform": "Switch",
       "price": 149,
       "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
+      "checkedAt": "2026-12-19T05:55:00+09:00"
     }
   ],
   "grime": [
@@ -437,14 +423,6 @@
       "price": 690,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    }
-  ],
-  "blast-brigade": [
-    {
-      "platform": "Xbox",
-      "price": 470,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "steamworld-dig-2": [
@@ -497,6 +475,12 @@
   ],
   "mandragora-whispers-of-the-witch-tree": [
     {
+      "platform": "Xbox",
+      "price": 2200,
+      "memberOnly": false,
+      "checkedAt": "2026-12-19T05:55:00+09:00"
+    },
+    {
       "platform": "Steam",
       "price": 1980,
       "memberOnly": false,
@@ -529,6 +513,12 @@
   ],
   "touhou-luna-nights": [
     {
+      "platform": "Switch",
+      "price": 920,
+      "memberOnly": false,
+      "checkedAt": "2026-12-19T05:55:00+09:00"
+    },
+    {
       "platform": "Steam",
       "price": 920,
       "memberOnly": false,
@@ -536,6 +526,12 @@
     }
   ],
   "blade-chimera": [
+    {
+      "platform": "Switch",
+      "price": 1309,
+      "memberOnly": false,
+      "checkedAt": "2026-12-19T05:55:00+09:00"
+    },
     {
       "platform": "Steam",
       "price": 1309,
@@ -549,6 +545,14 @@
       "price": 990,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    }
+  ],
+  "forma-8": [
+    {
+      "platform": "Switch",
+      "price": 100,
+      "memberOnly": false,
+      "checkedAt": "2026-12-19T05:55:00+09:00"
     }
   ]
 }

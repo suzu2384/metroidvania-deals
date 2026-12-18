@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "torii-beyond-the-gates",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1540,
+        "discount": 0,
+        "regular": 1540,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-15T06:54:43+09:00",
@@ -17,6 +28,17 @@
         "price": 2100,
         "discount": 0,
         "regular": 2100,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1490,
+        "discount": 0,
+        "regular": 1490,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

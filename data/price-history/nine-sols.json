@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "nine-sols",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 3410,
+        "discount": 0,
+        "regular": 3410,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "price": 1700,
         "discount": 50,
         "regular": 3400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 3410,
+        "discount": 0,
+        "regular": 3410,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 3500,
+        "discount": 0,
+        "regular": 3500,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

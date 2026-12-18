@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "fearmonium",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 836,
+        "discount": 60,
+        "regular": 2090,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00"
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
@@ -22,6 +33,17 @@
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": "2026-12-22T23:59:00+09:00"
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2000,
+        "discount": 0,
+        "regular": 2000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
       }
     ]
   }

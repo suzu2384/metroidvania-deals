@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "clunky-hero",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1760,
+        "discount": 0,
+        "regular": 1760,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "price": 170,
         "discount": 90,
         "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1699,
+        "discount": 0,
+        "regular": 1699,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

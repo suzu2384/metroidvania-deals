@@ -952,5 +952,305 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-19-sales": {
+    "aeterna-noctis": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "afterimage": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "alwas-awakening": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "alwas-legacy": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "axiom-verge": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "beaked-buccaneer": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "beholgar-2": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "biomorph": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "bloodstained-ritual-of-the-night": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "castlevania-advance-collection": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "castlevania-dominus-collection": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "dandara": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "dead-cells": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "deaths-gambit": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "deedlit-in-wonder-labyrinth": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "ender-lilies": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "ender-magnolia": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "fearmonium": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "forma-8": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "fountains": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "grim-guardians-servants-of-the-dark": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "grime": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "imp-of-the-sun": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "indivisible": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "infernax": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "la-mulana": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "la-mulana-2": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "laika-aged-through-blood": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "magical-delicacy": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "mega-man-zero-zx-legacy-collection": {
+      "PS": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "mio-memories-in-orbit": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "momodora-moonlit-farewell": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "monster-sanctuary": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "drop",
+        "amount": 102
+      }
+    },
+    "moonscars": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "never-grave": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "ori-and-the-will-of-the-wisps": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "outbuddies-dx": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "phoenotopia-awakening": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "pine-hearts": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "prince-of-persia-lost-crown": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "queens-domain": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "rusted-moss": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "silver-pines": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "supraland-six-inches-under": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "teslagrad-2": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "the-guise": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "the-knight-witch": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "transiruby": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "ultros": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "unsighted": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "worldless": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "yohane-blaze-in-the-deepblue": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "yokus-island-express": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "zapling-bygone": {
+      "Switch": {
+        "type": "platform"
+      }
+    }
   }
 }

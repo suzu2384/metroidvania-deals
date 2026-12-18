@@ -39,6 +39,17 @@
         "saleStart": null,
         "saleEnd": null
       }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2290,
+        "discount": 0,
+        "regular": 2290,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
     ]
   }
 }

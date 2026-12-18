@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "metroid-dread",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 7600,
+        "discount": 0,
+        "regular": 7600,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

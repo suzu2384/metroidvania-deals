@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "lootbox-lyfe",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1320,
+        "discount": 0,
+        "regular": 1320,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:16:00+09:00",
         "price": 130,
         "discount": 75,
         "regular": 520,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1350,
+        "discount": 0,
+        "regular": 1350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1350,
+        "discount": 0,
+        "regular": 1350,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

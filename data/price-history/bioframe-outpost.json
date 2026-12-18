@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "bioframe-outpost",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1650,
+        "discount": 0,
+        "regular": 1650,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
@@ -22,6 +33,17 @@
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": "2026-12-31T23:59:00+09:00"
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1500,
+        "discount": 0,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
       }
     ]
   }

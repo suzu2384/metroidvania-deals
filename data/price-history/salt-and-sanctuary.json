@@ -2,11 +2,33 @@
   "schemaVersion": 1,
   "gameId": "salt-and-sanctuary",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1813,
+        "discount": 0,
+        "regular": 1813,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "price": 445,
         "discount": 75,
+        "regular": 1780,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1780,
+        "discount": 0,
         "regular": 1780,
         "memberOnly": false,
         "saleStart": null,

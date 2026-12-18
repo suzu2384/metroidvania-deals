@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "momodora-moonlit-farewell",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1680,
+        "discount": 0,
+        "regular": 1680,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-07T07:24:13+09:00",
@@ -22,11 +33,31 @@
         "saleEnd": null
       }
     ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1176,
+        "discount": 30,
+        "regular": 1680,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-04T23:59:00+09:00"
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2026-12-14T06:56:43+09:00",
         "price": 1176,
         "discount": 30,
+        "regular": 1680,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      },
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1680,
+        "discount": 0,
         "regular": 1680,
         "memberOnly": false,
         "saleStart": null,

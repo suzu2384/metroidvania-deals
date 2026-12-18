@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "infernax",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2860,
+        "discount": 0,
+        "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:14:00+09:00",
         "price": 999,
         "discount": 60,
         "regular": 2499,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2860,
+        "discount": 0,
+        "regular": 2860,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1000,
+        "discount": 60,
+        "regular": 2500,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

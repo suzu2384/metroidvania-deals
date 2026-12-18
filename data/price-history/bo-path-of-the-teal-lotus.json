@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "bo-path-of-the-teal-lotus",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2970,
+        "discount": 0,
+        "regular": 2970,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 1485,
         "discount": 50,
         "regular": 2970,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2970,
+        "discount": 0,
+        "regular": 2970,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2950,
+        "discount": 0,
+        "regular": 2950,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

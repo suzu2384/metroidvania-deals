@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "transiruby",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1540,
+        "discount": 0,
+        "regular": 1540,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-07T07:24:13+09:00",
@@ -16,6 +27,28 @@
         "checkedAt": "2026-12-09T07:24:14+09:00",
         "price": 1500,
         "discount": 0,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 900,
+        "discount": 40,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-06T23:59:00+09:00"
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 900,
+        "discount": 40,
         "regular": 1500,
         "memberOnly": false,
         "saleStart": null,

@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "hollow-knight",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1430,
+        "discount": 0,
+        "regular": 1430,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-08T07:20:33+09:00",
         "price": 850,
         "discount": 50,
         "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1480,
+        "discount": 0,
+        "regular": 1480,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

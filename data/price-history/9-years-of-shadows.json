@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "9-years-of-shadows",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2310,
+        "discount": 0,
+        "regular": 2310,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 920,
         "discount": 60,
         "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

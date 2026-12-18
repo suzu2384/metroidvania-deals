@@ -2,11 +2,44 @@
   "schemaVersion": 1,
   "gameId": "gigasword",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2420,
+        "discount": 0,
+        "regular": 2420,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-11T06:55:15+09:00",
         "price": 1360,
         "discount": 20,
+        "regular": 1700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 2420,
+        "discount": 0,
+        "regular": 2420,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1700,
+        "discount": 0,
         "regular": 1700,
         "memberOnly": false,
         "saleStart": null,

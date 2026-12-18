@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "bloodstained-ritual-of-the-night",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 6028,
+        "discount": 0,
+        "regular": 6028,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-15T06:54:43+09:00",
         "price": 1370,
         "discount": 75,
         "regular": 5480,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 6028,
+        "discount": 0,
+        "regular": 6028,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1500,
+        "discount": 75,
+        "regular": 6000,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

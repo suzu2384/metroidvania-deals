@@ -2,11 +2,33 @@
   "schemaVersion": 1,
   "gameId": "the-last-faith",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 3190,
+        "discount": 0,
+        "regular": 3190,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 1440,
         "discount": 55,
+        "regular": 3200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 3200,
+        "discount": 0,
         "regular": 3200,
         "memberOnly": false,
         "saleStart": null,

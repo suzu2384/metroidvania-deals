@@ -2,12 +2,45 @@
   "schemaVersion": 1,
   "gameId": "aggelos",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1540,
+        "discount": 0,
+        "regular": 1540,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 525,
         "discount": 75,
         "regular": 2100,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1540,
+        "discount": 0,
+        "regular": 1540,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1550,
+        "discount": 0,
+        "regular": 1550,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

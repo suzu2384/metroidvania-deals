@@ -2,11 +2,33 @@
   "schemaVersion": 1,
   "gameId": "catmaze",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1100,
+        "discount": 0,
+        "regular": 1100,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-18T14:15:00+09:00",
         "price": 204,
         "discount": 83,
+        "regular": 1200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "price": 1200,
+        "discount": 0,
         "regular": 1200,
         "memberOnly": false,
         "saleStart": null,
