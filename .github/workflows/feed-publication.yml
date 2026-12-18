@@ -1,0 +1,50 @@
+name: Feed publication (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      business_date:
+        description: JST date (YYYY-MM-DD)
+        required: true
+        type: string
+      publish:
+        description: Explicitly authorize production push
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: meva-feed-publication
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Clone private feed outside production worktree
+        env:
+          FEED_TOKEN: ${{ secrets.FEED_READ_TOKEN }}
+        run: |
+          test -n "$FEED_TOKEN"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$FEED_TOKEN" | base64 -w0)" clone --branch main https://github.com/suzu2384/metroidvania-deals-feed.git "$RUNNER_TEMP/feed-source"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r scripts/feed-contract/requirements.txt
+      - name: Validate and prepare
+        env:
+          BUSINESS_DATE: ${{ inputs.business_date }}
+          PUBLISH: ${{ inputs.publish }}
+        run: |
+          mode=preview
+          if [ "$PUBLISH" = true ]; then mode=commit; fi
+          node scripts/run-feed-publication.cjs . "$RUNNER_TEMP/feed-source" "$BUSINESS_DATE" "$mode" "$RUNNER_TEMP/feed-input.json"
+      - name: Push only explicitly authorized commit
+        if: inputs.publish
+        run: git push origin HEAD:refs/heads/main
