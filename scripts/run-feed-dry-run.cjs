@@ -5,7 +5,7 @@ const {prepareFeedImport}=require('./prepare-feed-import.cjs');
 function run(input,output){
  const a=JSON.parse(fs.readFileSync(input,'utf8'));
  const r=prepareFeedImport({...a,allowCatalogMismatchForDryRun:true});
- const report={mode:'dry-run',publicationAuthorized:false,catalogMismatch:r.catalogMismatch,countMatches:r.countMatches,priceUpdateReady:r.priceUpdateReady,priceCoverageComplete:r.priceCoverageComplete,discoveryCoverageComplete:r.discoveryCoverageComplete,observationCount:r.observationCount,gameChanges:r.gameChanges,articleChanged:r.articleChanged,published:r.published,notifications:r.notifications,held:r.held,missing:r.missing,issues:r.issues,tagWarnings:r.tagWarnings,memberOffers:r.memberOffers,memberDecisions:r.memberDecisions};
+ const report={mode:'dry-run',publicationAuthorized:false,catalogMismatch:r.catalogMismatch,countMatches:r.countMatches,priceUpdateReady:r.priceUpdateReady,priceCoverageComplete:r.priceCoverageComplete,discoveryCoverageComplete:r.discoveryCoverageComplete,observationCount:r.observationCount,gameChanges:r.gameChanges,articleChanged:r.articleChanged,published:r.published,notifications:r.notifications,unavailable:r.unavailable,held:r.held,missing:r.missing,issues:r.issues,tagWarnings:r.tagWarnings,memberOffers:r.memberOffers,memberDecisions:r.memberDecisions};
  // New directory only: no overwrite of existing data or previous output.
  fs.mkdirSync(output);
  for(const [name,value] of Object.entries({'games.preview.json':r.games,'posts.preview.json':r.monthPosts,'report.json':report}))fs.writeFileSync(path.join(output,name),JSON.stringify(value,null,2)+'\n',{flag:'wx'});

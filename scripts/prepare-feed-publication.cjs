@@ -7,7 +7,7 @@ function preparePublicationPlan(input,{currentCatalogSha,currentFeedSha,feedComm
  const r=prepareFeedImport({...input,allowCatalogMismatchForDryRun:false});
  if(!r.priceUpdateReady)throw Error('price update not ready');
  if(!r.discoveryCoverageComplete&&!allowPartialDiscovery)throw Error('discovery incomplete');
- if(r.discoveryCoverageComplete&&!r.eligibleForAutomaticPublication&&!allowPartialDiscovery)throw Error('publication gate rejected');
+ if(r.discoveryCoverageComplete&&!r.eligibleForAutomaticPublication)throw Error('publication gate rejected');
  const files=[];
  if(r.gameChanges>0)files.push({path:'data/games.json',content:JSON.stringify(r.games,null,2)+'\n'});
  if(r.articleChanged)files.push({path:'data/posts/'+input.date.slice(0,7)+'.json',content:JSON.stringify(r.monthPosts,null,2)+'\n'});

@@ -30,8 +30,8 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
   const q=x.pricing;assert(Number.isSafeInteger(q.current_price)&&q.current_price>=0&&(q.regular_price===null||Number.isSafeInteger(q.regular_price)&&q.regular_price>=q.current_price)&&q.discount_percent>=0&&q.discount_percent<=100,'invalid pricing '+k);
   assert((x.sale_status==='on_sale')===(q.discount_percent>0),'sale status mismatch '+k);
   const g=games.find(g=>g.id===x.game_id);if(!g){held.push({key:k,reason:'unknown catalog game'});continue}
-  const o={platform:platform[x.store],price:q.current_price,regular:q.regular_price,discount:q.discount_percent,saleEnd:x.sale_end.precision==='datetime'?x.sale_end.value:null,url:x.store_url,checkedAt:x.observed_at,memberOnly:false};
-  if(x.sale_start.precision!=='unknown')o.saleStart=x.sale_start.value;
+  const o={platform:platform[x.store],price:q.current_price,regular:q.regular_price,discount:q.discount_percent,saleEnd:q.discount_percent>0&&x.sale_end.precision==='datetime'?x.sale_end.value:null,url:x.store_url,checkedAt:x.observed_at,memberOnly:false};
+  if(q.discount_percent>0&&x.sale_start.precision!=='unknown')o.saleStart=x.sale_start.value;
   const group=x.game_id+'|'+o.platform;const list=groups.get(group)||[];list.push({gameId:x.game_id,offer:o,product:p});groups.set(group,list);
  }
  const observations=[], memberDecisions=[];
@@ -43,7 +43,7 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  let offer=chosen.offer;
  if(members.length){
   if(offer.discount>0){for(const m of members)memberDecisions.push({key:m.key,decision:'general-sale-priority'});}
-  else if(members.length===1&&members[0].membership==='PlayStation Plus'&&offer.platform==='PS'&&members[0].pricing.discount_percent>0&&members[0].pricing.current_price<offer.price){
+  else if(members.length===1&&['PlayStation Plus','PlayStation Plus会員価格'].includes(members[0].membership)&&offer.platform==='PS'&&members[0].pricing.discount_percent>0&&members[0].pricing.current_price<offer.price){
    const m=members[0];offer={...offer,price:m.pricing.current_price,regular:m.pricing.regular_price,discount:m.pricing.discount_percent,memberOnly:true,saleEnd:m.saleEnd.precision==='datetime'?m.saleEnd.value:null};delete offer.saleStart;if(m.saleStart.precision!=='unknown')offer.saleStart=m.saleStart.value;
    memberDecisions.push({key:m.key,decision:'member-only-sale'});
   }else{held.push({key:k,reason:'membership selection requires review'});}
