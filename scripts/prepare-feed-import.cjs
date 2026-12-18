@@ -5,6 +5,8 @@ const platform={steam:'Steam',nintendo:'Switch',playstation:'PS',xbox:'Xbox'};
 const hosts={steam:['store.steampowered.com'],nintendo:['store-jp.nintendo.com'],playstation:['store.playstation.com'],xbox:['xbox.com','www.xbox.com','microsoft.com','www.microsoft.com']};
 const assert=(x,m)=>{if(!x)throw Error(m)};
 const key=x=>x.store+'|'+x.product_id;
+// Explicit catalog-equivalent editions; never automatically accept unrelated bundles.
+const equivalent=new Set(['playstation|JP0101-CUSA28357_00-CASTLEVANIAGAMES','xbox|9mxw6jmgncxw','nintendo|D70010000065728','playstation|JP0101-PPSA15645_00-DOMINUSCOLLECTIO','xbox|9p07h5jq4r5q','playstation|JP0102-CUSA15015_00-MMZZLC0000000001','xbox|c46k1sm5wkkl']);
 const day=x=>new Date(Date.parse(x)+32400000).toISOString().slice(0,10);
 function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha,masterSha,allowCatalogMismatchForDryRun=false}){
  assert(feed.schema_version==='1.0.0'&&master.schema_version==='1.0.0','unsupported schema');
@@ -37,7 +39,7 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  const observations=[], memberDecisions=[];
  for(const [k,list] of groups){const g=games.find(g=>g.id===list[0].gameId),old=g.offers.find(o=>o.platform===list[0].offer.platform);
  const match=list.filter(x=>x.offer.url===old?.url||x.offer.platform==='Steam'&&old?.url.match(/\/app\/(\d+)/)?.[1]===x.product.product_id);
- const chosen=match.length===1?match[0]:!old&&list.length===1&&['base_game','remake','remaster'].includes(list[0].product.product_type)?list[0]:null;
+ const chosen=match.length===1?match[0]:!old&&list.length===1&&(['base_game','remake','remaster'].includes(list[0].product.product_type)||equivalent.has(key(list[0].product)))?list[0]:null;
  if(chosen){
  const members=memberOffers.filter(m=>m.key===key(chosen.product));
  let offer=chosen.offer;
