@@ -29,7 +29,9 @@ jobs:
           FEED_TOKEN: ${{ secrets.FEED_READ_TOKEN }}
         run: |
           test -n "$FEED_TOKEN"
-          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$FEED_TOKEN" | base64 -w0)" clone --branch main https://github.com/suzu2384/metroidvania-deals-feed.git "$RUNNER_TEMP/feed-source"
+          auth=$(printf 'x-access-token:%s' "$FEED_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.extraheader="AUTHORIZATION: basic $auth" clone --branch main https://github.com/suzu2384/metroidvania-deals-feed.git "$RUNNER_TEMP/feed-source"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

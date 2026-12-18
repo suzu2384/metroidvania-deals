@@ -17,4 +17,4 @@ function assemble(prod,source,feedCommit,date){
  return {feed,master,catalogSha,masterSha,date,games:read(prod,catalogSha,'data/games.json'),monthPosts:optionalMonth(prod,catalogSha,'data/posts/'+date.slice(0,7)+'.json'),history:read(prod,catalogSha,'data/posts/monitor-listing-index.json')};
 }
 if(require.main===module){try{if(process.argv.length!==7)throw Error('Usage: node scripts/assemble-feed-input.cjs PROD_CLONE FEED_CLONE FEED_SHA DATE NEW_INPUT.json');fs.writeFileSync(process.argv[6],JSON.stringify(assemble(...process.argv.slice(2,6)),null,2)+'\n',{flag:'wx'});}catch(e){console.error(e.message);process.exitCode=1}}
-module.exports={assemble};
+module.exports={assemble,read,optionalMonth};

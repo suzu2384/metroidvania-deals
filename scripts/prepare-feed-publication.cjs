@@ -3,7 +3,7 @@
 const {prepareFeedImport}=require('./prepare-feed-import.cjs');
 function preparePublicationPlan(input,{currentCatalogSha,currentFeedSha,feedCommit,allowPartialDiscovery=false}={}){
  if(!/^[a-f0-9]{40}$/.test(feedCommit||'')||currentFeedSha!==feedCommit)throw Error('feed head mismatch');
- if(currentCatalogSha!==input.catalogSha)throw Error('catalog head mismatch');
+ if(currentCatalogSha!==(input.currentCatalogSha||input.catalogSha))throw Error('catalog head mismatch');
  const r=prepareFeedImport({...input,allowCatalogMismatchForDryRun:false});
  if(!r.priceUpdateReady)throw Error('price update not ready');
  if(!r.discoveryCoverageComplete&&!allowPartialDiscovery)throw Error('discovery incomplete');

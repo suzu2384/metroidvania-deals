@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test scripts/prepare-feed-import.test.cjs scripts/replay-feed-import.test.cjs scripts/run-feed-dry-run.test.cjs scripts/prepare-feed-publication.test.cjs scripts/replay-feed-454.test.cjs scripts/commit-feed-plan.test.cjs
+      - run: node --test scripts/prepare-feed-import.test.cjs scripts/replay-feed-import.test.cjs scripts/run-feed-dry-run.test.cjs scripts/prepare-feed-publication.test.cjs scripts/replay-feed-454.test.cjs scripts/commit-feed-plan.test.cjs scripts/feed-preflight.test.cjs
 
       - run: node scripts/run-feed-dry-run.cjs scripts/fixtures/feed-import-dec18-four-stores.json feed-preview
       - uses: actions/upload-artifact@v4
