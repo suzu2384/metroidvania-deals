@@ -1,0 +1,22 @@
+name: Feed token connection test
+on:
+  push:
+    branches: [feed-import-prototype]
+    paths: ['.github/workflows/feed-token-test.yml']
+permissions:
+  contents: read
+jobs:
+  connection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: suzu2384/metroidvania-deals-feed
+          ref: main
+          token: ${{ secrets.FEED_READ_TOKEN }}
+          persist-credentials: false
+      - name: Confirm feed files are readable
+        run: |
+          test -s latest.json
+          test -s masters/products.json
+          echo "Private feed connection successful"
