@@ -15,3 +15,5 @@ test('reject duplicate and invalid URL',()=>{const a=fixture();a.feed.offers.pus
 test('complete label alone cannot publish',()=>{const a=fixture();a.feed.status='complete';assert.equal(prepareFeedImport(a).eligibleForAutomaticPublication,false)});
 
 test('explicit mismatch dry run never publishes',()=>{const a=fixture();a.master.catalog_sha='c'.repeat(40);a.allowCatalogMismatchForDryRun=true;const r=prepareFeedImport(a);assert.equal(r.catalogMismatch,true);assert.equal(r.eligibleForAutomaticPublication,false);assert.equal(r.observationCount,1)});
+
+test('member price retained separately and cannot silently publish',()=>{const a=fixture();a.feed.offers[0].member_pricing=[{membership:'PS Plus',pricing:{current_price:300,regular_price:1000,discount_percent:70},sale_start:{precision:'unknown',value:null},sale_end:{precision:'unknown',value:null}}];const r=prepareFeedImport(a);assert.equal(r.memberOffers.length,1);assert.equal(r.memberOffers[0].pricing.current_price,300);assert.equal(r.games[0].offers[0].price,500);assert.equal(r.eligibleForAutomaticPublication,false)});
