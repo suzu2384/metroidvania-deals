@@ -1,5 +1,8 @@
 name: Feed publication (manual)
 on:
+  push:
+    branches: [main]
+    paths: ['.github/feed-publication-request.json']
   workflow_dispatch:
     inputs:
       business_date:
@@ -25,6 +28,26 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Resolve publication request
+        id: request
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SHA: ${{ github.sha }}
+          INPUT_DATE: ${{ inputs.business_date }}
+          INPUT_PUBLISH: ${{ inputs.publish }}
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const cp = require('node:child_process');
+          const pushed = process.env.EVENT_NAME === 'push';
+          const request = pushed ? JSON.parse(cp.execFileSync('git', ['show', process.env.EVENT_SHA + ':.github/feed-publication-request.json'], {encoding:'utf8'})) : null;
+          const date = pushed ? request.business_date : process.env.INPUT_DATE;
+          const publish = pushed ? request.publish === true : process.env.INPUT_PUBLISH === 'true';
+          const today = new Date(Date.now() + 9*3600000).toISOString().slice(0,10);
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date !== today) throw Error('Request must use current JST date');
+          if (pushed && (request.schema_version !== 1 || !publish)) throw Error('Invalid publication request');
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'business_date=' + date + '\n' + 'publish=' + publish + '\n');
+          NODE
       - name: Clone private feed outside production worktree
         env:
           FEED_TOKEN: ${{ secrets.FEED_READ_TOKEN }}
@@ -42,14 +65,14 @@ jobs:
       - run: python -m pip install -r scripts/feed-contract/requirements.txt
       - name: Validate and prepare
         env:
-          BUSINESS_DATE: ${{ inputs.business_date }}
-          PUBLISH: ${{ inputs.publish }}
+          BUSINESS_DATE: ${{ steps.request.outputs.business_date }}
+          PUBLISH: ${{ steps.request.outputs.publish }}
         run: |
           mode=preview
           if [ "$PUBLISH" = true ]; then mode=commit; fi
           node scripts/run-feed-publication.cjs . "$RUNNER_TEMP/feed-source" "$BUSINESS_DATE" "$mode" "$RUNNER_TEMP/feed-input.json"
       - name: Push only explicitly authorized commit
-        if: inputs.publish
+        if: steps.request.outputs.publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
