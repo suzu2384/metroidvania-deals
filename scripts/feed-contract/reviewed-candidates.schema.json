@@ -1,0 +1,495 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "reviewed-candidates.schema.json",
+  "title": "Reviewed candidates 1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "business_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "catalog_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "pattern": "^candidate-[a-z0-9][a-z0-9-]*$"
+          },
+          "decision": {
+            "enum": [
+              "approved",
+              "rejected",
+              "hold"
+            ]
+          },
+          "action": {
+            "enum": [
+              "add_game",
+              "add_product",
+              null
+            ]
+          },
+          "game_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "title_ja": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "genre": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "assessment": {
+                "enum": [
+                  "metroidvania",
+                  "not_metroidvania",
+                  "uncertain"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "description": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "url",
+                    "description"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "assessment",
+              "rationale",
+              "evidence"
+            ]
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "store": {
+                  "enum": [
+                    "nintendo",
+                    "playstation",
+                    "steam",
+                    "xbox"
+                  ]
+                },
+                "product_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "product_id_type": {
+                  "enum": [
+                    "app",
+                    "sub",
+                    "product",
+                    "concept"
+                  ]
+                },
+                "store_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "platforms": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "switch",
+                      "ps4",
+                      "ps5",
+                      "pc",
+                      "xbox_one",
+                      "xbox_series"
+                    ]
+                  },
+                  "uniqueItems": true
+                },
+                "product_type": {
+                  "enum": [
+                    "base_game",
+                    "remake",
+                    "remaster",
+                    "collection",
+                    "deluxe",
+                    "bundle"
+                  ]
+                },
+                "price_observation_ref": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "source_file": {
+                      "type": "string",
+                      "pattern": "^candidates/[0-9]{4}-[0-9]{2}-[0-9]{2}-(steam|nintendo|playstation|xbox)-candidates(-trial)?\\.json$"
+                    },
+                    "source_commit_sha": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{40}$"
+                    },
+                    "observed_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "sale_end": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "precision": {
+                          "enum": [
+                            "date",
+                            "datetime",
+                            "unknown"
+                          ]
+                        },
+                        "value": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "precision",
+                        "value"
+                      ],
+                      "allOf": [
+                        {
+                          "if": {
+                            "properties": {
+                              "precision": {
+                                "const": "unknown"
+                              }
+                            }
+                          },
+                          "then": {
+                            "properties": {
+                              "value": {
+                                "type": "null"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "if": {
+                            "properties": {
+                              "precision": {
+                                "const": "date"
+                              }
+                            }
+                          },
+                          "then": {
+                            "properties": {
+                              "value": {
+                                "type": "string",
+                                "format": "date"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "if": {
+                            "properties": {
+                              "precision": {
+                                "const": "datetime"
+                              }
+                            }
+                          },
+                          "then": {
+                            "properties": {
+                              "value": {
+                                "type": "string",
+                                "format": "date-time"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "source_file",
+                    "source_commit_sha",
+                    "observed_at"
+                  ]
+                }
+              },
+              "required": [
+                "store",
+                "product_id",
+                "store_url",
+                "platforms",
+                "product_type"
+              ]
+            },
+            "minItems": 1
+          },
+          "duplicate_check": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "result": {
+                "enum": [
+                  "new",
+                  "existing_game_other_store",
+                  "duplicate"
+                ]
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "result",
+              "note"
+            ]
+          },
+          "hold_reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reject_reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "first_seen": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "discovery_files": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "first_seen",
+              "discovery_files"
+            ]
+          }
+        },
+        "required": [
+          "candidate_id",
+          "decision",
+          "action",
+          "genre",
+          "source"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "approved"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "action": {
+                  "enum": [
+                    "add_game",
+                    "add_product"
+                  ]
+                },
+                "genre": {
+                  "properties": {
+                    "assessment": {
+                      "const": "metroidvania"
+                    },
+                    "evidence": {
+                      "minItems": 1
+                    }
+                  }
+                },
+                "duplicate_check": {
+                  "properties": {
+                    "result": {
+                      "enum": [
+                        "new",
+                        "existing_game_other_store"
+                      ]
+                    }
+                  }
+                }
+              },
+              "required": [
+                "game_id",
+                "products",
+                "duplicate_check"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "add_game"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "title_ja",
+                "title_en",
+                "description",
+                "tags"
+              ],
+              "properties": {
+                "tags": {
+                  "minItems": 1
+                },
+                "duplicate_check": {
+                  "properties": {
+                    "result": {
+                      "const": "new"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "add_product"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "duplicate_check": {
+                  "properties": {
+                    "result": {
+                      "const": "existing_game_other_store"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "hold"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "action": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "hold_reason"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "rejected"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "action": {
+                  "type": "null"
+                },
+                "genre": {
+                  "properties": {
+                    "evidence": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              },
+              "required": [
+                "reject_reason"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "business_date",
+    "revision",
+    "reviewed_at",
+    "reviewer",
+    "catalog_sha",
+    "candidates"
+  ]
+}

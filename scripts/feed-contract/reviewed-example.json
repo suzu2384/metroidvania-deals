@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "business_date": "2026-12-20",
+  "revision": 1,
+  "reviewed_at": "2026-12-20T06:40:00+09:00",
+  "reviewer": "muse",
+  "catalog_sha": "0000000000000000000000000000000000000000",
+  "candidates": [
+    {
+      "candidate_id": "candidate-example-new-game",
+      "decision": "approved",
+      "action": "add_game",
+      "game_id": "example-new-game",
+      "title_ja": "サンプル作品",
+      "title_en": "Example New Game",
+      "description": "探索と能力取得を繰り返して進むアクションゲーム。テスト用サンプル。",
+      "tags": [
+        "探索",
+        "アクション"
+      ],
+      "genre": {
+        "assessment": "metroidvania",
+        "rationale": "探索による行動範囲拡大と能力取得による再探索が公式説明で確認できる。",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/253840/",
+            "description": "公式説明とストアタグ（テスト用）"
+          }
+        ]
+      },
+      "products": [
+        {
+          "store": "steam",
+          "product_id": "253840",
+          "product_id_type": "app",
+          "store_url": "https://store.steampowered.com/app/253840/",
+          "platforms": [
+            "pc"
+          ],
+          "product_type": "base_game",
+          "price_observation_ref": {
+            "source_file": "candidates/2026-12-20-steam-candidates.json",
+            "source_commit_sha": "1111111111111111111111111111111111111111",
+            "observed_at": "2026-12-20T06:10:00+09:00",
+            "sale_end": {
+              "precision": "date",
+              "value": "2027-01-05"
+            }
+          }
+        }
+      ],
+      "duplicate_check": {
+        "result": "new",
+        "note": "商品ID・正規化タイトルで照合し一致なし。"
+      },
+      "source": {
+        "first_seen": "2026-12-20T06:10:00+09:00",
+        "discovery_files": [
+          "candidates/2026-12-20-steam-candidates.json"
+        ]
+      }
+    },
+    {
+      "candidate_id": "candidate-example-other-store",
+      "decision": "approved",
+      "action": "add_product",
+      "game_id": "example-existing-game",
+      "genre": {
+        "assessment": "metroidvania",
+        "rationale": "既存掲載作品の未掲載機種版であることを確認。",
+        "evidence": [
+          {
+            "url": "https://www.xbox.com/ja-JP/games/store/example/9example",
+            "description": "公式商品ページ（テスト用）"
+          }
+        ]
+      },
+      "products": [
+        {
+          "store": "xbox",
+          "product_id": "9example",
+          "store_url": "https://www.xbox.com/ja-JP/games/store/example/9example",
+          "platforms": [
+            "xbox_series"
+          ],
+          "product_type": "base_game"
+        }
+      ],
+      "duplicate_check": {
+        "result": "existing_game_other_store",
+        "note": "既存作品の未掲載機種。"
+      },
+      "source": {
+        "first_seen": "2026-12-20T06:10:00+09:00",
+        "discovery_files": [
+          "candidates/2026-12-20-xbox-candidates.json"
+        ]
+      }
+    },
+    {
+      "candidate_id": "candidate-example-hold",
+      "decision": "hold",
+      "action": null,
+      "hold_reason": "ジャンル根拠がストアタグのみ。公式説明の追加確認が必要。",
+      "genre": {
+        "assessment": "uncertain",
+        "rationale": "探索要素の確認が取れない。",
+        "evidence": []
+      },
+      "source": {
+        "first_seen": "2026-12-20T06:10:00+09:00",
+        "discovery_files": [
+          "candidates/2026-12-20-steam-candidates.json"
+        ]
+      }
+    },
+    {
+      "candidate_id": "candidate-example-rejected",
+      "decision": "rejected",
+      "action": null,
+      "reject_reason": "ステージクリア型で探索による行動範囲拡大が確認できない。",
+      "genre": {
+        "assessment": "not_metroidvania",
+        "rationale": "公式説明はステージ制アクション。",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/253840/",
+            "description": "公式説明（テスト用）"
+          }
+        ]
+      },
+      "source": {
+        "first_seen": "2026-12-20T06:10:00+09:00",
+        "discovery_files": [
+          "candidates/2026-12-20-steam-candidates.json"
+        ]
+      }
+    }
+  ]
+}
