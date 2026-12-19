@@ -14,7 +14,7 @@ function productKey(store,url){
  check(id,'unrecognized product URL');return store+'|'+id.toLowerCase();
 }
 // Caller must validate documents against pinned schema and resolve references from pinned Git blobs.
-function prepareReviewed({games,monthPosts,history,date,now,reviews,master,readObservation}){
+function prepareReviewed({games,monthPosts,history,date,now,reviews,master,registeredProducts=[],readObservation}){
  let gs=clone(games),posts=clone(monthPosts);const issues=[],priceWarnings=[],applied=[];
  const latest=new Map(),allowed=new Set(taxonomy.tags.filter(t=>t.status!=='legacy').map(t=>t.label));
  const used=new Set(games.flatMap(g=>g.tags));
@@ -22,7 +22,8 @@ function prepareReviewed({games,monthPosts,history,date,now,reviews,master,readO
   check(doc.schema_version==='1.0.0'&&doc.business_date<=date,'invalid review document');
   for(const c of doc.candidates)latest.set(c.candidate_id,c);
  }
- const ownership=new Map(master.products.map(p=>[p.store+'|'+p.product_id.toLowerCase(),p.game_id]));
+ const registry=clone(registeredProducts);
+ const ownership=new Map([...master.products,...registry].map(p=>[p.store+'|'+p.product_id.toLowerCase(),p.game_id]));
  for(const g of gs)for(const o of g.offers){const store=Object.keys(platforms).find(s=>platforms[s]===o.platform);try{const k=productKey(store,o.url);check(!ownership.has(k)||ownership.get(k)===g.id,'conflicting product ownership');ownership.set(k,g.id);}catch(e){if(e.message==='conflicting product ownership')throw e;}}
  for(const c of latest.values()){
   if(c.decision!=='approved')continue;
@@ -56,10 +57,15 @@ function prepareReviewed({games,monthPosts,history,date,now,reviews,master,readO
    const result=prepareMonitorUpdate({games:next,monthPosts:posts,history,date,observations});
    check(!result.issues.length&&!result.tagWarnings.length,'monitor validation failed');
    gs=result.games;posts=result.monthPosts;
-   for(const k of keys)ownership.set(k,c.game_id);
+   for(const [i,k] of keys.entries()){
+    ownership.set(k,c.game_id);
+    if(!registry.some(p=>p.store+'|'+p.product_id.toLowerCase()===k)){
+     const {price_observation_ref,...product}=c.products[i];registry.push({...product,game_id:c.game_id});
+    }
+   }
    applied.push(c.candidate_id);
   }catch(e){issues.push({candidate:c.candidate_id,reason:e.message});}
  }
- return {games:gs,monthPosts:posts,issues,priceWarnings,applied};
+ return {games:gs,monthPosts:posts,issues,priceWarnings,applied,registeredProducts:registry};
 }
 module.exports={prepareReviewed};
