@@ -92,7 +92,8 @@ jobs:
               identity = f'Meva feed processed {date} {run_id} {revision}'
               head = subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'], text=True).strip()
               subjects = subprocess.check_output(['git','log','--format=%s','origin/main'], text=True).splitlines()
-              if (scheduled or os.environ.get('PUBLISH') == 'true') and (identity in subjects or f'Update sale feed {date} {head}' in subjects):
+              legacy = (date == '2026-12-19' and run_id == '2026-12-19-003' and revision == 3 and 'Update sale feed 2026-12-19 51f3465dbc81c4362b46a5633a2d46ad095df70f' in subjects)
+              if (scheduled or os.environ.get('PUBLISH') == 'true') and (identity in subjects or f'Update sale feed {date} {head}' in subjects or legacy):
                   ready = False
               with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
                   f.write(f'identity={identity}\n')
