@@ -1,0 +1,24 @@
+name: Price polling validation
+on:
+  push:
+    branches: [automation/price-only]
+  pull_request:
+    paths: ['.github/workflows/feed-publication.yml', '.github/workflows/test-price-polling.yml']
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install pyyaml
+      - run: |
+          python3 - <<'PY'
+          import yaml, subprocess
+          from pathlib import Path
+          w=yaml.safe_load(Path('.github/workflows/feed-publication.yml').read_text())
+          for job in w['jobs'].values():
+              for step in job['steps']:
+                  if 'run' in step:
+                      subprocess.run(['bash','-n'],input=step['run'],text=True,check=True)
+          PY
