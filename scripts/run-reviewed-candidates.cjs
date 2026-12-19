@@ -9,7 +9,7 @@ const read=(sha,p)=>JSON.parse(git('show',sha+':'+p));
 const paths=git('ls-tree','-r','--name-only',head,'--','candidates/reviewed').split('\n').filter(p=>/^candidates\/reviewed\/\d{4}-\d{2}-\d{2}-reviewed\.json$/.test(p));
 if(!paths.length){console.log('No reviewed candidates');process.exit(0);}
 // Validate the exact pinned checkout using the contract validator.
-execFileSync('python3',[path.join(source,'scripts/validate-reviewed-candidates.py'),...paths.map(p=>path.join(source,p))],{stdio:'inherit'});
+execFileSync('python3',['-c', 'import json,sys,jsonschema; s=json.load(open(sys.argv[1])); v=jsonschema.Draft202012Validator(s,format_checker=jsonschema.FormatChecker()); [v.validate(json.load(open(p))) for p in sys.argv[2:]]',path.join(__dirname,'feed-contract/reviewed-candidates.schema.json'),...paths.map(p=>path.join(source,p))],{stdio:'inherit'});
 const reviews=paths.map(p=>{const d=read(head,p);if(!p.endsWith('/'+d.business_date+'-reviewed.json'))throw Error('review filename mismatch');return d;});
 const month='data/posts/'+date.slice(0,7)+'.json';
 const load=p=>JSON.parse(fs.readFileSync(p,'utf8'));
