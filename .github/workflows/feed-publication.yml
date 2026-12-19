@@ -1,5 +1,8 @@
-name: Feed publication (manual)
+name: Feed publication
 on:
+  schedule:
+    - cron: '0,30 22,23,0,1,2 * * *'
+    - cron: '0 3 * * *'
   push:
     branches: [main]
     paths: ['.github/feed-publication-request.json']
@@ -16,6 +19,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 concurrency:
   group: meva-feed-publication
   cancel-in-progress: false
@@ -41,9 +45,10 @@ jobs:
           const cp = require('node:child_process');
           const pushed = process.env.EVENT_NAME === 'push';
           const request = pushed ? JSON.parse(cp.execFileSync('git', ['show', process.env.EVENT_SHA + ':.github/feed-publication-request.json'], {encoding:'utf8'})) : null;
-          const date = pushed ? request.business_date : process.env.INPUT_DATE;
-          const publish = pushed ? request.publish === true : process.env.INPUT_PUBLISH === 'true';
           const today = new Date(Date.now() + 9*3600000).toISOString().slice(0,10);
+          const scheduled = process.env.EVENT_NAME === 'schedule';
+          const date = scheduled ? today : pushed ? request.business_date : process.env.INPUT_DATE;
+          const publish = scheduled || (pushed ? request.publish === true : process.env.INPUT_PUBLISH === 'true');
           if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date !== today) throw Error('Request must use current JST date');
           if (pushed && (request.schema_version !== 1 || !publish)) throw Error('Invalid publication request');
           fs.appendFileSync(process.env.GITHUB_OUTPUT, 'business_date=' + date + '\n' + 'publish=' + publish + '\n');
@@ -56,14 +61,54 @@ jobs:
           auth=$(printf 'x-access-token:%s' "$FEED_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
           git -c http.extraheader="AUTHORIZATION: basic $auth" clone --branch main https://github.com/suzu2384/metroidvania-deals-feed.git "$RUNNER_TEMP/feed-source"
+      - name: Check feed identity before validation
+        id: gate
+        env:
+          BUSINESS_DATE: ${{ steps.request.outputs.business_date }}
+          EVENT_NAME: ${{ github.event_name }}
+          PUBLISH: ${{ steps.request.outputs.publish }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, re
+          from pathlib import Path
+          source = Path(os.environ['RUNNER_TEMP']) / 'feed-source'
+          pointer = json.loads((source / 'latest.json').read_text())
+          date = os.environ['BUSINESS_DATE']
+          scheduled = os.environ['EVENT_NAME'] == 'schedule'
+          ready = True
+          if scheduled and pointer['business_date'] < date:
+              ready = False
+          if ready:
+              if pointer['business_date'] != date:
+                  raise ValueError('Unexpected feed date')
+              if pointer['status'] not in ('complete', 'partial'):
+                  raise ValueError('Invalid feed status')
+              run_id = pointer['run_id']
+              revision = pointer['revision']
+              if not isinstance(run_id, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+', run_id) or type(revision) is not int or revision < 1:
+                  raise ValueError('Invalid feed identity')
+              identity = f'Meva feed processed {date} {run_id} {revision}'
+              head = subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'], text=True).strip()
+              subjects = subprocess.check_output(['git','log','--format=%s','origin/main'], text=True).splitlines()
+              if (scheduled or os.environ.get('PUBLISH') == 'true') and (identity in subjects or f'Update sale feed {date} {head}' in subjects):
+                  ready = False
+              with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+                  f.write(f'identity={identity}\n')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'ready={str(ready).lower()}\n')
+          PY
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.ready == 'true'
         with:
           node-version: '22'
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.ready == 'true'
         with:
           python-version: '3.12'
       - run: python -m pip install -r scripts/feed-contract/requirements.txt
+        if: steps.gate.outputs.ready == 'true'
       - name: Validate and prepare
+        if: steps.gate.outputs.ready == 'true'
         env:
           BUSINESS_DATE: ${{ steps.request.outputs.business_date }}
           PUBLISH: ${{ steps.request.outputs.publish }}
@@ -72,9 +117,50 @@ jobs:
           if [ "$PUBLISH" = true ]; then mode=commit; fi
           node scripts/run-feed-publication.cjs . "$RUNNER_TEMP/feed-source" "$BUSINESS_DATE" "$mode" "$RUNNER_TEMP/feed-input.json"
       - name: Push only explicitly authorized commit
-        if: steps.request.outputs.publish == 'true'
+        if: steps.request.outputs.publish == 'true' && steps.gate.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FEED_IDENTITY: ${{ steps.gate.outputs.identity }}
+        run: |
+          git -c user.name=meva-feed -c user.email=meva-feed@users.noreply.github.com commit --allow-empty -m "$FEED_IDENTITY"
+          git push origin HEAD:refs/heads/main
+      - name: Recover or dispatch pending publication
+        if: always() && steps.request.outputs.publish == 'true' && steps.gate.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git push origin HEAD:refs/heads/main
-          gh workflow run publish-site.yml --ref main
+          python3 - <<'PY'
+          import json, subprocess
+          def cmd(*args):
+              return subprocess.check_output(args, text=True).strip()
+          subprocess.run(['git','fetch','origin','main'],check=True)
+          history = cmd('git','log','origin/main','--format=%H %s').splitlines()
+          marker = next((line.split(' ',1)[0] for line in history if line.split(' ',1)[1].startswith(('Meva feed processed ','Update sale feed ','Meva reviewed candidates '))), None)
+          if not marker:
+              print('No imported feed to publish')
+              raise SystemExit(0)
+          runs = json.loads(cmd('gh','run','list','--workflow','publish-site.yml','--branch','main','--limit','100','--json','databaseId,headSha,status,conclusion'))
+          relevant = []
+          for run in runs:
+              sha = run['headSha']
+              if subprocess.run(['git','merge-base','--is-ancestor',marker,sha],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode == 0:
+                  relevant.append(run)
+          if any(r['status'] == 'completed' and r['conclusion'] == 'success' for r in relevant):
+              print('Imported feed already covered by successful publication')
+          elif any(r['status'] != 'completed' for r in relevant):
+              print('Publication already in progress')
+          else:
+              subprocess.run(['gh','workflow','run','publish-site.yml','--ref','main'],check=True)
+          PY
+      - name: Report failed import or dispatch
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUSINESS_DATE: ${{ steps.request.outputs.business_date }}
+        run: |
+          title="Feed publication failure ${BUSINESS_DATE:-unknown}"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          existing=$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title == "'"$title"'") | .number' | head -1)
+          if [ -z "$existing" ]; then
+            gh issue create --title "$title" --body "Import or dispatch failed. Inspect $url before retrying. Do not bypass feed validation."
+          fi
