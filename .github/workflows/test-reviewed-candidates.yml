@@ -1,0 +1,21 @@
+name: Reviewed candidate tests
+on:
+  push:
+    branches: [automation/feed-polling]
+  pull_request:
+    paths:
+      - 'scripts/*reviewed-candidates.cjs'
+      - '.github/workflows/feed-publication.yml'
+      - '.github/workflows/test-reviewed-candidates.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/run-reviewed-candidates.cjs
+      - run: node scripts/test-reviewed-candidates.cjs
