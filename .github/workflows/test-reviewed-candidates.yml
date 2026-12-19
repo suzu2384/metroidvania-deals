@@ -31,3 +31,7 @@ jobs:
                   if 'run' in step:
                       subprocess.run(['bash','-n'],input=step['run'],text=True,check=True)
           PY
+      - name: End-to-end candidate import in isolated fixture
+        run: |
+          python3 -m pip install -r scripts/feed-contract/requirements.txt
+          node scripts/test-reviewed-integration.cjs
