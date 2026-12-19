@@ -98,11 +98,11 @@ jobs:
               f.write(f'ready={str(ready).lower()}\n')
           PY
       - uses: actions/setup-node@v4
-        if: steps.gate.outputs.ready == 'true'
+        if: steps.gate.outputs.ready == 'true' || steps.request.outputs.publish == 'true'
         with:
           node-version: '22'
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.ready == 'true'
+        if: steps.gate.outputs.ready == 'true' || steps.request.outputs.publish == 'true'
         with:
           python-version: '3.12'
       - run: python -m pip install -r scripts/feed-contract/requirements.txt
@@ -147,7 +147,7 @@ jobs:
           fi
           if [ "$status" -eq 2 ]; then echo "::warning::Some reviewed candidates require correction"; fi
       - name: Recover or dispatch pending publication
-        if: steps.request.outputs.publish == 'true'
+        if: always() && steps.request.outputs.publish == 'true' && steps.gate.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
