@@ -14,7 +14,9 @@ const reviews=paths.map(p=>{const d=read(head,p);if(!p.endsWith('/'+d.business_d
 const month='data/posts/'+date.slice(0,7)+'.json';
 const load=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const games=load('data/games.json'),monthPosts=fs.existsSync(month)?load(month):[];
-const result=prepareReviewed({games,monthPosts,history:load('data/posts/monitor-listing-index.json'),date,now:new Date().toISOString(),reviews,master:read(head,'masters/products.json'),readObservation(ref,p){
+const registryPath='data/reviewed-products.json';
+const registeredProducts=fs.existsSync(registryPath)?load(registryPath):[];
+const result=prepareReviewed({registeredProducts,games,monthPosts,history:load('data/posts/monitor-listing-index.json'),date,now:new Date().toISOString(),reviews,master:read(head,'masters/products.json'),readObservation(ref,p){
  if(!/^[a-f0-9]{40}$/.test(ref.source_commit_sha)||!/^candidates\/\d{4}-\d{2}-\d{2}-(steam|nintendo|playstation|xbox)-candidates\.json$/.test(ref.source_file))throw Error('invalid reference');
  git('merge-base','--is-ancestor',ref.source_commit_sha,head);
  const rows=read(ref.source_commit_sha,ref.source_file).candidates.filter(x=>x.store===p.store&&x.product_id===p.product_id&&x.observed_at===ref.observed_at);
@@ -22,6 +24,7 @@ const result=prepareReviewed({games,monthPosts,history:load('data/posts/monitor-
 }});
 console.log(JSON.stringify({applied:result.applied,issues:result.issues,priceWarnings:result.priceWarnings}));
 if(mode==='commit'){
+ if(JSON.stringify(registeredProducts)!==JSON.stringify(result.registeredProducts))fs.writeFileSync(registryPath,JSON.stringify(result.registeredProducts,null,2)+'\n');
  if(JSON.stringify(games)!==JSON.stringify(result.games))fs.writeFileSync('data/games.json',JSON.stringify(result.games,null,2)+'\n');
  if(JSON.stringify(monthPosts)!==JSON.stringify(result.monthPosts))fs.writeFileSync(month,JSON.stringify(result.monthPosts,null,2)+'\n');
 }
