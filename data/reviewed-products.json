@@ -89,9 +89,9 @@
   },
   {
     "store": "playstation",
-    "product_id": "UP2329-PPSA15746_00-3TRINITYFUSION",
+    "product_id": "UP2329-PPSA15746_00-0911368838775149",
     "product_id_type": "product",
-    "store_url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-3TRINITYFUSION",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-0911368838775149",
     "platforms": [
       "ps4",
       "ps5"
@@ -101,9 +101,9 @@
   },
   {
     "store": "playstation",
-    "product_id": "UP2638-PPSA16984_00-0338096778911691",
+    "product_id": "UP2638-PPSA10988_00-MADWMOBIUSPS5USA",
     "product_id_type": "product",
-    "store_url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA16984_00-0338096778911691",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA10988_00-MADWMOBIUSPS5USA",
     "platforms": [
       "ps5"
     ],
@@ -112,20 +112,21 @@
   },
   {
     "store": "playstation",
-    "product_id": "JP0078-CUSA35912_00-0595403597602379",
+    "product_id": "JP0078-PPSA10667_00-ASTRONITE0000000",
     "product_id_type": "product",
-    "store_url": "https://store.playstation.com/ja-jp/product/JP0078-CUSA35912_00-0595403597602379",
+    "store_url": "https://store.playstation.com/ja-jp/product/JP0078-PPSA10667_00-ASTRONITE0000000",
     "platforms": [
-      "ps4"
+      "ps4",
+      "ps5"
     ],
     "product_type": "base_game",
     "game_id": "astronite"
   },
   {
     "store": "playstation",
-    "product_id": "EP0822-PPSA31250_00-INAYAHPS5EU0000",
+    "product_id": "EP0822-PPSA31250_00-INAYAH0000000PS5",
     "product_id_type": "product",
-    "store_url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAHPS5EU0000",
+    "store_url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAH0000000PS5",
     "platforms": [
       "ps5"
     ],
@@ -134,9 +135,9 @@
   },
   {
     "store": "playstation",
-    "product_id": "UP7698-PPSA18810_00-OIRBOPS5NA000000",
+    "product_id": "UP7698-PPSA29307_00-0261982299442345",
     "product_id_type": "product",
-    "store_url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA18810_00-OIRBOPS5NA000000",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA29307_00-0261982299442345",
     "platforms": [
       "ps5"
     ],
