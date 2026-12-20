@@ -1252,5 +1252,52 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-20-sales": {
+    "grim-guardians-demon-purge": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "akatori": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "dewdrop-dynasty": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "ariana-and-the-elder-codex": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "trinity-fusion": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "the-mobius-machine": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "astronite": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "inayah-life-after-gods": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "oirbo": {
+      "PS": {
+        "type": "new"
+      }
+    }
   }
 }

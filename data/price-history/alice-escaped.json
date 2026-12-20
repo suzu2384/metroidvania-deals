@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "alice-escaped",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

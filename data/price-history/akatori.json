@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "akatori",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "price": 1199,
+        "discount": 40,
+        "regular": 1999,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

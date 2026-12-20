@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "the-mobius-machine",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "price": 1100,
+        "discount": 50,
+        "regular": 2200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

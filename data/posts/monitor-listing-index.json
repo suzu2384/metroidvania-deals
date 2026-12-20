@@ -156,6 +156,20 @@
       }
     },
     {
+      "gameId": "akatori",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "Steam",
+        "price": 1199,
+        "discount": 40,
+        "regular": 1999,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1442520/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "alwas-awakening",
       "date": "2026-12-18",
       "offer": {
@@ -240,6 +254,20 @@
       }
     },
     {
+      "gameId": "ariana-and-the-elder-codex",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "Steam",
+        "price": 3465,
+        "discount": 30,
+        "regular": 4950,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3986690/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "astalon",
       "date": "2026-12-18",
       "offer": {
@@ -250,6 +278,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1046400/?cc=jp",
         "checkedAt": "2026-12-18T08:37:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "astronite",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "PS",
+        "price": 720,
+        "discount": 60,
+        "regular": 1800,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP0078-CUSA35912_00-0595403597602379",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
     },
@@ -941,6 +983,20 @@
       }
     },
     {
+      "gameId": "dewdrop-dynasty",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "Steam",
+        "price": 900,
+        "discount": 25,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1444080/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "dust-an-elysian-tail",
       "date": "2026-12-18",
       "offer": {
@@ -1277,6 +1333,20 @@
       }
     },
     {
+      "gameId": "grim-guardians-demon-purge",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "Steam",
+        "price": 1392,
+        "discount": 60,
+        "regular": 3480,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2081400/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "grim-guardians-servants-of-the-dark",
       "date": "2026-12-18",
       "offer": {
@@ -1483,6 +1553,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/imp-of-the-sun/9mzg0kq795ns",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "inayah-life-after-gods",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "PS",
+        "price": 990,
+        "discount": 50,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAHPS5EU0000",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
     },
@@ -2230,6 +2314,20 @@
       }
     },
     {
+      "gameId": "oirbo",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "PS",
+        "price": 847,
+        "discount": 65,
+        "regular": 2420,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA18810_00-OIRBOPS5NA000000",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "ori-and-the-blind-forest",
       "date": "2026-12-18",
       "offer": {
@@ -2944,6 +3042,20 @@
       }
     },
     {
+      "gameId": "the-mobius-machine",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "PS",
+        "price": 1100,
+        "discount": 50,
+        "regular": 2200,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA16984_00-0338096778911691",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "the-siege-and-the-sandfox",
       "date": "2026-12-18",
       "offer": {
@@ -3053,6 +3165,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/transiruby/9n5pqqq34bsr",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "trinity-fusion",
+      "date": "2026-12-20",
+      "offer": {
+        "platform": "PS",
+        "price": 1039,
+        "discount": 65,
+        "regular": 2970,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-3TRINITYFUSION",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
     },

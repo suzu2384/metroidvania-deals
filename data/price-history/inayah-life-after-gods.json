@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "inayah-life-after-gods",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "price": 990,
+        "discount": 50,
+        "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

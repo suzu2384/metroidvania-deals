@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "astronite",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "price": 720,
+        "discount": 60,
+        "regular": 1800,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

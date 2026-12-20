@@ -6702,7 +6702,9 @@
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 212571,
+    "igdbImageId": "co68y5"
   },
   {
     "id": "akatori",
@@ -6726,7 +6728,9 @@
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 140375,
+    "igdbImageId": "cocm6f"
   },
   {
     "id": "dewdrop-dynasty",
@@ -6751,7 +6755,9 @@
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 144260,
+    "igdbImageId": "cobzz1"
   },
   {
     "id": "ariana-and-the-elder-codex",
@@ -6775,7 +6781,9 @@
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 329725,
+    "igdbImageId": "coaqoo"
   },
   {
     "id": "crystal-project",
@@ -6802,7 +6810,9 @@
         "checkedAt": "2026-12-20T07:35:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 181444,
+    "igdbImageId": "co48fv"
   },
   {
     "id": "raider-kid-and-the-ruby-chest",
@@ -6827,7 +6837,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 130287,
+    "igdbImageId": "co2lxs"
   },
   {
     "id": "cookie-cutter",
@@ -6852,7 +6864,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 205700,
+    "igdbImageId": "co4w84"
   },
   {
     "id": "alice-escaped",
@@ -6878,7 +6892,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 143529,
+    "igdbImageId": "co2tat"
   },
   {
     "id": "trinity-fusion",
@@ -6903,7 +6919,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 218520,
+    "igdbImageId": "co5bh3"
   },
   {
     "id": "the-mobius-machine",
@@ -6929,7 +6947,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 258373,
+    "igdbImageId": "co7on7"
   },
   {
     "id": "astronite",
@@ -6954,7 +6974,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 142480,
+    "igdbImageId": "co55vd"
   },
   {
     "id": "inayah-life-after-gods",
@@ -6980,7 +7002,9 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 317838,
+    "igdbImageId": "co8voz"
   },
   {
     "id": "oirbo",
@@ -7006,6 +7030,8 @@
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 118398,
+    "igdbImageId": "co9dv9"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "raider-kid-and-the-ruby-chest",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "price": 1100,
+        "discount": 0,
+        "regular": 1100,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

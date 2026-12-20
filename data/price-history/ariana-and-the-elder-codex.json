@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ariana-and-the-elder-codex",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "price": 3465,
+        "discount": 30,
+        "regular": 4950,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

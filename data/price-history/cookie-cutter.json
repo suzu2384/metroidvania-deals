@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "cookie-cutter",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "price": 3300,
+        "discount": 0,
+        "regular": 3300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

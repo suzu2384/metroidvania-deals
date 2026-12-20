@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "grim-guardians-demon-purge",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "price": 1392,
+        "discount": 60,
+        "regular": 3480,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
