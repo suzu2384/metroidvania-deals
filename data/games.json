@@ -6679,5 +6679,333 @@
     ],
     "igdbId": 163820,
     "igdbImageId": "co3nby"
+  },
+  {
+    "id": "grim-guardians-demon-purge",
+    "title": "グリム・ガーディアンズ デーモンパージ",
+    "igdbQuery": "Gal Guardians: Demon Purge",
+    "description": "悪魔の城と化した学校で姉妹を切り替え、ボスから得たサブウェポンで新たな探索路を開く。",
+    "tags": [
+      "変身・能力切替",
+      "協力プレイ"
+    ],
+    "color": "#526779",
+    "symbol": "グ",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1392,
+        "discount": 60,
+        "regular": 3480,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2081400/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "akatori",
+    "title": "Akatori",
+    "igdbQuery": "Akatori",
+    "description": "琥珀の世界を旅し、杖の能力を解放して滑空・壁登りなどで隠れた場所を探索する。",
+    "tags": [
+      "移動アクション",
+      "ドット絵"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1199,
+        "discount": 40,
+        "regular": 1999,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1442520/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "dewdrop-dynasty",
+    "title": "Dewdrop Dynasty",
+    "igdbQuery": "Dewdrop Dynasty",
+    "description": "銃撃ジャンプで相互接続した世界を探索し、アイテムや能力を解放して秘密を集める。",
+    "tags": [
+      "明るい世界",
+      "ドット絵",
+      "移動アクション"
+    ],
+    "color": "#526779",
+    "symbol": "D",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 900,
+        "discount": 25,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1444080/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "ariana-and-the-elder-codex",
+    "title": "魔法司書アリアナ ～七英傑の書～",
+    "igdbQuery": "Ariana and the Elder Codex",
+    "description": "七英傑の書に入り、敵を倒して得た魔法と能力で到達できなかった場所へ進む。",
+    "tags": [
+      "ファンタジー",
+      "育成"
+    ],
+    "color": "#526779",
+    "symbol": "魔",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 3465,
+        "discount": 30,
+        "regular": 4950,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3986690/",
+        "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "crystal-project",
+    "title": "Crystal Project",
+    "igdbQuery": "Crystal Project",
+    "description": "クリスタルを探すノンリニアRPG。クラス編成と足場移動でシームレスな世界を探索する。",
+    "tags": [
+      "RPG",
+      "探索重視",
+      "足場アクション",
+      "育成",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 1420,
+        "discount": 0,
+        "regular": 1420,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000147720",
+        "checkedAt": "2026-12-20T07:35:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "raider-kid-and-the-ruby-chest",
+    "title": "Raider Kid and the Ruby Chest",
+    "igdbQuery": "Raider Kid and the Ruby Chest",
+    "description": "遺跡を探検し、新能力や新装備で新たなエリアへ進む冒険アクション。",
+    "tags": [
+      "パズル",
+      "ドット絵",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "R",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 1100,
+        "discount": 0,
+        "regular": 1100,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP4591-CUSA60030_00-0696437297819087",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "cookie-cutter",
+    "title": "Cookie Cutter",
+    "igdbQuery": "Cookie Cutter",
+    "description": "巨大なメガストラクチャーを探索する手描きのメトロイドヴァニア。",
+    "tags": [
+      "手描き",
+      "SF",
+      "コンボ戦闘"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 3300,
+        "discount": 0,
+        "regular": 3300,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP6077-PPSA12569_00-0162905491629485",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "alice-escaped",
+    "title": "アリス・エスケイプト！",
+    "igdbQuery": "Alice Escaped!",
+    "description": "二人を切り替えて戦い、広大なフィールドを探索する2Dアクション。",
+    "tags": [
+      "コンボ戦闘",
+      "変身・能力切替",
+      "育成",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "ア",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP1038-CUSA43415_00-0464115607412200",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "trinity-fusion",
+    "title": "Trinity Fusion",
+    "igdbQuery": "Trinity Fusion",
+    "description": "三つの並行世界を巡るローグライトアクション。永続強化で進行ルートが広がる。",
+    "tags": [
+      "ローグライト",
+      "SF",
+      "3D"
+    ],
+    "color": "#526779",
+    "symbol": "T",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 1039,
+        "discount": 65,
+        "regular": 2970,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-3TRINITYFUSION",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "the-mobius-machine",
+    "title": "The Mobius Machine",
+    "igdbQuery": "The Mobius Machine",
+    "description": "相互接続した異星世界を探索し、装備で移動能力と新エリアを解放する。",
+    "tags": [
+      "SF",
+      "シューティング",
+      "探索重視",
+      "移動アクション"
+    ],
+    "color": "#526779",
+    "symbol": "T",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 1100,
+        "discount": 50,
+        "regular": 2200,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA16984_00-0338096778911691",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "astronite",
+    "title": "Astronite",
+    "igdbQuery": "Astronite",
+    "description": "1bit表現の広大なマップを探索し、パワーアップで各ゾーンを進む。",
+    "tags": [
+      "ドット絵",
+      "SF",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 720,
+        "discount": 60,
+        "regular": 1800,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP0078-CUSA35912_00-0595403597602379",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "inayah-life-after-gods",
+    "title": "INAYAH - Life after Gods",
+    "igdbQuery": "INAYAH - Life after Gods",
+    "description": "移動能力と形態変化を使い、隠し通路や宝を探す2D探索アクション。",
+    "tags": [
+      "変身・能力切替",
+      "手描き",
+      "移動アクション",
+      "SF"
+    ],
+    "color": "#526779",
+    "symbol": "I",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 990,
+        "discount": 50,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAHPS5EU0000",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "oirbo",
+    "title": "Oirbo",
+    "igdbQuery": "Oirbo",
+    "description": "相互接続した巨大宇宙船を探索し、新スキルで進める場所を広げる。",
+    "tags": [
+      "SF",
+      "手描き",
+      "パズル",
+      "足場アクション"
+    ],
+    "color": "#526779",
+    "symbol": "O",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 847,
+        "discount": 65,
+        "regular": 2420,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA18810_00-OIRBOPS5NA000000",
+        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]

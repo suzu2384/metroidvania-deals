@@ -1,5 +1,188 @@
 [
   {
+    "id": "2026-12-20-sales",
+    "date": "2026-12-20",
+    "title": "【12月20日】メトロイドヴァニアの新着セール9作品・最大65%OFF",
+    "tags": [
+      "セール情報",
+      "PS",
+      "Steam"
+    ],
+    "summary": "PS 5作品、Steam 4作品。最大65%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月20日に確認した、新規掲載・追加値下げのセール9作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "grim-guardians-demon-purge",
+      "akatori",
+      "dewdrop-dynasty",
+      "ariana-and-the-elder-codex",
+      "trinity-fusion",
+      "the-mobius-machine",
+      "astronite",
+      "inayah-life-after-gods",
+      "oirbo"
+    ],
+    "entries": [
+      {
+        "gameId": "grim-guardians-demon-purge",
+        "title": "グリム・ガーディアンズ デーモンパージ",
+        "description": "悪魔の城と化した学校で姉妹を切り替え、ボスから得たサブウェポンで新たな探索路を開く。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1392,
+            "discount": 60,
+            "regular": 3480,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2081400/",
+            "checkedAt": "2026-12-20T07:05:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "akatori",
+        "title": "Akatori",
+        "description": "琥珀の世界を旅し、杖の能力を解放して滑空・壁登りなどで隠れた場所を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1199,
+            "discount": 40,
+            "regular": 1999,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1442520/",
+            "checkedAt": "2026-12-20T07:05:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dewdrop-dynasty",
+        "title": "Dewdrop Dynasty",
+        "description": "銃撃ジャンプで相互接続した世界を探索し、アイテムや能力を解放して秘密を集める。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 900,
+            "discount": 25,
+            "regular": 1200,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1444080/",
+            "checkedAt": "2026-12-20T07:05:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ariana-and-the-elder-codex",
+        "title": "魔法司書アリアナ ～七英傑の書～",
+        "description": "七英傑の書に入り、敵を倒して得た魔法と能力で到達できなかった場所へ進む。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 3465,
+            "discount": 30,
+            "regular": 4950,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3986690/",
+            "checkedAt": "2026-12-20T07:05:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "trinity-fusion",
+        "title": "Trinity Fusion",
+        "description": "三つの並行世界を巡るローグライトアクション。永続強化で進行ルートが広がる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1039,
+            "discount": 65,
+            "regular": 2970,
+            "saleEnd": null,
+            "url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-3TRINITYFUSION",
+            "checkedAt": "2026-12-20T07:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-mobius-machine",
+        "title": "The Mobius Machine",
+        "description": "相互接続した異星世界を探索し、装備で移動能力と新エリアを解放する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1100,
+            "discount": 50,
+            "regular": 2200,
+            "saleEnd": null,
+            "url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA16984_00-0338096778911691",
+            "checkedAt": "2026-12-20T07:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "astronite",
+        "title": "Astronite",
+        "description": "1bit表現の広大なマップを探索し、パワーアップで各ゾーンを進む。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 720,
+            "discount": 60,
+            "regular": 1800,
+            "saleEnd": null,
+            "url": "https://store.playstation.com/ja-jp/product/JP0078-CUSA35912_00-0595403597602379",
+            "checkedAt": "2026-12-20T07:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "inayah-life-after-gods",
+        "title": "INAYAH - Life after Gods",
+        "description": "移動能力と形態変化を使い、隠し通路や宝を探す2D探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 990,
+            "discount": 50,
+            "regular": 1980,
+            "saleEnd": null,
+            "url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAHPS5EU0000",
+            "checkedAt": "2026-12-20T07:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "oirbo",
+        "title": "Oirbo",
+        "description": "相互接続した巨大宇宙船を探索し、新スキルで進める場所を広げる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 847,
+            "discount": 65,
+            "regular": 2420,
+            "saleEnd": null,
+            "url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA18810_00-OIRBOPS5NA000000",
+            "checkedAt": "2026-12-20T07:38:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-20T07:38:00+09:00"
+  },
+  {
     "id": "2026-12-19-sales",
     "date": "2026-12-19",
     "title": "【12月19日】メトロイドヴァニアの新着セール55作品・最大90%OFF",

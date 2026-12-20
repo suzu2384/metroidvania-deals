@@ -1,0 +1,146 @@
+[
+  {
+    "store": "steam",
+    "product_id": "2081400",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2081400/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "grim-guardians-demon-purge"
+  },
+  {
+    "store": "steam",
+    "product_id": "1442520",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/1442520/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "akatori"
+  },
+  {
+    "store": "steam",
+    "product_id": "1444080",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/1444080/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "dewdrop-dynasty"
+  },
+  {
+    "store": "steam",
+    "product_id": "3986690",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3986690/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "ariana-and-the-elder-codex"
+  },
+  {
+    "store": "nintendo",
+    "product_id": "D70010000147720",
+    "product_id_type": "product",
+    "store_url": "https://store-jp.nintendo.com/item/software/D70010000147720",
+    "platforms": [
+      "switch"
+    ],
+    "product_type": "base_game",
+    "game_id": "crystal-project"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP4591-CUSA60030_00-0696437297819087",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP4591-CUSA60030_00-0696437297819087",
+    "platforms": [
+      "ps4"
+    ],
+    "product_type": "base_game",
+    "game_id": "raider-kid-and-the-ruby-chest"
+  },
+  {
+    "store": "playstation",
+    "product_id": "JP6077-PPSA12569_00-0162905491629485",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/JP6077-PPSA12569_00-0162905491629485",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "cookie-cutter"
+  },
+  {
+    "store": "playstation",
+    "product_id": "JP1038-CUSA43415_00-0464115607412200",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/JP1038-CUSA43415_00-0464115607412200",
+    "platforms": [
+      "ps4"
+    ],
+    "product_type": "base_game",
+    "game_id": "alice-escaped"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP2329-PPSA15746_00-3TRINITYFUSION",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-3TRINITYFUSION",
+    "platforms": [
+      "ps4",
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "trinity-fusion"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP2638-PPSA16984_00-0338096778911691",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA16984_00-0338096778911691",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "the-mobius-machine"
+  },
+  {
+    "store": "playstation",
+    "product_id": "JP0078-CUSA35912_00-0595403597602379",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/JP0078-CUSA35912_00-0595403597602379",
+    "platforms": [
+      "ps4"
+    ],
+    "product_type": "base_game",
+    "game_id": "astronite"
+  },
+  {
+    "store": "playstation",
+    "product_id": "EP0822-PPSA31250_00-INAYAHPS5EU0000",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAHPS5EU0000",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "inayah-life-after-gods"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP7698-PPSA18810_00-OIRBOPS5NA000000",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA18810_00-OIRBOPS5NA000000",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "oirbo"
+  }
+]
