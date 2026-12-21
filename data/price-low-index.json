@@ -77,6 +77,12 @@
       "price": 850,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:35:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 715,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "hollow-knight-silksong": [
@@ -85,6 +91,20 @@
       "price": 1725,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1732,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "ori-and-the-will-of-the-wisps": [
+    {
+      "platform": "Switch",
+      "price": 880,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "bloodstained-ritual-of-the-night": [
@@ -93,6 +113,12 @@
       "price": 1370,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1507,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "ender-lilies": [
@@ -103,12 +129,50 @@
       "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
+  "ender-magnolia": [
+    {
+      "platform": "PS",
+      "price": 1802,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "afterimage": [
+    {
+      "platform": "PS",
+      "price": 1155,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
   "castlevania-dominus-collection": [
     {
       "platform": "Steam",
       "price": 1925,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    }
+  ],
+  "bo-path-of-the-teal-lotus": [
+    {
+      "platform": "Switch",
+      "price": 1485,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1485,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "voidwrought": [
+    {
+      "platform": "PS",
+      "price": 693,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "blasphemous-2": [
@@ -125,6 +189,66 @@
       "price": 880,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 880,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "cosmos-bit": [
+    {
+      "platform": "Switch",
+      "price": 150,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 165,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "wonder-boy-dragons-trap": [
+    {
+      "platform": "PS",
+      "price": 448,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "isles-of-sea-and-sky": [
+    {
+      "platform": "Switch",
+      "price": 1700,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "blaster-master-zero": [
+    {
+      "platform": "PS",
+      "price": 490,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "blaster-master-zero-2": [
+    {
+      "platform": "PS",
+      "price": 490,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "blaster-master-zero-3": [
+    {
+      "platform": "PS",
+      "price": 740,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "the-last-faith": [
@@ -133,6 +257,26 @@
       "price": 3200,
       "memberOnly": false,
       "checkedAt": "2026-12-09T07:24:14+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 1440,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1435,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "catmaze": [
+    {
+      "platform": "PS",
+      "price": 440,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "shadow-labyrinth": [
@@ -141,6 +285,38 @@
       "price": 1584,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    }
+  ],
+  "zau": [
+    {
+      "platform": "PS",
+      "price": 693,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "primal-planet": [
+    {
+      "platform": "PS",
+      "price": 1963,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "9-years-of-shadows": [
+    {
+      "platform": "PS",
+      "price": 1617,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "dandara": [
+    {
+      "platform": "PS",
+      "price": 430,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "supraland": [
@@ -189,6 +365,22 @@
       "checkedAt": "2026-12-18T08:38:00+09:00"
     }
   ],
+  "pronty": [
+    {
+      "platform": "Switch",
+      "price": 552,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "draconic-resurgence": [
+    {
+      "platform": "PS",
+      "price": 192,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
   "castlevania-advance-collection": [
     {
       "platform": "Steam",
@@ -201,6 +393,14 @@
       "price": 2200,
       "memberOnly": false,
       "checkedAt": "2026-12-09T07:24:14+09:00"
+    }
+  ],
+  "teslagrad-2": [
+    {
+      "platform": "PS",
+      "price": 625,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "yokus-island-express": [
@@ -223,6 +423,20 @@
       "price": 410,
       "memberOnly": false,
       "checkedAt": "2026-12-19T05:55:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 418,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "moonscars": [
+    {
+      "platform": "Switch",
+      "price": 792,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "worldless": [
@@ -231,6 +445,20 @@
       "price": 726,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 726,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "unsighted": [
+    {
+      "platform": "Switch",
+      "price": 836,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "awaken-astral-blade": [
@@ -239,6 +467,12 @@
       "price": 1150,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1375,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "haiku-the-robot": [
@@ -255,6 +489,12 @@
       "price": 990,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 990,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "souldiers": [
@@ -335,6 +575,12 @@
       "price": 920,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 924,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "rusted-moss": [
@@ -351,6 +597,12 @@
       "price": 850,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 852,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "vigil-the-longest-night": [
@@ -367,6 +619,12 @@
       "price": 1848,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1848,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "perfect-pencil": [
@@ -383,6 +641,12 @@
       "price": 1028,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 2541,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "astalon": [
@@ -391,6 +655,12 @@
       "price": 920,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 880,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "momodora-moonlit-farewell": [
@@ -399,6 +669,20 @@
       "price": 1008,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1260,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "transiruby": [
+    {
+      "platform": "PS",
+      "price": 924,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "guns-of-fury": [
@@ -415,6 +699,12 @@
       "price": 2420,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 2420,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "minoria": [
@@ -423,6 +713,12 @@
       "price": 690,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 660,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "steamworld-dig-2": [
@@ -463,6 +759,12 @@
       "price": 2000,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 2024,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "never-grave": [
@@ -501,6 +803,12 @@
       "price": 205,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 242,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "gigasword": [
@@ -509,6 +817,12 @@
       "price": 1360,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "PS",
+      "price": 1694,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
   "touhou-luna-nights": [
@@ -553,6 +867,110 @@
       "price": 100,
       "memberOnly": false,
       "checkedAt": "2026-12-19T05:55:00+09:00"
+    }
+  ],
+  "torii-beyond-the-gates": [
+    {
+      "platform": "PS",
+      "price": 462,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "bioframe-outpost": [
+    {
+      "platform": "PS",
+      "price": 825,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "biomorph": [
+    {
+      "platform": "PS",
+      "price": 1501,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "grime-2": [
+    {
+      "platform": "PS",
+      "price": 2062,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "mio-memories-in-orbit": [
+    {
+      "platform": "PS",
+      "price": 1501,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "rabi-ribi": [
+    {
+      "platform": "PS",
+      "price": 1188,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "infernax": [
+    {
+      "platform": "PS",
+      "price": 1144,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "crypt-custodian": [
+    {
+      "platform": "PS",
+      "price": 1859,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "phoenotopia-awakening": [
+    {
+      "platform": "PS",
+      "price": 1188,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "trinity-fusion": [
+    {
+      "platform": "PS",
+      "price": 1039,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "the-mobius-machine": [
+    {
+      "platform": "PS",
+      "price": 1100,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "astronite": [
+    {
+      "platform": "PS",
+      "price": 720,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "oirbo": [
+    {
+      "platform": "PS",
+      "price": 847,
+      "memberOnly": false,
+      "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ]
 }

@@ -2,12 +2,34 @@
   "schemaVersion": 1,
   "gameId": "akatori",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Steam": [
       {
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "price": 1199,
         "discount": 40,
         "regular": 1999,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null

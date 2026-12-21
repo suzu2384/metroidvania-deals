@@ -11,6 +11,15 @@
         "memberOnly": true,
         "saleStart": null,
         "saleEnd": "2026-12-20T23:59:00+09:00"
+      },
+      {
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "price": 986,
+        "discount": 67,
+        "regular": 2990,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00"
       }
     ],
     "Steam": [

@@ -2,34 +2,180 @@
   "prince-of-persia-lost-crown": [
     "Steam"
   ],
+  "hollow-knight": [
+    "PS"
+  ],
+  "hollow-knight-silksong": [
+    "PS"
+  ],
+  "ori-and-the-will-of-the-wisps": [
+    "Switch"
+  ],
+  "bloodstained-ritual-of-the-night": [
+    "PS"
+  ],
+  "ender-magnolia": [
+    "PS"
+  ],
+  "afterimage": [
+    "PS"
+  ],
+  "bo-path-of-the-teal-lotus": [
+    "Switch",
+    "PS"
+  ],
+  "voidwrought": [
+    "PS"
+  ],
+  "ultros": [
+    "PS"
+  ],
+  "cosmos-bit": [
+    "Switch",
+    "PS"
+  ],
+  "wonder-boy-dragons-trap": [
+    "PS"
+  ],
+  "isles-of-sea-and-sky": [
+    "Switch"
+  ],
+  "blaster-master-zero": [
+    "PS"
+  ],
+  "blaster-master-zero-2": [
+    "PS"
+  ],
+  "blaster-master-zero-3": [
+    "PS"
+  ],
+  "the-last-faith": [
+    "Switch",
+    "PS"
+  ],
+  "catmaze": [
+    "PS"
+  ],
+  "zau": [
+    "PS"
+  ],
+  "primal-planet": [
+    "PS"
+  ],
+  "9-years-of-shadows": [
+    "PS"
+  ],
+  "dandara": [
+    "PS"
+  ],
   "supraland": [
     "Steam"
   ],
   "supraland-six-inches-under": [
     "Steam"
   ],
+  "pronty": [
+    "Switch"
+  ],
+  "draconic-resurgence": [
+    "PS"
+  ],
+  "teslagrad-2": [
+    "PS"
+  ],
   "monster-sanctuary": [
-    "Xbox"
+    "Xbox",
+    "PS"
+  ],
+  "moonscars": [
+    "Switch"
+  ],
+  "worldless": [
+    "PS"
+  ],
+  "unsighted": [
+    "Switch"
   ],
   "awaken-astral-blade": [
-    "Steam"
+    "Steam",
+    "PS"
   ],
   "haiku-the-robot": [
     "Steam"
   ],
   "ghost-song": [
-    "Steam"
+    "Steam",
+    "Switch"
   ],
   "adventure-of-samsara": [
-    "Steam"
+    "Steam",
+    "PS"
+  ],
+  "yars-rising": [
+    "PS"
   ],
   "vigil-the-longest-night": [
     "Steam"
   ],
+  "yohane-blaze-in-the-deepblue": [
+    "PS"
+  ],
+  "grime": [
+    "PS"
+  ],
+  "astalon": [
+    "PS"
+  ],
+  "momodora-moonlit-farewell": [
+    "PS"
+  ],
+  "transiruby": [
+    "PS"
+  ],
+  "grim-guardians-servants-of-the-dark": [
+    "PS"
+  ],
   "minoria": [
-    "Steam"
+    "Steam",
+    "PS"
+  ],
+  "silver-pines": [
+    "PS"
   ],
   "maseylia-echoes-of-the-past": [
     "Steam"
+  ],
+  "imp-of-the-sun": [
+    "PS"
+  ],
+  "gigasword": [
+    "PS"
+  ],
+  "torii-beyond-the-gates": [
+    "PS"
+  ],
+  "bioframe-outpost": [
+    "PS"
+  ],
+  "biomorph": [
+    "PS"
+  ],
+  "grime-2": [
+    "PS"
+  ],
+  "mio-memories-in-orbit": [
+    "PS"
+  ],
+  "rabi-ribi": [
+    "PS"
+  ],
+  "infernax": [
+    "PS"
+  ],
+  "crypt-custodian": [
+    "PS"
+  ],
+  "phoenotopia-awakening": [
+    "PS"
   ]
 }

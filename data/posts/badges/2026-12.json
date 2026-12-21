@@ -1299,5 +1299,336 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-21-sales": {
+    "9-years-of-shadows": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "adventure-of-samsara": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "afterimage": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "alice-escaped": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "ariana-and-the-elder-codex": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "astalon": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "astronite": {
+      "Switch": {
+        "type": "platform"
+      },
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "awaken-astral-blade": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "bioframe-outpost": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "biomorph": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero-2": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "blaster-master-zero-3": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "bloodstained-ritual-of-the-night": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "bo-path-of-the-teal-lotus": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "catmaze": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "cosmos-bit": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "crypt-custodian": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "crystal-project": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "dandara": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "draconic-resurgence": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "ender-magnolia": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "ghost-song": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "gigasword": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "grim-guardians-demon-purge": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "grim-guardians-servants-of-the-dark": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "grime": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "grime-2": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "hollow-knight": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "hollow-knight-silksong": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "imp-of-the-sun": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "inayah-life-after-gods": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "infernax": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "isles-of-sea-and-sky": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "minoria": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "mio-memories-in-orbit": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "momodora-moonlit-farewell": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "monster-sanctuary": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "moonscars": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "oirbo": {
+      "Steam": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "ori-and-the-will-of-the-wisps": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "phoenotopia-awakening": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "primal-planet": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "pronty": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "rabi-ribi": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "raider-kid-and-the-ruby-chest": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "silver-pines": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "teslagrad-2": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "the-last-faith": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "the-mobius-machine": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "torii-beyond-the-gates": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "transiruby": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "trinity-fusion": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "ultros": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "unsighted": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "voidwrought": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "wonder-boy-dragons-trap": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "worldless": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "yars-rising": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "yohane-blaze-in-the-deepblue": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "zau": {
+      "PS": {
+        "type": "platform"
+      }
+    }
   }
 }

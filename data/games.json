@@ -7334,7 +7334,9 @@
     ],
     "color": "#526779",
     "symbol": "K",
-    "offers": []
+    "offers": [],
+    "igdbId": 212068,
+    "igdbImageId": "co5huz"
   },
   {
     "id": "chronicles-of-the-wolf",
@@ -7347,7 +7349,9 @@
     ],
     "color": "#526779",
     "symbol": "C",
-    "offers": []
+    "offers": [],
+    "igdbId": 258184,
+    "igdbImageId": "co9wqn"
   },
   {
     "id": "sheepo",
@@ -7360,6 +7364,8 @@
     ],
     "color": "#526779",
     "symbol": "S",
-    "offers": []
+    "offers": [],
+    "igdbId": 132631,
+    "igdbImageId": "co2gpx"
   }
 ]

@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "gameId": "crystal-project",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "price": 1430,
+        "discount": 0,
+        "regular": 1430,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "price": 923,
+        "discount": 35,
+        "regular": 1420,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Switch": [
       {
         "checkedAt": "2026-12-20T07:35:00+09:00",
