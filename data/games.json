@@ -7323,5 +7323,43 @@
     ],
     "igdbId": 118398,
     "igdbImageId": "co9dv9"
+  },
+  {
+    "id": "kalinur",
+    "title": "Kalinur",
+    "igdbQuery": "Kalinur",
+    "description": "城を探索し、魔法使いを見つけて倒すレトロなメトロイドヴァニア。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "K",
+    "offers": []
+  },
+  {
+    "id": "chronicles-of-the-wolf",
+    "title": "Chronicles of the Wolf",
+    "igdbQuery": "Chronicles of the Wolf",
+    "description": "相互につながった城や要塞、森、村を探索し、武器・アイテムや新能力で攻略する探索型アクション。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": []
+  },
+  {
+    "id": "sheepo",
+    "title": "Sheepo",
+    "igdbQuery": "Sheepo",
+    "description": "戦闘ではなく足場アクションと探索が中心。卵を集めて生物へ変身し、惑星のより深い範囲へ進む。",
+    "tags": [
+      "変身・能力切替",
+      "足場アクション"
+    ],
+    "color": "#526779",
+    "symbol": "S",
+    "offers": []
   }
 ]

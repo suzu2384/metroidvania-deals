@@ -143,5 +143,41 @@
     ],
     "product_type": "base_game",
     "game_id": "oirbo"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nhrv2hkm5hm",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/kalinur/9nhrv2hkm5hm",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "kalinur"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nzdb3vzwl82",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/chronicles-of-the-wolf/9nzdb3vzwl82",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "chronicles-of-the-wolf"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9p2hm4trrkm8",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/sheepo/9p2hm4trrkm8",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "sheepo"
   }
 ]
