@@ -1,0 +1,23 @@
+name: Schedule diagnostic
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/schedule-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Record trigger and time
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          printf 'event=%s schedule=%s\n' "$EVENT" "$SCHEDULE"
+          date -u '+UTC %Y-%m-%d %H:%M:%S'
+          TZ=Asia/Tokyo date '+JST %Y-%m-%d %H:%M:%S'
