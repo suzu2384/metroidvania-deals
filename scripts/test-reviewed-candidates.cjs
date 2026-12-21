@@ -27,3 +27,15 @@ assert.deepEqual(priced.issues,[]);
 assert.equal(priced.games.at(-1).offers[0].price,500);
 assert.equal(priced.monthPosts[0].id,date+'-sales');
 console.log('Reviewed candidate tests passed');
+
+const corrected={store:'playstation',product_id:'EP0822-PPSA31250_00-INAYAH0000000PS5',store_url:'https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAH0000000PS5',game_id:'inayah-life-after-gods',platforms:['ps5'],product_type:'base_game'};
+const obsolete={...corrected,product_id:'EP0822-PPSA31250_00-INAYAHPS5EU0000',store_url:'https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAHPS5EU0000'};
+const replay=run({...candidate,game_id:corrected.game_id,products:[obsolete]},{registeredProducts:[corrected]});
+assert.deepEqual(replay.issues,[]);
+assert.deepEqual(replay.games,catalog);
+assert.deepEqual(replay.registeredProducts,[corrected]);
+const unknown=run({...candidate,products:[{...product,price_observation_ref:{observed_at:date+'T06:00:00+09:00'}}]},{readObservation(){return {...product,observed_at:date+'T06:00:00+09:00',currency:'JPY',region:'JP',current_price:850,regular_price:null,discount_percent:null};}});
+assert.deepEqual(unknown.issues,[]);
+assert.equal(unknown.registeredProducts.length,1);
+assert.deepEqual(unknown.games.at(-1).offers,[]);
+assert.match(unknown.priceWarnings[0].reason,/unconfirmed/);
