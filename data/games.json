@@ -253,10 +253,10 @@
         "price": 986,
         "discount": 67,
         "regular": 2990,
-        "saleEnd": "2026-12-20T23:59:00+09:00",
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP0102-CUSA15015_00-MMZZLC0000000001",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
-        "memberOnly": true
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
       },
       {
         "platform": "Xbox",
@@ -364,12 +364,12 @@
       },
       {
         "platform": "PS",
-        "price": 1430,
-        "discount": 0,
+        "price": 715,
+        "discount": 50,
         "regular": 1430,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP1805-CUSA13285_00-JPPS400000000001",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -420,12 +420,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 1732,
+        "discount": 25,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP1805-PPSA12544_00-HKSILKSONGPS5000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -503,12 +503,12 @@
       },
       {
         "platform": "Switch",
-        "price": 3520,
-        "discount": 0,
+        "price": 880,
+        "discount": 75,
         "regular": 3520,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000034724",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -587,12 +587,12 @@
       },
       {
         "platform": "PS",
-        "price": 6028,
-        "discount": 0,
+        "price": 1507,
+        "discount": 75,
         "regular": 6028,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP0114-CUSA17388_00-BLOODSTAINED0000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -699,12 +699,12 @@
       },
       {
         "platform": "PS",
-        "price": 3278,
-        "discount": 0,
+        "price": 1802,
+        "discount": 45,
         "regular": 3278,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP6421-CUSA48223_00-0494928559278805",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -757,12 +757,12 @@
       },
       {
         "platform": "PS",
-        "price": 3850,
-        "discount": 0,
+        "price": 1155,
+        "discount": 70,
         "regular": 3850,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP4735-PPSA14052_00-AFTERIMAGEBASE00",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -859,22 +859,22 @@
       },
       {
         "platform": "Switch",
-        "price": 2970,
-        "discount": 0,
+        "price": 1485,
+        "discount": 50,
         "regular": 2970,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000080509",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
         "platform": "PS",
-        "price": 2970,
-        "discount": 0,
+        "price": 1485,
+        "discount": 50,
         "regular": 2970,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP0507-PPSA22388_00-BOTEALLOTUS000JP",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -934,12 +934,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 693,
+        "discount": 70,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP6928-PPSA29246_00-0012901878006177",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -1083,12 +1083,12 @@
       },
       {
         "platform": "PS",
-        "price": 3520,
-        "discount": 0,
+        "price": 880,
+        "discount": 75,
         "regular": 3520,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP6777-PPSA14348_00-ULTROS00000PS5EU",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -1173,22 +1173,22 @@
       },
       {
         "platform": "Switch",
-        "price": 500,
-        "discount": 0,
+        "price": 150,
+        "discount": 70,
         "regular": 500,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000049154",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
         "platform": "PS",
-        "price": 550,
-        "discount": 0,
+        "price": 165,
+        "discount": 70,
         "regular": 550,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1190-PPSA06271_00-RATAGAMCOSMOSBIT",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -1320,12 +1320,12 @@
       },
       {
         "platform": "PS",
-        "price": 2241,
-        "discount": 0,
+        "price": 448,
+        "discount": 80,
         "regular": 2241,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP1482-CUSA07029_00-JPPS400000000001",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -1388,12 +1388,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2000,
-        "discount": 0,
+        "price": 1700,
+        "discount": 15,
         "regular": 2000,
-        "saleEnd": null,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000055787",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -1519,12 +1519,12 @@
       },
       {
         "platform": "PS",
-        "price": 980,
-        "discount": 0,
+        "price": 490,
+        "discount": 50,
         "regular": 980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1368-CUSA19647_00-BLASTERMASTER001",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -1575,12 +1575,12 @@
       },
       {
         "platform": "PS",
-        "price": 980,
-        "discount": 0,
+        "price": 490,
+        "discount": 50,
         "regular": 980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1368-CUSA19648_00-BLASTERMASTER002",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -1630,12 +1630,12 @@
       },
       {
         "platform": "PS",
-        "price": 1480,
-        "discount": 0,
+        "price": 740,
+        "discount": 50,
         "regular": 1480,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1368-CUSA27578_00-BLASTERMASTER003",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -1796,22 +1796,22 @@
       },
       {
         "platform": "Switch",
-        "price": 3200,
-        "discount": 0,
+        "price": 1440,
+        "discount": 55,
         "regular": 3200,
-        "saleEnd": null,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000056205",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
         "platform": "PS",
-        "price": 3190,
-        "discount": 0,
+        "price": 1435,
+        "discount": 55,
         "regular": 3190,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP3639-PPSA09347_00-9261584584478566",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -1841,12 +1841,12 @@
       },
       {
         "platform": "PS",
-        "price": 1100,
-        "discount": 0,
+        "price": 440,
+        "discount": 60,
         "regular": 1100,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP0896-PPSA08980_00-RATALAIKACATMAZE",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -2212,12 +2212,12 @@
       },
       {
         "platform": "PS",
-        "price": 1980,
-        "discount": 0,
+        "price": 693,
+        "discount": 65,
         "regular": 1980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP0006-PPSA18471_00-PS50000000000ZAU",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -2468,12 +2468,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 1963,
+        "discount": 15,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP7793-PPSA39815_00-PRIMALPLANETGAME",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -2514,12 +2514,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 1617,
+        "discount": 30,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1134-PPSA36570_00-0044907277607939",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -2569,12 +2569,12 @@
       },
       {
         "platform": "PS",
-        "price": 1722,
-        "discount": 0,
+        "price": 430,
+        "discount": 75,
         "regular": 1722,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP2187-CUSA10571_00-JPPS400000000001",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -3034,12 +3034,12 @@
       },
       {
         "platform": "Switch",
-        "price": 1840,
-        "discount": 0,
+        "price": 552,
+        "discount": 70,
         "regular": 1840,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000057979",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -3143,12 +3143,12 @@
     "offers": [
       {
         "platform": "PS",
-        "price": 770,
-        "discount": 0,
+        "price": 192,
+        "discount": 75,
         "regular": 770,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP7094-PPSA31956_00-0326094686791786",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -3254,12 +3254,12 @@
       },
       {
         "platform": "PS",
-        "price": 2500,
-        "discount": 0,
+        "price": 625,
+        "discount": 75,
         "regular": 2500,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP4735-PPSA07608_00-TESLAGRAD2000000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -3431,12 +3431,12 @@
       },
       {
         "platform": "PS",
-        "price": 2090,
-        "discount": 0,
+        "price": 418,
+        "discount": 80,
         "regular": 2090,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP4064-CUSA19142_00-MONSANCTUARY0000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -3512,12 +3512,12 @@
       },
       {
         "platform": "Switch",
-        "price": 1980,
-        "discount": 0,
+        "price": 792,
+        "discount": 60,
         "regular": 1980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000050916",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -3575,12 +3575,12 @@
       },
       {
         "platform": "PS",
-        "price": 2420,
-        "discount": 0,
+        "price": 726,
+        "discount": 70,
         "regular": 2420,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP2680-PPSA16665_00-0370904842766021",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -3623,12 +3623,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2090,
-        "discount": 0,
+        "price": 836,
+        "discount": 60,
         "regular": 2090,
-        "saleEnd": null,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000040587",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -3682,12 +3682,12 @@
       },
       {
         "platform": "PS",
-        "price": 2750,
-        "discount": 0,
+        "price": 1375,
+        "discount": 50,
         "regular": 2750,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP7843-PPSA22485_00-AWAKMGPS500000JP",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -3742,12 +3742,12 @@
       },
       {
         "platform": "Switch",
-        "price": 1980,
-        "discount": 0,
+        "price": 990,
+        "discount": 50,
         "regular": 1980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-03T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000052658",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4132,12 +4132,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 924,
+        "discount": 60,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP0182-PPSA23240_00-ADVENTURESAMSARA",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4236,12 +4236,12 @@
       },
       {
         "platform": "PS",
-        "price": 3410,
-        "discount": 0,
+        "price": 852,
+        "discount": 75,
         "regular": 3410,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP0182-PPSA20824_00-0714792443342625",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4329,12 +4329,12 @@
       },
       {
         "platform": "PS",
-        "price": 5280,
-        "discount": 0,
+        "price": 1848,
+        "discount": 65,
         "regular": 5280,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1368-PPSA17175_00-YOHANEBDAPPJP000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4422,12 +4422,12 @@
       },
       {
         "platform": "PS",
-        "price": 3630,
-        "discount": 0,
+        "price": 2541,
+        "discount": 30,
         "regular": 3630,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP3385-PPSA03276_00-7615705078937172",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4476,12 +4476,12 @@
       },
       {
         "platform": "PS",
-        "price": 2200,
-        "discount": 0,
+        "price": 880,
+        "discount": 60,
         "regular": 2200,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP4108-CUSA25972_00-ASTALONJP0000000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4541,12 +4541,12 @@
       },
       {
         "platform": "PS",
-        "price": 1680,
-        "discount": 0,
+        "price": 1260,
+        "discount": 25,
         "regular": 1680,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP0122-PPSA25804_00-000000MOMODORAMF",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -4587,12 +4587,12 @@
       },
       {
         "platform": "PS",
-        "price": 1540,
-        "discount": 0,
+        "price": 924,
+        "discount": 40,
         "regular": 1540,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1178-CUSA32149_00-7487985930152046",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4678,12 +4678,12 @@
       },
       {
         "platform": "PS",
-        "price": 4400,
-        "discount": 0,
+        "price": 2420,
+        "discount": 45,
         "regular": 4400,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1368-PPSA27182_00-GGAC2PSAPP000000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4732,12 +4732,12 @@
       },
       {
         "platform": "PS",
-        "price": 2200,
-        "discount": 0,
+        "price": 660,
+        "discount": 70,
         "regular": 2200,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP4108-CUSA19044_00-MINORIAJP0000000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -4985,12 +4985,12 @@
       },
       {
         "platform": "PS",
-        "price": 2530,
-        "discount": 0,
+        "price": 2024,
+        "discount": 20,
         "regular": 2530,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP4064-PPSA34013_00-0360775367129469",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -5046,10 +5046,10 @@
         "price": 1386,
         "discount": 30,
         "regular": 1980,
-        "saleEnd": "2026-12-20T23:59:00+09:00",
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP6360-CUSA51746_00-0756053259517685",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
-        "memberOnly": true
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
       },
       {
         "platform": "Xbox",
@@ -5213,12 +5213,12 @@
       },
       {
         "platform": "PS",
-        "price": 2420,
-        "discount": 0,
+        "price": 242,
+        "discount": 90,
         "regular": 2420,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP2520-PPSA05973_00-7522663106015333",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -5294,12 +5294,12 @@
       },
       {
         "platform": "PS",
-        "price": 2420,
-        "discount": 0,
+        "price": 1694,
+        "discount": 30,
         "regular": 2420,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA27766_00-0970259942664531",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -5704,12 +5704,12 @@
       },
       {
         "platform": "PS",
-        "price": 1540,
-        "discount": 0,
+        "price": 462,
+        "discount": 70,
         "regular": 1540,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP6985-PPSA32692_00-0737156190750313",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -5800,12 +5800,12 @@
       },
       {
         "platform": "PS",
-        "price": 1650,
-        "discount": 0,
+        "price": 825,
+        "discount": 50,
         "regular": 1650,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EB1075-PPSA23451_00-BFRAMEOUTPOSTPS5",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -5959,12 +5959,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 1501,
+        "discount": 35,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP5478-PPSA23339_00-0112187226507885",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6012,12 +6012,12 @@
       },
       {
         "platform": "PS",
-        "price": 2750,
-        "discount": 0,
+        "price": 2062,
+        "discount": 25,
         "regular": 2750,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP6928-PPSA34673_00-0786583551129266",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6065,12 +6065,12 @@
       },
       {
         "platform": "PS",
-        "price": 2310,
-        "discount": 0,
+        "price": 1501,
+        "discount": 35,
         "regular": 2310,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA20661_00-MIOMRYINORBIT000",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6270,12 +6270,12 @@
       },
       {
         "platform": "PS",
-        "price": 1980,
-        "discount": 0,
+        "price": 1188,
+        "discount": 40,
         "regular": 1980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP0704-CUSA09371_00-0000000000000001",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6352,12 +6352,12 @@
       },
       {
         "platform": "PS",
-        "price": 2860,
-        "discount": 0,
+        "price": 1144,
+        "discount": 60,
         "regular": 2860,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/HP5035-CUSA32042_00-INFERNAXTACSIEJA",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -6454,12 +6454,12 @@
       },
       {
         "platform": "PS",
-        "price": 2860,
-        "discount": 0,
+        "price": 1859,
+        "discount": 35,
         "regular": 2860,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/EP5335-PPSA22452_00-CRYPTCUSTODIAN00",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -6602,12 +6602,12 @@
       },
       {
         "platform": "PS",
-        "price": 1980,
-        "discount": 0,
+        "price": 1188,
+        "discount": 40,
         "regular": 1980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP1178-CUSA26867_00-0404947008980030",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       },
       {
@@ -6701,6 +6701,36 @@
         "url": "https://store.steampowered.com/app/2081400/",
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1392,
+        "discount": 60,
+        "regular": 3480,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000061624",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1391,
+        "discount": 60,
+        "regular": 3479,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP1368-PPSA09598_00-GGACPSAPP0000000",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1392,
+        "discount": 60,
+        "regular": 3480,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9pbq9gd899zc",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 212571,
@@ -6726,6 +6756,26 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1442520/",
         "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EB2488-PPSA36787_00-0013647960323585",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/akatori/9nmdt29v25wl",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6780,6 +6830,26 @@
         "url": "https://store.steampowered.com/app/3986690/",
         "checkedAt": "2026-12-20T07:05:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 4862,
+        "discount": 35,
+        "regular": 7480,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000092474",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 4862,
+        "discount": 35,
+        "regular": 7480,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0031-PPSA27910_00-MLARIANANSGAM000",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 329725,
@@ -6809,6 +6879,26 @@
         "url": "https://store-jp.nintendo.com/item/software/D70010000147720",
         "checkedAt": "2026-12-20T07:35:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1430,
+        "discount": 0,
+        "regular": 1430,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UB0668-PPSA32876_00-0409545896829008",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 923,
+        "discount": 35,
+        "regular": 1420,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1637730/Crystal_Project/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 181444,
@@ -6836,6 +6926,36 @@
         "url": "https://store.playstation.com/ja-jp/product/UP4591-CUSA60030_00-0696437297819087",
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1050,
+        "discount": 0,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000135906",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 460,
+        "discount": 50,
+        "regular": 920,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1085040/Raider_Kid_and_the_Ruby_Chest/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 930,
+        "discount": 0,
+        "regular": 930,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nsj5mj0h1r0",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 130287,
@@ -6862,6 +6982,26 @@
         "saleEnd": null,
         "url": "https://store.playstation.com/ja-jp/product/JP6077-PPSA12569_00-0162905491629485",
         "checkedAt": "2026-12-20T07:38:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1924430/Cookie_Cutter_Overkill_Edition/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/cookie-cutter/9nfgrpr749wj",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6891,6 +7031,26 @@
         "url": "https://store.playstation.com/ja-jp/product/JP1038-CUSA43415_00-0464115607412200",
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000067461",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 990,
+        "discount": 50,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1489410/Alice_Escaped/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 143529,
@@ -6914,9 +7074,39 @@
         "price": 1039,
         "discount": 65,
         "regular": 2970,
-        "saleEnd": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP2329-PPSA15746_00-0911368838775149",
-        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 3100,
+        "discount": 0,
+        "regular": 3100,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000069737",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 575,
+        "discount": 75,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1911360/Trinity_Fusion/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/trinity-fusion/9nwf05vwqcs8",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6942,9 +7132,29 @@
         "price": 1100,
         "discount": 50,
         "regular": 2200,
-        "saleEnd": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP2638-PPSA10988_00-MADWMOBIUSPS5USA",
-        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1150,
+        "discount": 50,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2281940/The_Mobius_Machine/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/the-mobius-machine/9ngg6h4tvkfl",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -6969,9 +7179,39 @@
         "price": 720,
         "discount": 60,
         "regular": 1800,
-        "saleEnd": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP0078-PPSA10667_00-ASTRONITE0000000",
-        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 500,
+        "discount": 72,
+        "regular": 1800,
+        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000059188",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 380,
+        "discount": 75,
+        "regular": 1520,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1489590/Astronite/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/astronite/9p3s74g8t2b7",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],
@@ -7001,6 +7241,26 @@
         "url": "https://store.playstation.com/ja-jp/product/EP0822-PPSA31250_00-INAYAH0000000PS5",
         "checkedAt": "2026-12-20T07:38:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 760,
+        "discount": 60,
+        "regular": 1900,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3199390/INAYAH_Life_after_Gods/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2100,
+        "discount": 0,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/inayah-life-after-gods/9nzlr7hlvd18",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 317838,
@@ -7025,9 +7285,39 @@
         "price": 847,
         "discount": 65,
         "regular": 2420,
-        "saleEnd": null,
+        "saleEnd": "2026-12-21T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP7698-PPSA29307_00-0261982299442345",
-        "checkedAt": "2026-12-20T07:38:00+09:00",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 2050,
+        "discount": 0,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000076198",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 425,
+        "discount": 75,
+        "regular": 1700,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1074280/Oirbo/",
+        "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 820,
+        "discount": 60,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/oirbo/9nf744df5fq3",
+        "checkedAt": "2026-12-21T07:40:00+09:00",
         "memberOnly": false
       }
     ],

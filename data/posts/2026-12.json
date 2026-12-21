@@ -1,5 +1,1242 @@
 [
   {
+    "id": "2026-12-21-sales",
+    "date": "2026-12-21",
+    "title": "【12月21日】メトロイドヴァニアの新着セール63作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "PS",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 12作品、PS 49作品、Steam 8作品、Xbox 2作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月21日に確認した、新規掲載・追加値下げのセール63作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "9-years-of-shadows",
+      "adventure-of-samsara",
+      "afterimage",
+      "alice-escaped",
+      "ariana-and-the-elder-codex",
+      "astalon",
+      "astronite",
+      "awaken-astral-blade",
+      "bioframe-outpost",
+      "biomorph",
+      "blaster-master-zero",
+      "blaster-master-zero-2",
+      "blaster-master-zero-3",
+      "bloodstained-ritual-of-the-night",
+      "bo-path-of-the-teal-lotus",
+      "catmaze",
+      "cosmos-bit",
+      "crypt-custodian",
+      "crystal-project",
+      "dandara",
+      "draconic-resurgence",
+      "ender-magnolia",
+      "ghost-song",
+      "gigasword",
+      "grim-guardians-demon-purge",
+      "grim-guardians-servants-of-the-dark",
+      "grime",
+      "grime-2",
+      "hollow-knight",
+      "hollow-knight-silksong",
+      "imp-of-the-sun",
+      "inayah-life-after-gods",
+      "infernax",
+      "isles-of-sea-and-sky",
+      "mega-man-zero-zx-legacy-collection",
+      "minoria",
+      "mio-memories-in-orbit",
+      "momodora-moonlit-farewell",
+      "monster-sanctuary",
+      "moonscars",
+      "never-grave",
+      "oirbo",
+      "ori-and-the-will-of-the-wisps",
+      "phoenotopia-awakening",
+      "primal-planet",
+      "pronty",
+      "rabi-ribi",
+      "raider-kid-and-the-ruby-chest",
+      "silver-pines",
+      "teslagrad-2",
+      "the-last-faith",
+      "the-mobius-machine",
+      "torii-beyond-the-gates",
+      "transiruby",
+      "trinity-fusion",
+      "ultros",
+      "unsighted",
+      "voidwrought",
+      "wonder-boy-dragons-trap",
+      "worldless",
+      "yars-rising",
+      "yohane-blaze-in-the-deepblue",
+      "zau"
+    ],
+    "entries": [
+      {
+        "gameId": "9-years-of-shadows",
+        "title": "9 Years of Shadows",
+        "description": "色彩を失った世界で鎧の能力を使い分ける。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1617,
+            "discount": 30,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1134-PPSA36570_00-0044907277607939",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "adventure-of-samsara",
+        "title": "Adventure of Samsara",
+        "description": "死と再生を題材としたピクセルアートの探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 924,
+            "discount": 60,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP0182-PPSA23240_00-ADVENTURESAMSARA",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "afterimage",
+        "title": "アフターイメージ (Afterimage)",
+        "description": "手描きの広大な世界を探索し、武器や移動能力を獲得しながら物語を進める。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1155,
+            "discount": 70,
+            "regular": 3850,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP4735-PPSA14052_00-AFTERIMAGEBASE00",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "alice-escaped",
+        "title": "アリス・エスケイプト！",
+        "description": "二人を切り替えて戦い、広大なフィールドを探索する2Dアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 990,
+            "discount": 50,
+            "regular": 1980,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1489410/Alice_Escaped/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ariana-and-the-elder-codex",
+        "title": "魔法司書アリアナ ～七英傑の書～",
+        "description": "七英傑の書に入り、敵を倒して得た魔法と能力で到達できなかった場所へ進む。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 4862,
+            "discount": 35,
+            "regular": 7480,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000092474",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 4862,
+            "discount": 35,
+            "regular": 7480,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0031-PPSA27910_00-MLARIANANSGAM000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "astalon",
+        "title": "アスタロン -地球の涙-",
+        "description": "3人の主人公の能力を切り替えて塔を攻略する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 880,
+            "discount": 60,
+            "regular": 2200,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP4108-CUSA25972_00-ASTALONJP0000000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "astronite",
+        "title": "Astronite",
+        "description": "1bit表現の広大なマップを探索し、パワーアップで各ゾーンを進む。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 500,
+            "discount": 72,
+            "regular": 1800,
+            "saleEnd": "2026-12-24T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000059188",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Steam",
+            "price": 380,
+            "discount": 75,
+            "regular": 1520,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1489590/Astronite/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "awaken-astral-blade",
+        "title": "AWAKEN - Astral Blade",
+        "description": "コンボアクションを駆使して異変の起きた世界を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1375,
+            "discount": 50,
+            "regular": 2750,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP7843-PPSA22485_00-AWAKMGPS500000JP",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "bioframe-outpost",
+        "title": "Bioframe Outpost",
+        "description": "写真で生態系を調べ、装備の強化と生物の性質を活用してSF世界を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 825,
+            "discount": 50,
+            "regular": 1650,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EB1075-PPSA23451_00-BFRAMEOUTPOSTPS5",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "biomorph",
+        "title": "バイオモーフ",
+        "description": "倒した敵に変身し、その能力で未踏の場所を開拓する。手描きの世界を巡り、街を再建する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1501,
+            "discount": 35,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP5478-PPSA23339_00-0112187226507885",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blaster-master-zero",
+        "title": "ブラスターマスター ゼロ",
+        "description": "戦車と主人公を使い分けて地下世界を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 490,
+            "discount": 50,
+            "regular": 980,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1368-CUSA19647_00-BLASTERMASTER001",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blaster-master-zero-2",
+        "title": "ブラスターマスター ゼロ2",
+        "description": "戦車と生身のアクションを切り替え、さまざまな惑星を巡る。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 490,
+            "discount": 50,
+            "regular": 980,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1368-CUSA19648_00-BLASTERMASTER002",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "blaster-master-zero-3",
+        "title": "ブラスターマスター ゼロ3",
+        "description": "次元を越える仕掛けを活用する探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 740,
+            "discount": 50,
+            "regular": 1480,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1368-CUSA27578_00-BLASTERMASTER003",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "bloodstained-ritual-of-the-night",
+        "title": "Bloodstained: Ritual of the Night（ブラッドステインド: リチュアル・オブ・ザ・ナイト）",
+        "description": "ミリアムが悪魔の城を探索し、多彩な武器やシャードの能力を獲得する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1507,
+            "discount": 75,
+            "regular": 6028,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0114-CUSA17388_00-BLOODSTAINED0000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "bo-path-of-the-teal-lotus",
+        "title": "ボウと月夜の碧い花",
+        "description": "妖怪や伝承をモチーフにした世界を、空中アクションを駆使して探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1485,
+            "discount": 50,
+            "regular": 2970,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000080509",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 1485,
+            "discount": 50,
+            "regular": 2970,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0507-PPSA22388_00-BOTEALLOTUS000JP",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "catmaze",
+        "title": "Catmaze",
+        "description": "スラヴの伝承をモチーフにした魔法と探索の冒険。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 440,
+            "discount": 60,
+            "regular": 1100,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP0896-PPSA08980_00-RATALAIKACATMAZE",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "cosmos-bit",
+        "title": "Cosmos Bit",
+        "description": "宇宙を舞台としたレトロ風の探索アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 150,
+            "discount": 70,
+            "regular": 500,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000049154",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 165,
+            "discount": 70,
+            "regular": 550,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1190-PPSA06271_00-RATAGAMCOSMOSBIT",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "crypt-custodian",
+        "title": "Crypt Custodian（クリプトカストディアン)",
+        "description": "死後の世界で掃除を任された猫が、能力を獲得しながら各地を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1859,
+            "discount": 35,
+            "regular": 2860,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP5335-PPSA22452_00-CRYPTCUSTODIAN00",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "crystal-project",
+        "title": "Crystal Project",
+        "description": "クリスタルを探すノンリニアRPG。クラス編成と足場移動でシームレスな世界を探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 923,
+            "discount": 35,
+            "regular": 1420,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1637730/Crystal_Project/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "dandara",
+        "title": "Dandara: Trials of Fear Edition",
+        "description": "壁や床へ飛び移る独特の移動システムで世界を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 430,
+            "discount": 75,
+            "regular": 1722,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP2187-CUSA10571_00-JPPS400000000001",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "draconic-resurgence",
+        "title": "Draconic Resurgence",
+        "description": "レトロ風の横スクロール探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 192,
+            "discount": 75,
+            "regular": 770,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP7094-PPSA31956_00-0326094686791786",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ender-magnolia",
+        "title": "ENDER MAGNOLIA: Bloom in the Mist",
+        "description": "調律師ライラックがホムンクルスの力を借り、霧に覆われた国を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1802,
+            "discount": 45,
+            "regular": 3278,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP6421-CUSA48223_00-0494928559278805",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ghost-song",
+        "title": "Ghost Song",
+        "description": "未知の衛星を探索し、武器と能力を獲得する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 990,
+            "discount": 50,
+            "regular": 1980,
+            "saleEnd": "2027-01-03T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000052658",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "gigasword",
+        "title": "GIGASWORD",
+        "description": "大剣の重さを謎解きに利用し、グラップリングフックなどの能力で塔を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1694,
+            "discount": 30,
+            "regular": 2420,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA27766_00-0970259942664531",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grim-guardians-demon-purge",
+        "title": "グリム・ガーディアンズ デーモンパージ",
+        "description": "悪魔の城と化した学校で姉妹を切り替え、ボスから得たサブウェポンで新たな探索路を開く。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1392,
+            "discount": 60,
+            "regular": 3480,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000061624",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 1391,
+            "discount": 60,
+            "regular": 3479,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1368-PPSA09598_00-GGACPSAPP0000000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 1392,
+            "discount": 60,
+            "regular": 3480,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/-/9pbq9gd899zc",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grim-guardians-servants-of-the-dark",
+        "title": "グリム・ガーディアンズ サーヴァント・オブ・ザ・ダーク",
+        "description": "悪魔のメイド姉妹を切り替え、能力やアイテムを駆使して魔王城の再建を目指す。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2420,
+            "discount": 45,
+            "regular": 4400,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1368-PPSA27182_00-GGAC2PSAPP000000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grime",
+        "title": "GRIME",
+        "description": "異形の世界で敵の能力を取り込みながら探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2541,
+            "discount": 30,
+            "regular": 3630,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP3385-PPSA03276_00-7615705078937172",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "grime-2",
+        "title": "GRIME II",
+        "description": "敵を吸収して得たモールドや触手を使い、奇妙な文明が広がる世界と秘密の道を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2062,
+            "discount": 25,
+            "regular": 2750,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP6928-PPSA34673_00-0786583551129266",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "hollow-knight",
+        "title": "Hollow Knight（ホロウナイト）",
+        "description": "地下王国ハロウネストを探索し、能力やチャームを獲得して行動範囲を広げる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 715,
+            "discount": 50,
+            "regular": 1430,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP1805-CUSA13285_00-JPPS400000000001",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "hollow-knight-silksong",
+        "title": "Hollow Knight: Silksong（ホロウナイト: シルクソング）",
+        "description": "ホーネットを操作し、糸や道具を活用して未知の王国を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1732,
+            "discount": 25,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP1805-PPSA12544_00-HKSILKSONGPS5000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "imp-of-the-sun",
+        "title": "Imp of the Sun",
+        "description": "ペルー文化を基にした手描きの世界を巡り、新しい力を得て探索する2Dアクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 242,
+            "discount": 90,
+            "regular": 2420,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP2520-PPSA05973_00-7522663106015333",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "inayah-life-after-gods",
+        "title": "INAYAH - Life after Gods",
+        "description": "移動能力と形態変化を使い、隠し通路や宝を探す2D探索アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 760,
+            "discount": 60,
+            "regular": 1900,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3199390/INAYAH_Life_after_Gods/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "infernax",
+        "title": "Infernax",
+        "description": "呪われた土地を巡り、装備や魔法を強化しながら怪物と戦う探索型アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1144,
+            "discount": 60,
+            "regular": 2860,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/HP5035-CUSA32042_00-INFERNAXTACSIEJA",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "isles-of-sea-and-sky",
+        "title": "Isles of Sea and Sky",
+        "description": "島々で新たな仕掛けを解く探索型パズルアドベンチャー。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1700,
+            "discount": 15,
+            "regular": 2000,
+            "saleEnd": "2027-01-03T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000055787",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mega-man-zero-zx-legacy-collection",
+        "title": "ロックマン ゼロ＆ゼクス ダブルヒーローコレクション",
+        "description": "6作品を収録したコレクション。「ゼクス」「ゼクス アドベント」では能力獲得によって探索範囲が広がる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 986,
+            "discount": 67,
+            "regular": 2990,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0102-CUSA15015_00-MMZZLC0000000001",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "minoria",
+        "title": "ミノリア",
+        "description": "剣と香の魔法を使って進む探索型アクション。パリィや回避を駆使する戦闘が特徴。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 660,
+            "discount": 70,
+            "regular": 2200,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP4108-CUSA19044_00-MINORIAJP0000000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mio-memories-in-orbit",
+        "title": "MIO: Memories in Orbit",
+        "description": "ロボットMIOが巨大宇宙船を探索。壁登りや浮遊などの能力を獲得して、失われた記憶をたどる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1501,
+            "discount": 35,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA20661_00-MIOMRYINORBIT000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "momodora-moonlit-farewell",
+        "title": "Momodora: 月影のエンドロール",
+        "description": "新たな能力と紋章を使い、悪魔に脅かされた世界を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1260,
+            "discount": 25,
+            "regular": 1680,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0122-PPSA25804_00-000000MOMODORAMF",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "monster-sanctuary",
+        "title": "Monster Sanctuary",
+        "description": "モンスター育成・戦闘と能力を活用した探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 418,
+            "discount": 80,
+            "regular": 2090,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP4064-CUSA19142_00-MONSANCTUARY0000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "moonscars",
+        "title": "Moonscars",
+        "description": "荒廃した世界で剣と魔法を使う探索型アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 792,
+            "discount": 60,
+            "regular": 1980,
+            "saleEnd": "2027-01-03T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000050916",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "never-grave",
+        "title": "Never Grave: The Witch and The Curse",
+        "description": "敵への憑依や二段ジャンプを使って探索範囲を広げるメトロイドヴァニア×ローグライト。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1386,
+            "discount": 30,
+            "regular": 1980,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP6360-CUSA51746_00-0756053259517685",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "oirbo",
+        "title": "Oirbo",
+        "description": "相互接続した巨大宇宙船を探索し、新スキルで進める場所を広げる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 425,
+            "discount": 75,
+            "regular": 1700,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1074280/Oirbo/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Xbox",
+            "price": 820,
+            "discount": 60,
+            "regular": 2050,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/oirbo/9nf744df5fq3",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ori-and-the-will-of-the-wisps",
+        "title": "Ori and the Will of the Wisps",
+        "description": "多彩な移動能力と戦闘スキルを駆使し、広大な世界を冒険する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 880,
+            "discount": 75,
+            "regular": 3520,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000034724",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "phoenotopia-awakening",
+        "title": "フェノトピア(Phoenotopia: Awakening)",
+        "description": "少女が町や遺跡を巡り、道具を集めて仕掛けを解く探索型アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1188,
+            "discount": 40,
+            "regular": 1980,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1178-CUSA26867_00-0404947008980030",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "primal-planet",
+        "title": "Primal Planet",
+        "description": "原始時代とSFを組み合わせた探索型アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1963,
+            "discount": 15,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP7793-PPSA39815_00-PRIMALPLANETGAME",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "pronty",
+        "title": "Pronty",
+        "description": "相棒とともに海底都市を探索する水中アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 552,
+            "discount": 70,
+            "regular": 1840,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000057979",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "rabi-ribi",
+        "title": "Rabi-Ribi",
+        "description": "ウサギの少女と妖精が、能力を集めながら島を探索し、弾幕の激しいボスに挑む。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1188,
+            "discount": 40,
+            "regular": 1980,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP0704-CUSA09371_00-0000000000000001",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "raider-kid-and-the-ruby-chest",
+        "title": "Raider Kid and the Ruby Chest",
+        "description": "遺跡を探検し、新能力や新装備で新たなエリアへ進む冒険アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 460,
+            "discount": 50,
+            "regular": 920,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1085040/Raider_Kid_and_the_Ruby_Chest/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "silver-pines",
+        "title": "Silver Pines",
+        "description": "町を舞台に、新たな道具や武器で探索範囲を広げるサバイバルホラー。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2024,
+            "discount": 20,
+            "regular": 2530,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP4064-PPSA34013_00-0360775367129469",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "teslagrad-2",
+        "title": "Teslagrad 2",
+        "description": "磁力や電気の能力を使って仕掛けを解く探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 625,
+            "discount": 75,
+            "regular": 2500,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP4735-PPSA07608_00-TESLAGRAD2000000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-last-faith",
+        "title": "The Last Faith",
+        "description": "ゴシック調の世界で武器や魔法を使い分ける探索型アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1440,
+            "discount": 55,
+            "regular": 3200,
+            "saleEnd": "2027-01-03T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000056205",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "PS",
+            "price": 1435,
+            "discount": 55,
+            "regular": 3190,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP3639-PPSA09347_00-9261584584478566",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-mobius-machine",
+        "title": "The Mobius Machine",
+        "description": "相互接続した異星世界を探索し、装備で移動能力と新エリアを解放する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1150,
+            "discount": 50,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2281940/The_Mobius_Machine/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "torii-beyond-the-gates",
+        "title": "Torii: Beyond The Gates",
+        "description": "手描きの精霊界を舞台に、新たな技やスキルを習得しながら門でつながる世界を探索する。早期アクセス作品。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 462,
+            "discount": 70,
+            "regular": 1540,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP6985-PPSA32692_00-0737156190750313",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "transiruby",
+        "title": "トランシルビィ",
+        "description": "サイボーグの少女が、剣とショット、変形能力を使い分けて次元大陸を探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 924,
+            "discount": 40,
+            "regular": 1540,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1178-CUSA32149_00-7487985930152046",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "trinity-fusion",
+        "title": "Trinity Fusion",
+        "description": "三つの並行世界を巡るローグライトアクション。永続強化で進行ルートが広がる。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 575,
+            "discount": 75,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1911360/Trinity_Fusion/",
+            "checkedAt": "2026-12-21T07:20:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "ultros",
+        "title": "ULTROS",
+        "description": "サイケデリックな宇宙世界で戦闘と植物育成を組み合わせる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 880,
+            "discount": 75,
+            "regular": 3520,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/EP6777-PPSA14348_00-ULTROS00000PS5EU",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "unsighted",
+        "title": "UNSIGHTED",
+        "description": "時間制限や装備の選択を伴う見下ろし型探索アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 836,
+            "discount": 60,
+            "regular": 2090,
+            "saleEnd": "2027-01-03T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000040587",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "voidwrought",
+        "title": "Voidwrought",
+        "description": "異形の世界を探索し、遺物と能力を集める。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 693,
+            "discount": 70,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP6928-PPSA29246_00-0012901878006177",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "wonder-boy-dragons-trap",
+        "title": "Wonder Boy: The Dragon's Trap",
+        "description": "異なる姿への変身能力を使い分け、探索範囲を広げるリメイク作品。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 448,
+            "discount": 80,
+            "regular": 2241,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP1482-CUSA07029_00-JPPS400000000001",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "worldless",
+        "title": "Worldless",
+        "description": "抽象的な世界を舞台に、タイミングを重視した戦闘と探索を組み合わせる。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 726,
+            "discount": 70,
+            "regular": 2420,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP2680-PPSA16665_00-0370904842766021",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yars-rising",
+        "title": "Yars Rising",
+        "description": "企業施設への潜入とハッキングを組み合わせた探索アクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 852,
+            "discount": 75,
+            "regular": 3410,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP0182-PPSA20824_00-0714792443342625",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "yohane-blaze-in-the-deepblue",
+        "title": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
+        "description": "仲間の力や装備のクラフトを使って海底ダンジョンを探索する。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 1848,
+            "discount": 65,
+            "regular": 5280,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/JP1368-PPSA17175_00-YOHANEBDAPPJP000",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "zau",
+        "title": "ザァオ：ケンゼラの物語",
+        "description": "アフリカの伝承に着想を得た世界で、仮面の力を使い分ける。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 693,
+            "discount": 65,
+            "regular": 1980,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP0006-PPSA18471_00-PS50000000000ZAU",
+            "checkedAt": "2026-12-21T07:40:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-21T07:40:00+09:00"
+  },
+  {
     "id": "2026-12-20-sales",
     "date": "2026-12-20",
     "title": "【12月20日】メトロイドヴァニアの新着セール9作品・最大65%OFF",
