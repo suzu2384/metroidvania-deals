@@ -3,6 +3,34 @@ const {prepareMonitorUpdate}=require('./prepare-monitor-update.cjs');
 const taxonomy=require('../data/taxonomy.json');
 const platforms={steam:'Steam',nintendo:'Switch',playstation:'PS',xbox:'Xbox'};
 const hosts={steam:['store.steampowered.com'],nintendo:['store-jp.nintendo.com'],playstation:['store.playstation.com'],xbox:['xbox.com','www.xbox.com','microsoft.com','www.microsoft.com']};
+// Explicit production corrections, 2026-12-20 (a2b3ff6).
+const superseded=[
+  [
+    "inayah-life-after-gods",
+    "EP0822-PPSA31250_00-INAYAHPS5EU0000",
+    "EP0822-PPSA31250_00-INAYAH0000000PS5"
+  ],
+  [
+    "trinity-fusion",
+    "UP2329-PPSA15746_00-3TRINITYFUSION",
+    "UP2329-PPSA15746_00-0911368838775149"
+  ],
+  [
+    "the-mobius-machine",
+    "UP2638-PPSA16984_00-0338096778911691",
+    "UP2638-PPSA10988_00-MADWMOBIUSPS5USA"
+  ],
+  [
+    "astronite",
+    "JP0078-CUSA35912_00-0595403597602379",
+    "JP0078-PPSA10667_00-ASTRONITE0000000"
+  ],
+  [
+    "oirbo",
+    "UP7698-PPSA18810_00-OIRBOPS5NA000000",
+    "UP7698-PPSA29307_00-0261982299442345"
+  ]
+];
 const clone=x=>JSON.parse(JSON.stringify(x));
 const check=(v,m)=>{if(!v)throw Error(m)};
 const day=t=>new Date(Date.parse(t)+32400000).toISOString().slice(0,10);
@@ -25,7 +53,9 @@ function prepareReviewed({games,monthPosts,history,date,now,reviews,master,regis
  const registry=clone(registeredProducts);
  const ownership=new Map([...master.products,...registry].map(p=>[p.store+'|'+p.product_id.toLowerCase(),p.game_id]));
  for(const g of gs)for(const o of g.offers){const store=Object.keys(platforms).find(s=>platforms[s]===o.platform);try{const k=productKey(store,o.url);check(!ownership.has(k)||ownership.get(k)===g.id,'conflicting product ownership');ownership.set(k,g.id);}catch(e){if(e.message==='conflicting product ownership')throw e;}}
- for(const c of latest.values()){
+ for(const original of latest.values()){
+  const c={...original,products:original.products?.filter(p=>!superseded.some(([game,old,replacement])=>original.game_id===game&&p.store==='playstation'&&p.product_id.toLowerCase()===old.toLowerCase()&&registry.some(r=>r.game_id===game&&r.store==='playstation'&&r.product_id.toLowerCase()===replacement.toLowerCase())))};
+  if(c.decision==='approved'&&c.products?.length===0)continue;
   if(c.decision!=='approved')continue;
   try{
    check(c.genre.assessment==='metroidvania','genre not approved');
@@ -49,6 +79,7 @@ function prepareReviewed({games,monthPosts,history,date,now,reviews,master,regis
      const x=readObservation(ref,p);check(x.store===p.store&&x.product_id===p.product_id&&x.store_url===p.store_url&&x.observed_at===ref.observed_at&&x.currency==='JPY'&&x.region==='JP','observation mismatch');
      const end=ref.sale_end;check(!end||end.precision==='unknown'||(end.precision==='date'?end.value>date:Date.parse(end.value)>Date.parse(now)),'sale ended or end date uncertain');
      check(x.member_only!==true&&x.memberOnly!==true&&!x.member_pricing?.length,'membership requires review');
+     if(Number.isSafeInteger(x.current_price)&&x.current_price>=0&&x.regular_price===null&&x.discount_percent===null)throw Error('regular price and discount unconfirmed; await price patrol');
      check(Number.isSafeInteger(x.current_price)&&x.current_price>=0&&Number.isInteger(x.discount_percent)&&x.discount_percent>=0&&x.discount_percent<=100&&(x.regular_price===null||Number.isSafeInteger(x.regular_price)&&x.regular_price>=x.current_price),'invalid price');
      if(x.regular_price>0)check(Math.abs((1-x.current_price/x.regular_price)*100-x.discount_percent)<=1,'discount mismatch');
      observations.push({gameId:g.id,offer:{platform,price:x.current_price,regular:x.regular_price,discount:x.discount_percent,url:p.store_url,checkedAt:x.observed_at,memberOnly:false,saleEnd:x.discount_percent>0&&end?.precision==='datetime'?end.value:null}});
