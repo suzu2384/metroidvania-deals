@@ -179,5 +179,17 @@
     ],
     "product_type": "base_game",
     "game_id": "sheepo"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9p1f5x4t2xz4",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9p1f5x4t2xz4",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "vision-soft-reset"
   }
 ]

@@ -7470,5 +7470,18 @@
     ],
     "igdbId": 132631,
     "igdbImageId": "co2gpx"
+  },
+  {
+    "id": "vision-soft-reset",
+    "title": "Vision Soft Reset",
+    "igdbQuery": "Vision Soft Reset",
+    "description": "時間を巻き戻す能力で障害を克服し、能力を高めながら崩壊する世界を探索するタイムトラベル探索アクション。",
+    "tags": [
+      "時間操作",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "V",
+    "offers": []
   }
 ]
