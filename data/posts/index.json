@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-22-sales",
+    "date": "2026-12-22",
+    "title": "【12月22日】メトロイドヴァニアの新着セール4作品・最大70%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "PS",
+      "Steam"
+    ],
+    "summary": "Switch 2作品、PS 1作品、Steam 3作品。最大70%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "chronicles-of-the-wolf",
+      "kalinur",
+      "rabi-ribi",
+      "sheepo"
+    ],
+    "checkedAt": "2026-12-22T05:50:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "kalinur",
+      "sheepo",
+      "chronicles-of-the-wolf"
+    ]
+  },
+  {
     "id": "2026-12-21-sales",
     "date": "2026-12-21",
     "title": "【12月21日】メトロイドヴァニアの新着セール63作品・最大90%OFF",

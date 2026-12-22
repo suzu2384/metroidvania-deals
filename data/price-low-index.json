@@ -41,12 +41,6 @@
       "price": 836,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    },
-    {
-      "platform": "PS",
-      "price": 1672,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "mega-man-zero-zx-legacy-collection": [
@@ -119,14 +113,6 @@
       "price": 1507,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
-    }
-  ],
-  "ender-lilies": [
-    {
-      "platform": "PS",
-      "price": 1091,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "ender-magnolia": [
@@ -341,12 +327,6 @@
       "price": 345,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    },
-    {
-      "platform": "PS",
-      "price": 346,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "the-knight-witch": [
@@ -511,12 +491,6 @@
       "price": 680,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    },
-    {
-      "platform": "PS",
-      "price": 792,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "la-mulana": [
@@ -525,12 +499,6 @@
       "price": 296,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    },
-    {
-      "platform": "PS",
-      "price": 518,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "la-mulana-2": [
@@ -539,12 +507,6 @@
       "price": 992,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    },
-    {
-      "platform": "PS",
-      "price": 1287,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "momodora-reverie-under-the-moonlight": [
@@ -553,20 +515,6 @@
       "price": 196,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
-    },
-    {
-      "platform": "PS",
-      "price": 588,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
-    }
-  ],
-  "magical-delicacy": [
-    {
-      "platform": "PS",
-      "price": 1573,
-      "memberOnly": false,
-      "checkedAt": "2026-12-09T07:24:14+09:00"
     }
   ],
   "adventure-of-samsara": [
@@ -911,6 +859,12 @@
   ],
   "rabi-ribi": [
     {
+      "platform": "Switch",
+      "price": 1188,
+      "memberOnly": false,
+      "checkedAt": "2026-12-22T05:50:00+09:00"
+    },
+    {
       "platform": "PS",
       "price": 1188,
       "memberOnly": false,
@@ -937,38 +891,6 @@
     {
       "platform": "PS",
       "price": 1188,
-      "memberOnly": false,
-      "checkedAt": "2026-12-21T07:40:00+09:00"
-    }
-  ],
-  "trinity-fusion": [
-    {
-      "platform": "PS",
-      "price": 1039,
-      "memberOnly": false,
-      "checkedAt": "2026-12-21T07:40:00+09:00"
-    }
-  ],
-  "the-mobius-machine": [
-    {
-      "platform": "PS",
-      "price": 1100,
-      "memberOnly": false,
-      "checkedAt": "2026-12-21T07:40:00+09:00"
-    }
-  ],
-  "astronite": [
-    {
-      "platform": "PS",
-      "price": 720,
-      "memberOnly": false,
-      "checkedAt": "2026-12-21T07:40:00+09:00"
-    }
-  ],
-  "oirbo": [
-    {
-      "platform": "PS",
-      "price": 847,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
     }

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "gameId": "sheepo",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "price": 1210,
+        "discount": 0,
+        "regular": 1210,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-22T05:44:00+09:00",
+        "price": 404,
+        "discount": 60,
+        "regular": 1010,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "price": 1350,
+        "discount": 0,
+        "regular": 1350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

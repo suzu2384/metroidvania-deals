@@ -1081,6 +1081,34 @@
       }
     },
     {
+      "gameId": "chronicles-of-the-wolf",
+      "date": "2026-12-22",
+      "offer": {
+        "platform": "PS",
+        "price": 2117,
+        "discount": 45,
+        "regular": 3850,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/EP4293-PPSA27348_00-CHRONICLESOFWOLF",
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "chronicles-of-the-wolf",
+      "date": "2026-12-22",
+      "offer": {
+        "platform": "Steam",
+        "price": 2502,
+        "discount": 35,
+        "regular": 3850,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2371890/Chronicles_of_the_Wolf/",
+        "checkedAt": "2026-12-22T05:44:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "clunky-hero",
       "date": "2026-12-18",
       "offer": {
@@ -2211,6 +2239,34 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1669420/Islets/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "kalinur",
+      "date": "2026-12-22",
+      "offer": {
+        "platform": "Steam",
+        "price": 82,
+        "discount": 65,
+        "regular": 235,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2085800/Kalinur/",
+        "checkedAt": "2026-12-22T05:44:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "kalinur",
+      "date": "2026-12-22",
+      "offer": {
+        "platform": "Switch",
+        "price": 269,
+        "discount": 70,
+        "regular": 899,
+        "saleEnd": "2026-12-27T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000085260",
+        "checkedAt": "2026-12-22T05:50:00+09:00",
         "memberOnly": false
       }
     },
@@ -3420,6 +3476,20 @@
       }
     },
     {
+      "gameId": "rabi-ribi",
+      "date": "2026-12-22",
+      "offer": {
+        "platform": "Switch",
+        "price": 1188,
+        "discount": 40,
+        "regular": 1980,
+        "saleEnd": "2027-01-17T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000018701",
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "raider-kid-and-the-ruby-chest",
       "date": "2026-12-21",
       "offer": {
@@ -3514,6 +3584,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/shadow-labyrinth/9nxxng1062m1",
         "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "sheepo",
+      "date": "2026-12-22",
+      "offer": {
+        "platform": "Steam",
+        "price": 404,
+        "discount": 60,
+        "regular": 1010,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1281790/SHEEPO/",
+        "checkedAt": "2026-12-22T05:44:00+09:00",
         "memberOnly": false
       }
     },

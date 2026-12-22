@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "gameId": "kalinur",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "price": 990,
+        "discount": 0,
+        "regular": 990,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-22T05:44:00+09:00",
+        "price": 82,
+        "discount": 65,
+        "regular": 235,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "price": 269,
+        "discount": 70,
+        "regular": 899,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-27T23:59:00+09:00"
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "price": 850,
+        "discount": 0,
+        "regular": 850,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

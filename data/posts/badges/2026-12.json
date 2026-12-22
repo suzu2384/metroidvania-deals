@@ -1630,5 +1630,33 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-22-sales": {
+    "chronicles-of-the-wolf": {
+      "PS": {
+        "type": "new"
+      },
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "kalinur": {
+      "Switch": {
+        "type": "new"
+      },
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "rabi-ribi": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "sheepo": {
+      "Steam": {
+        "type": "new"
+      }
+    }
   }
 }
