@@ -191,5 +191,204 @@
     ],
     "product_type": "base_game",
     "game_id": "vision-soft-reset"
+  },
+  {
+    "store": "steam",
+    "product_id": "5378420",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5378420/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "kurohi"
+  },
+  {
+    "store": "steam",
+    "product_id": "5668130",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5668130/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "the-ninth-lantern"
+  },
+  {
+    "store": "steam",
+    "product_id": "3963060",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3963060/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "celestial-lumina"
+  },
+  {
+    "store": "steam",
+    "product_id": "3794870",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3794870/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "cyan-breach"
+  },
+  {
+    "store": "steam",
+    "product_id": "5536720",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5536720/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "lagoon-odyssey"
+  },
+  {
+    "store": "steam",
+    "product_id": "4003270",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4003270/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "super-beefit"
+  },
+  {
+    "store": "steam",
+    "product_id": "4775660",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4775660/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "pith"
+  },
+  {
+    "store": "steam",
+    "product_id": "5294670",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5294670/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "murciavania"
+  },
+  {
+    "store": "steam",
+    "product_id": "3744870",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3744870/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "croakspire"
+  },
+  {
+    "store": "steam",
+    "product_id": "2443900",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2443900/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "a-simple-expurriment"
+  },
+  {
+    "store": "steam",
+    "product_id": "4865680",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4865680/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "iliad"
+  },
+  {
+    "store": "steam",
+    "product_id": "2401350",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2401350/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "timeless-rain"
+  },
+  {
+    "store": "steam",
+    "product_id": "4718070",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4718070/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "faybound-veils-of-magic"
+  },
+  {
+    "store": "steam",
+    "product_id": "3419140",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3419140/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "stickility"
+  },
+  {
+    "store": "steam",
+    "product_id": "3779090",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3779090/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "pumpkin-and-patch"
+  },
+  {
+    "store": "nintendo",
+    "product_id": "D70070000037338",
+    "product_id_type": "product",
+    "store_url": "https://store-jp.nintendo.com/item/software/D70070000037338",
+    "platforms": [
+      "switch"
+    ],
+    "product_type": "base_game",
+    "game_id": "castlevania-belmonts-curse"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP2005-PPSA04294_00-ENTERDIGITON0000",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP2005-PPSA04294_00-ENTERDIGITON0000",
+    "platforms": [
+      "ps4",
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "enter-digiton"
+  },
+  {
+    "store": "playstation",
+    "product_id": "EP7009-PPSA20490_00-0496846901908302",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/EP7009-PPSA20490_00-0496846901908302",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "aeterna-lucis"
   }
 ]

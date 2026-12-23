@@ -2,22 +2,37 @@
   {
     "id": "2026-12-23-sales",
     "date": "2026-12-23",
-    "title": "【12月23日】メトロイドヴァニアの新着セール3作品・最大70%OFF",
+    "title": "【12月23日】メトロイドヴァニアの新着セール16作品・最大90%OFF",
     "tags": [
       "セール情報",
+      "Switch",
+      "PS",
       "Steam",
       "Xbox"
     ],
-    "summary": "Steam 1作品、Xbox 2作品。最大70%OFF。新規掲載・追加値下げの確認結果です。",
+    "summary": "Switch 1作品、PS 1作品、Steam 12作品、Xbox 2作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
     "body": [
-      "2026年12月23日に確認した、新規掲載・追加値下げのセール3作品です。掲載日は割引開始日とは限りません。",
+      "2026年12月23日に確認した、新規掲載・追加値下げのセール16作品です。掲載日は割引開始日とは限りません。",
       "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
       "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
     ],
     "games": [
       "hollow-knight",
       "hollow-knight-silksong",
-      "vision-soft-reset"
+      "vision-soft-reset",
+      "kurohi",
+      "the-ninth-lantern",
+      "lagoon-odyssey",
+      "pith",
+      "murciavania",
+      "croakspire",
+      "a-simple-expurriment",
+      "iliad",
+      "timeless-rain",
+      "faybound-veils-of-magic",
+      "stickility",
+      "castlevania-belmonts-curse",
+      "enter-digiton"
     ],
     "entries": [
       {
@@ -70,9 +85,230 @@
             "memberOnly": false
           }
         ]
+      },
+      {
+        "gameId": "kurohi",
+        "title": "KUROHI",
+        "description": "世界を探索し、能力を獲得して到達できなかった場所へ再訪するメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1554,
+            "discount": 26,
+            "regular": 2100,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/5378420/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "the-ninth-lantern",
+        "title": "The Ninth Lantern",
+        "description": "灯りを頼りに世界を探索し、能力で新エリアを開いて既訪地を再訪する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 840,
+            "discount": 40,
+            "regular": 1400,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/5668130/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "lagoon-odyssey",
+        "title": "Lagoon Odyssey",
+        "description": "島を探索し、仲間の能力を獲得して新たなルートを開く。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 210,
+            "discount": 90,
+            "regular": 2100,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/5536720/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "pith",
+        "title": "PITH",
+        "description": "道具を使って相互接続した非線形世界を探索し、既訪地から新経路を開く。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1280,
+            "discount": 20,
+            "regular": 1600,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/4775660/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "murciavania",
+        "title": "Murciavania",
+        "description": "コウモリとなり、新しい移動能力で通路を開いて戻りながら探索する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 294,
+            "discount": 40,
+            "regular": 491,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/5294670/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "croakspire",
+        "title": "Croakspire",
+        "description": "永続アップグレードで相互接続マップの新エリアを発見していくメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 735,
+            "discount": 30,
+            "regular": 1050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3744870/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "a-simple-expurriment",
+        "title": "A Simple Expurriment",
+        "description": "宇宙船を探索し、遺伝子アップグレードで新能力を獲得するメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 840,
+            "discount": 20,
+            "regular": 1050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2443900/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "iliad",
+        "title": "Iliad",
+        "description": "新能力で新規エリアを解放し、パワーアップ取得後に再探索するメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 630,
+            "discount": 40,
+            "regular": 1050,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/4865680/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "timeless-rain",
+        "title": "Timeless Rain",
+        "description": "時間停止や移動能力を駆使して経路を開きながら探索するメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1304,
+            "discount": 20,
+            "regular": 1631,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2401350/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "faybound-veils-of-magic",
+        "title": "Faybound : Veils of Magic",
+        "description": "相互接続したバイオームを探索し、能力ベースの進行で新エリアへ到達する。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 2945,
+            "discount": 15,
+            "regular": 3465,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/4718070/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "stickility",
+        "title": "Stickility",
+        "description": "装備や道具を作りながら伝統的なメトロイドヴァニア探索を進める。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1440,
+            "discount": 20,
+            "regular": 1800,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/3419140/",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "castlevania-belmonts-curse",
+        "title": "Castlevania: Belmont's Curse",
+        "description": "呪われたパリを探索し、ボス撃破で呪文や特殊アクションを獲得して新エリアを開拓する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 3960,
+            "discount": 20,
+            "regular": 4950,
+            "saleEnd": null,
+            "url": "https://store-jp.nintendo.com/item/software/D70070000037338",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "enter-digiton",
+        "title": "Enter Digiton",
+        "description": "メトロイドヴァニア形式の広大な世界を探検し、マスク装備で能力をアンロックする。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 280,
+            "discount": 65,
+            "regular": 800,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP2005-PPSA04294_00-ENTERDIGITON0000",
+            "checkedAt": "2026-12-23T06:03:00+09:00",
+            "memberOnly": false
+          }
+        ]
       }
     ],
-    "checkedAt": "2026-12-23T05:57:00+09:00"
+    "checkedAt": "2026-12-23T06:03:00+09:00"
   },
   {
     "id": "2026-12-22-sales",

@@ -7506,5 +7506,390 @@
     ],
     "igdbId": 113732,
     "igdbImageId": "co69qb"
+  },
+  {
+    "id": "kurohi",
+    "title": "KUROHI",
+    "igdbQuery": "KUROHI",
+    "description": "世界を探索し、能力を獲得して到達できなかった場所へ再訪するメトロイドヴァニア。",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "K",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1554,
+        "discount": 26,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5378420/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "the-ninth-lantern",
+    "title": "The Ninth Lantern",
+    "igdbQuery": "The Ninth Lantern",
+    "description": "灯りを頼りに世界を探索し、能力で新エリアを開いて既訪地を再訪する。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "T",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 840,
+        "discount": 40,
+        "regular": 1400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5668130/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "celestial-lumina",
+    "title": "Celestial Lumina",
+    "igdbQuery": "Celestial Lumina",
+    "description": "相互接続した世界を探索し、恒久能力を組み合わせて進むメトロイドヴァニア。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": []
+  },
+  {
+    "id": "cyan-breach",
+    "title": "Cyan Breach",
+    "igdbQuery": "Cyan Breach",
+    "description": "非線形に接続した世界を探索し、スキルやアイテムを獲得して進む。",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": []
+  },
+  {
+    "id": "lagoon-odyssey",
+    "title": "Lagoon Odyssey",
+    "igdbQuery": "Lagoon Odyssey",
+    "description": "島を探索し、仲間の能力を獲得して新たなルートを開く。",
+    "tags": [
+      "探索重視",
+      "明るい世界"
+    ],
+    "color": "#526779",
+    "symbol": "L",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 210,
+        "discount": 90,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5536720/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "super-beefit",
+    "title": "Super Beefit",
+    "igdbQuery": "Super Beefit",
+    "description": "世界を探索し、アンロック能力で移動範囲を広げるメトロイドヴァニア系アクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "S",
+    "offers": []
+  },
+  {
+    "id": "pith",
+    "title": "PITH",
+    "igdbQuery": "PITH",
+    "description": "道具を使って相互接続した非線形世界を探索し、既訪地から新経路を開く。",
+    "tags": [
+      "探索重視",
+      "パズル"
+    ],
+    "color": "#526779",
+    "symbol": "P",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1280,
+        "discount": 20,
+        "regular": 1600,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4775660/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "murciavania",
+    "title": "Murciavania",
+    "igdbQuery": "Murciavania",
+    "description": "コウモリとなり、新しい移動能力で通路を開いて戻りながら探索する。",
+    "tags": [
+      "探索重視",
+      "移動アクション"
+    ],
+    "color": "#526779",
+    "symbol": "M",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 294,
+        "discount": 40,
+        "regular": 491,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5294670/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "croakspire",
+    "title": "Croakspire",
+    "igdbQuery": "Croakspire",
+    "description": "永続アップグレードで相互接続マップの新エリアを発見していくメトロイドヴァニア。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 735,
+        "discount": 30,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3744870/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "a-simple-expurriment",
+    "title": "A Simple Expurriment",
+    "igdbQuery": "A Simple Expurriment",
+    "description": "宇宙船を探索し、遺伝子アップグレードで新能力を獲得するメトロイドヴァニア。",
+    "tags": [
+      "SF",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 840,
+        "discount": 20,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2443900/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "iliad",
+    "title": "Iliad",
+    "igdbQuery": "Iliad",
+    "description": "新能力で新規エリアを解放し、パワーアップ取得後に再探索するメトロイドヴァニア。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "I",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 630,
+        "discount": 40,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4865680/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "timeless-rain",
+    "title": "Timeless Rain",
+    "igdbQuery": "Timeless Rain",
+    "description": "時間停止や移動能力を駆使して経路を開きながら探索するメトロイドヴァニア。",
+    "tags": [
+      "時間操作",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "T",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1304,
+        "discount": 20,
+        "regular": 1631,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2401350/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "faybound-veils-of-magic",
+    "title": "Faybound : Veils of Magic",
+    "igdbQuery": "Faybound : Veils of Magic",
+    "description": "相互接続したバイオームを探索し、能力ベースの進行で新エリアへ到達する。",
+    "tags": [
+      "ファンタジー",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "F",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 2945,
+        "discount": 15,
+        "regular": 3465,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4718070/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "stickility",
+    "title": "Stickility",
+    "igdbQuery": "Stickility",
+    "description": "装備や道具を作りながら伝統的なメトロイドヴァニア探索を進める。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "S",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1440,
+        "discount": 20,
+        "regular": 1800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3419140/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "pumpkin-and-patch",
+    "title": "Pumpkin & Patch",
+    "igdbQuery": "Pumpkin & Patch",
+    "description": "Hallowed Landsを探索し、新能力とアップグレードで障害を乗り越える2Dメトロイドヴァニア。",
+    "tags": [
+      "探索重視",
+      "ホラー"
+    ],
+    "color": "#526779",
+    "symbol": "P",
+    "offers": []
+  },
+  {
+    "id": "castlevania-belmonts-curse",
+    "title": "Castlevania: Belmont's Curse",
+    "igdbQuery": "Castlevania: Belmont's Curse",
+    "description": "呪われたパリを探索し、ボス撃破で呪文や特殊アクションを獲得して新エリアを開拓する。",
+    "tags": [
+      "ダークファンタジー",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "C",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 3960,
+        "discount": 20,
+        "regular": 4950,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70070000037338",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "enter-digiton",
+    "title": "Enter Digiton",
+    "igdbQuery": "Enter Digiton",
+    "description": "メトロイドヴァニア形式の広大な世界を探検し、マスク装備で能力をアンロックする。",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "color": "#526779",
+    "symbol": "E",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 280,
+        "discount": 65,
+        "regular": 800,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP2005-PPSA04294_00-ENTERDIGITON0000",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "aeterna-lucis",
+    "title": "Aeterna Lucis",
+    "igdbQuery": "Aeterna Lucis",
+    "description": "相互接続した世界を探索し、新能力で探索範囲を広げて戻る純粋なメトロイドヴァニア。",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 3499,
+        "discount": 0,
+        "regular": 3499,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EP7009-PPSA20490_00-0496846901908302",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]
