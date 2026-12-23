@@ -7529,7 +7529,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 397677,
+    "igdbImageId": "codygx"
   },
   {
     "id": "the-ninth-lantern",
@@ -7566,7 +7568,9 @@
     ],
     "color": "#526779",
     "symbol": "C",
-    "offers": []
+    "offers": [],
+    "igdbId": 391241,
+    "igdbImageId": "cobku9"
   },
   {
     "id": "cyan-breach",
@@ -7579,7 +7583,9 @@
     ],
     "color": "#526779",
     "symbol": "C",
-    "offers": []
+    "offers": [],
+    "igdbId": 349975,
+    "igdbImageId": "co9ztv"
   },
   {
     "id": "lagoon-odyssey",
@@ -7615,7 +7621,9 @@
     ],
     "color": "#526779",
     "symbol": "S",
-    "offers": []
+    "offers": [],
+    "igdbId": 420230,
+    "igdbImageId": "coczw7"
   },
   {
     "id": "pith",
@@ -7639,7 +7647,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 412176,
+    "igdbImageId": "cocmnf"
   },
   {
     "id": "murciavania",
@@ -7686,7 +7696,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 361224,
+    "igdbImageId": "coaa7j"
   },
   {
     "id": "a-simple-expurriment",
@@ -7710,7 +7722,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 254020,
+    "igdbImageId": "coa4tn"
   },
   {
     "id": "iliad",
@@ -7734,7 +7748,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 423806,
+    "igdbImageId": "cod5cb"
   },
   {
     "id": "timeless-rain",
@@ -7758,7 +7774,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 249038,
+    "igdbImageId": "coawhb"
   },
   {
     "id": "faybound-veils-of-magic",
@@ -7782,7 +7800,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 405562,
+    "igdbImageId": "coc7qy"
   },
   {
     "id": "stickility",
@@ -7805,7 +7825,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 345101,
+    "igdbImageId": "cocjz9"
   },
   {
     "id": "pumpkin-and-patch",
@@ -7842,7 +7864,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 389434,
+    "igdbImageId": "codded"
   },
   {
     "id": "enter-digiton",
@@ -7866,7 +7890,9 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 133084,
+    "igdbImageId": "co2nop"
   },
   {
     "id": "aeterna-lucis",
@@ -7890,6 +7916,8 @@
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 280572,
+    "igdbImageId": "codssi"
   }
 ]

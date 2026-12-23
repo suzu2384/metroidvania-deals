@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "timeless-rain",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "price": 1304,
+        "discount": 20,
+        "regular": 1631,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

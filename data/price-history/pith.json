@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "pith",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "price": 1280,
+        "discount": 20,
+        "regular": 1600,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

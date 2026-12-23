@@ -1658,5 +1658,87 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-23-sales": {
+    "hollow-knight": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "hollow-knight-silksong": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "vision-soft-reset": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "kurohi": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "the-ninth-lantern": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "lagoon-odyssey": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "pith": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "murciavania": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "croakspire": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "a-simple-expurriment": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "iliad": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "timeless-rain": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "faybound-veils-of-magic": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "stickility": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "castlevania-belmonts-curse": {
+      "Switch": {
+        "type": "new"
+      }
+    },
+    "enter-digiton": {
+      "PS": {
+        "type": "new"
+      }
+    }
   }
 }

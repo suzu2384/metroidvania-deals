@@ -77,6 +77,12 @@
       "price": 715,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
+    },
+    {
+      "platform": "Xbox",
+      "price": 875,
+      "memberOnly": false,
+      "checkedAt": "2026-12-23T05:57:00+09:00"
     }
   ],
   "hollow-knight-silksong": [
@@ -91,6 +97,12 @@
       "price": 1732,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
+    },
+    {
+      "platform": "Xbox",
+      "price": 1725,
+      "memberOnly": false,
+      "checkedAt": "2026-12-23T05:57:00+09:00"
     }
   ],
   "ori-and-the-will-of-the-wisps": [

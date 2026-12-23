@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "murciavania",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "price": 294,
+        "discount": 40,
+        "regular": 491,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

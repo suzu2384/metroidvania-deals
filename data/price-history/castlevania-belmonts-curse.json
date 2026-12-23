@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "castlevania-belmonts-curse",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "price": 3960,
+        "discount": 20,
+        "regular": 4950,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "gameId": "vision-soft-reset",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-23T05:45:00+09:00",
+        "price": 360,
+        "discount": 70,
+        "regular": 1200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-23T05:57:00+09:00",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "faybound-veils-of-magic",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "price": 2945,
+        "discount": 15,
+        "regular": 3465,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

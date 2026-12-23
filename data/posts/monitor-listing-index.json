@@ -44,6 +44,20 @@
       }
     },
     {
+      "gameId": "a-simple-expurriment",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 840,
+        "discount": 20,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2443900/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "adventure-of-samsara",
       "date": "2026-12-21",
       "offer": {
@@ -1011,6 +1025,20 @@
       }
     },
     {
+      "gameId": "castlevania-belmonts-curse",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Switch",
+        "price": 3960,
+        "discount": 20,
+        "regular": 4950,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70070000037338",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "castlevania-dominus-collection",
       "date": "2026-12-18",
       "offer": {
@@ -1161,6 +1189,20 @@
         "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000049154",
         "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "croakspire",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 735,
+        "discount": 30,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3744870/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
     },
@@ -1511,6 +1553,34 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/ender-magnolia-bloom-in-the-mist/9pffs71hnmgg",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "enter-digiton",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "PS",
+        "price": 280,
+        "discount": 65,
+        "regular": 800,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP2005-PPSA04294_00-ENTERDIGITON0000",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "faybound-veils-of-magic",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 2945,
+        "discount": 15,
+        "regular": 3465,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4718070/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
     },
@@ -2019,6 +2089,20 @@
       }
     },
     {
+      "gameId": "hollow-knight",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Xbox",
+        "price": 875,
+        "discount": 50,
+        "regular": 1750,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/hollow-knight/9mw9469v91lm",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "hollow-knight-silksong",
       "date": "2026-12-21",
       "offer": {
@@ -2047,6 +2131,20 @@
       }
     },
     {
+      "gameId": "hollow-knight-silksong",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1725,
+        "discount": 25,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/hollow-knight-silksong/9n116v0599hb",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "iconoclasts",
       "date": "2026-12-18",
       "offer": {
@@ -2057,6 +2155,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/393520/",
         "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "iliad",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 630,
+        "discount": 40,
+        "regular": 1050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4865680/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
     },
@@ -2271,6 +2383,20 @@
       }
     },
     {
+      "gameId": "kurohi",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 1554,
+        "discount": 26,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5378420/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "la-mulana",
       "date": "2026-12-07",
       "offer": {
@@ -2365,6 +2491,20 @@
         "saleEnd": "2026-12-17T18:59:59+09:00",
         "url": "https://www.xbox.com/ja-JP/games/store/x/9N87N603XJQR",
         "checkedAt": "2026-12-08T07:20:33+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "lagoon-odyssey",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 210,
+        "discount": 90,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5536720/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
     },
@@ -2930,6 +3070,20 @@
       }
     },
     {
+      "gameId": "murciavania",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 294,
+        "discount": 40,
+        "regular": 491,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5294670/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "never-grave",
       "date": "2026-12-21",
       "offer": {
@@ -3276,6 +3430,20 @@
         "saleEnd": "2026-12-26T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000105135",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "pith",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 1280,
+        "discount": 20,
+        "regular": 1600,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4775660/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
     },
@@ -3714,6 +3882,20 @@
       }
     },
     {
+      "gameId": "stickility",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 1440,
+        "discount": 20,
+        "regular": 1800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3419140/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "sundered",
       "date": "2026-12-18",
       "offer": {
@@ -3980,6 +4162,20 @@
       }
     },
     {
+      "gameId": "the-ninth-lantern",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 840,
+        "discount": 40,
+        "regular": 1400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5668130/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "the-siege-and-the-sandfox",
       "date": "2026-12-18",
       "offer": {
@@ -3990,6 +4186,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/653060/The_Siege_and_the_Sandfox/",
         "checkedAt": "2026-12-18T14:15:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "timeless-rain",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 1304,
+        "discount": 20,
+        "regular": 1631,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2401350/",
+        "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
       }
     },
@@ -4313,6 +4523,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/720560/?cc=jp",
         "checkedAt": "2026-12-18T08:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "vision-soft-reset",
+      "date": "2026-12-23",
+      "offer": {
+        "platform": "Steam",
+        "price": 360,
+        "discount": 70,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1005450/Vision_Soft_Reset/",
+        "checkedAt": "2026-12-23T05:45:00+09:00",
         "memberOnly": false
       }
     },

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "the-ninth-lantern",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "price": 840,
+        "discount": 40,
+        "regular": 1400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
