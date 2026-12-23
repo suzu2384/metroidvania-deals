@@ -374,12 +374,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 1750,
-        "discount": 0,
+        "price": 875,
+        "discount": 50,
         "regular": 1750,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/hollow-knight/9mw9469v91lm",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
         "memberOnly": false
       }
     ],
@@ -430,12 +430,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 2300,
-        "discount": 0,
+        "price": 1725,
+        "discount": 25,
         "regular": 2300,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/hollow-knight-silksong/9n116v0599hb",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
         "memberOnly": false
       }
     ],
@@ -767,12 +767,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 280,
-        "discount": 90,
+        "price": 2800,
+        "discount": 0,
         "regular": 2800,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/afterimage/9n26vc8f7mzt",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
         "memberOnly": false
       }
     ],
@@ -2438,12 +2438,12 @@
     "offers": [
       {
         "platform": "Xbox",
-        "price": 1997,
-        "discount": 15,
+        "price": 2350,
+        "discount": 0,
         "regular": 2350,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/primal-planet/9nq63xhlg0s1",
-        "checkedAt": "2026-12-18T06:56:00+09:00",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
         "memberOnly": false
       },
       {
@@ -3264,12 +3264,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 400,
-        "discount": 80,
+        "price": 2000,
+        "discount": 0,
         "regular": 2000,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/teslagrad-2/9mv8zpxm6b84",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
         "memberOnly": false
       }
     ],
@@ -3856,12 +3856,12 @@
       },
       {
         "platform": "Switch",
-        "price": 780,
-        "discount": 80,
+        "price": 3900,
+        "discount": 0,
         "regular": 3900,
-        "saleEnd": "2026-12-22T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000052216",
-        "checkedAt": "2026-12-16T06:56:15+09:00",
+        "checkedAt": "2026-12-23T05:58:00+09:00",
         "memberOnly": false
       },
       {
@@ -5578,12 +5578,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "price": 800,
-        "discount": 60,
+        "price": 2000,
+        "discount": 0,
         "regular": 2000,
-        "saleEnd": "2026-12-22T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000071937",
-        "checkedAt": "2026-12-13T06:56:29.000+09:00",
+        "checkedAt": "2026-12-23T05:58:00+09:00",
         "memberOnly": false
       },
       {
@@ -5876,12 +5876,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "price": 308,
-        "discount": 60,
+        "price": 770,
+        "discount": 0,
         "regular": 770,
-        "saleEnd": "2026-12-22T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000059061",
-        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "checkedAt": "2026-12-23T05:58:00+09:00",
         "memberOnly": false
       },
       {
@@ -7482,7 +7482,28 @@
     ],
     "color": "#526779",
     "symbol": "V",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 360,
+        "discount": 70,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1005450/Vision_Soft_Reset/",
+        "checkedAt": "2026-12-23T05:45:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/vision-soft-reset/9p1f5x4t2xz4",
+        "checkedAt": "2026-12-23T05:57:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 113732,
     "igdbImageId": "co69qb"
   }
