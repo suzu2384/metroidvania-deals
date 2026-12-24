@@ -8043,5 +8043,66 @@
     ],
     "igdbId": 280572,
     "igdbImageId": "codssi"
+  },
+  {
+    "id": "lost-in-the-world-of-succubi",
+    "title": "夢魔世界の迷い人",
+    "igdbQuery": "夢魔世界の迷い人",
+    "description": "夢魔世界を探索し、お宝や新武器・装備を獲得して新たなエリアへ進む2D探索アクション。",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "夢",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1232,
+        "discount": 30,
+        "regular": 1760,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3803780/",
+        "checkedAt": "2026-12-24T06:19:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "mable-and-the-wood",
+    "title": "Mable & The Wood",
+    "igdbQuery": "Mable & The Wood",
+    "description": "ボスを倒して姿を変え、相互接続された世界の探索方法を広げていくメトロイドヴァニア。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "M",
+    "offers": []
+  },
+  {
+    "id": "guacamelee-super-turbo-championship-edition",
+    "title": "Guacamelee! Super Turbo Championship Edition",
+    "igdbQuery": "Guacamelee! Super Turbo Championship Edition",
+    "description": "次元移動などの能力で地形の障害を克服しながら探索するメトロイドヴァニアスタイルのアクション。",
+    "tags": [
+      "探索重視",
+      "移動アクション"
+    ],
+    "color": "#526779",
+    "symbol": "G",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 437,
+        "discount": 75,
+        "regular": 1750,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/x/BTX10NSL9P28",
+        "checkedAt": "2026-12-24T06:19:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]

@@ -390,5 +390,40 @@
     ],
     "product_type": "base_game",
     "game_id": "aeterna-lucis"
+  },
+  {
+    "store": "steam",
+    "product_id": "3803780",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3803780/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "lost-in-the-world-of-succubi"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9NGKDN96RBQR",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-jp/games/store/a/9ngkdn96rbqr",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "mable-and-the-wood"
+  },
+  {
+    "store": "xbox",
+    "product_id": "BTX10NSL9P28",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/x/BTX10NSL9P28",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "guacamelee-super-turbo-championship-edition"
   }
 ]
