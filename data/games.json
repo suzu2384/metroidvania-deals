@@ -1353,12 +1353,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2200,
-        "discount": 0,
+        "price": 880,
+        "discount": 60,
         "regular": 2200,
-        "saleEnd": null,
+        "saleEnd": "2027-01-19T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000064665",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
         "memberOnly": false
       }
     ],
@@ -5284,12 +5284,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2420,
-        "discount": 0,
+        "price": 1694,
+        "discount": 30,
         "regular": 2420,
-        "saleEnd": null,
+        "saleEnd": "2027-01-14T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000107238",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
         "memberOnly": false
       },
       {
@@ -7568,7 +7568,18 @@
     ],
     "color": "#526779",
     "symbol": "C",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 705,
+        "discount": 0,
+        "regular": 705,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3963060/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 391241,
     "igdbImageId": "cobku9"
   },
@@ -7583,7 +7594,18 @@
     ],
     "color": "#526779",
     "symbol": "C",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1400,
+        "discount": 0,
+        "regular": 1400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3794870/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 349975,
     "igdbImageId": "co9ztv"
   },
@@ -7621,7 +7643,18 @@
     ],
     "color": "#526779",
     "symbol": "S",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 560,
+        "discount": 0,
+        "regular": 560,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4003270/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 420230,
     "igdbImageId": "coczw7"
   },
@@ -7840,7 +7873,18 @@
     ],
     "color": "#526779",
     "symbol": "P",
-    "offers": []
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1800,
+        "discount": 0,
+        "regular": 1800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3779090/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      }
+    ]
   },
   {
     "id": "castlevania-belmonts-curse",
@@ -7859,9 +7903,39 @@
         "price": 3960,
         "discount": 20,
         "regular": 4950,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70070000037338",
-        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 3850,
+        "discount": 0,
+        "regular": 3850,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP0101-PPSA35399_00-CVBCAPP000000000",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 3850,
+        "discount": 0,
+        "regular": 3850,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4231820/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 3850,
+        "discount": 0,
+        "regular": 3850,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/castlevania-belmonts-curse/9nh6n2dnq0h0",
+        "checkedAt": "2026-12-24T06:04:00+09:00",
         "memberOnly": false
       }
     ],
@@ -7889,6 +7963,26 @@
         "url": "https://store.playstation.com/ja-jp/product/UP2005-PPSA04294_00-ENTERDIGITON0000",
         "checkedAt": "2026-12-23T06:03:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1010,
+        "discount": 0,
+        "regular": 1010,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1296860/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 930,
+        "discount": 0,
+        "regular": 930,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/enter-digiton-heart-of-corruption/9pjz48zzmhch",
+        "checkedAt": "2026-12-24T06:04:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 133084,
@@ -7914,6 +8008,36 @@
         "saleEnd": null,
         "url": "https://store.playstation.com/ja-jp/product/EP7009-PPSA20490_00-0496846901908302",
         "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 3500,
+        "discount": 0,
+        "regular": 3500,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000143131",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 3500,
+        "discount": 0,
+        "regular": 3500,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2710920/",
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 3500,
+        "discount": 0,
+        "regular": 3500,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/aeterna-lucis/9n238bvkp988",
+        "checkedAt": "2026-12-24T06:04:00+09:00",
         "memberOnly": false
       }
     ],
