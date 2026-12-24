@@ -1740,5 +1740,27 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-24-sales": {
+    "gigasword": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "islets": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "lost-in-the-world-of-succubi": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "guacamelee-super-turbo-championship-edition": {
+      "Xbox": {
+        "type": "new"
+      }
+    }
   }
 }

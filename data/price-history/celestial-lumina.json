@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "celestial-lumina",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "price": 705,
+        "discount": 0,
+        "regular": 705,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

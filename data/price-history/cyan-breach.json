@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "cyan-breach",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "price": 1400,
+        "discount": 0,
+        "regular": 1400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

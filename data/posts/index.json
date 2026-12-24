@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-24-sales",
+    "date": "2026-12-24",
+    "title": "【12月24日】メトロイドヴァニアの新着セール4作品・最大75%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 2作品、Steam 1作品、Xbox 1作品。最大75%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "gigasword",
+      "islets",
+      "lost-in-the-world-of-succubi",
+      "guacamelee-super-turbo-championship-edition"
+    ],
+    "checkedAt": "2026-12-24T06:19:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "guacamelee-super-turbo-championship-edition",
+      "islets",
+      "gigasword"
+    ]
+  },
+  {
     "id": "2026-12-23-sales",
     "date": "2026-12-23",
     "title": "【12月23日】メトロイドヴァニアの新着セール16作品・最大90%OFF",

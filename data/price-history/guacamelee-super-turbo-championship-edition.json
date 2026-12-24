@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "guacamelee-super-turbo-championship-edition",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-24T06:19:00+09:00",
+        "price": 437,
+        "discount": 75,
+        "regular": 1750,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

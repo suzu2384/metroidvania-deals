@@ -1823,6 +1823,20 @@
       }
     },
     {
+      "gameId": "gigasword",
+      "date": "2026-12-24",
+      "offer": {
+        "platform": "Switch",
+        "price": 1694,
+        "discount": 30,
+        "regular": 2420,
+        "saleEnd": "2027-01-14T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000107238",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "grim-guardians-demon-purge",
       "date": "2026-12-21",
       "offer": {
@@ -2015,6 +2029,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/grime-ii/9n1hcmvbcv3s",
         "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "guacamelee-super-turbo-championship-edition",
+      "date": "2026-12-24",
+      "offer": {
+        "platform": "Xbox",
+        "price": 437,
+        "discount": 75,
+        "regular": 1750,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/x/BTX10NSL9P28",
+        "checkedAt": "2026-12-24T06:19:00+09:00",
         "memberOnly": false
       }
     },
@@ -2355,6 +2383,20 @@
       }
     },
     {
+      "gameId": "islets",
+      "date": "2026-12-24",
+      "offer": {
+        "platform": "Switch",
+        "price": 880,
+        "discount": 60,
+        "regular": 2200,
+        "saleEnd": "2027-01-19T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000064665",
+        "checkedAt": "2026-12-24T06:06:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "kalinur",
       "date": "2026-12-22",
       "offer": {
@@ -2603,6 +2645,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1033780/Lootbox_Lyfe/",
         "checkedAt": "2026-12-18T14:16:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "lost-in-the-world-of-succubi",
+      "date": "2026-12-24",
+      "offer": {
+        "platform": "Steam",
+        "price": 1232,
+        "discount": 30,
+        "regular": 1760,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3803780/",
+        "checkedAt": "2026-12-24T06:19:00+09:00",
         "memberOnly": false
       }
     },

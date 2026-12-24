@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "pumpkin-and-patch",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-24T05:54:00+09:00",
+        "price": 1800,
+        "discount": 0,
+        "regular": 1800,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

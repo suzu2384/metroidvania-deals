@@ -217,6 +217,14 @@
       "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
+  "islets": [
+    {
+      "platform": "Switch",
+      "price": 880,
+      "memberOnly": false,
+      "checkedAt": "2026-12-24T06:06:00+09:00"
+    }
+  ],
   "isles-of-sea-and-sky": [
     {
       "platform": "Switch",
@@ -779,6 +787,12 @@
       "checkedAt": "2026-12-18T08:37:00+09:00"
     },
     {
+      "platform": "Switch",
+      "price": 1694,
+      "memberOnly": false,
+      "checkedAt": "2026-12-24T06:06:00+09:00"
+    },
+    {
       "platform": "PS",
       "price": 1694,
       "memberOnly": false,
@@ -905,6 +919,14 @@
       "price": 1188,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
+    }
+  ],
+  "castlevania-belmonts-curse": [
+    {
+      "platform": "Switch",
+      "price": 3960,
+      "memberOnly": false,
+      "checkedAt": "2026-12-24T06:06:00+09:00"
     }
   ]
 }

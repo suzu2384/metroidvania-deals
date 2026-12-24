@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "lost-in-the-world-of-succubi",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-24T06:19:00+09:00",
+        "price": 1232,
+        "discount": 30,
+        "regular": 1760,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
