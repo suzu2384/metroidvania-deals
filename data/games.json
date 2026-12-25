@@ -4364,12 +4364,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "discount": 95,
-        "price": 149,
+        "discount": 0,
+        "price": 2980,
         "regular": 2980,
-        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000098093",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       },
       {
@@ -4567,12 +4567,12 @@
     "offers": [
       {
         "platform": "Steam",
-        "price": 1500,
+        "price": 900,
         "regular": 1500,
-        "discount": 0,
+        "discount": 40,
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1522930/?cc=jp",
-        "checkedAt": "2026-12-18T08:38:00+09:00",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       },
       {
@@ -5727,12 +5727,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "price": 250,
-        "discount": 80,
+        "price": 1280,
+        "discount": 0,
         "regular": 1280,
-        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000016682",
-        "checkedAt": "2026-12-16T06:56:15+09:00",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       },
       {
@@ -7186,12 +7186,12 @@
       },
       {
         "platform": "Switch",
-        "price": 500,
-        "discount": 72,
+        "price": 1800,
+        "discount": 0,
         "regular": 1800,
-        "saleEnd": "2026-12-24T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000059188",
-        "checkedAt": "2026-12-21T07:40:00+09:00",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       },
       {
@@ -8079,7 +8079,28 @@
     ],
     "color": "#526779",
     "symbol": "M",
-    "offers": []
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 300,
+        "discount": 80,
+        "regular": 1500,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/568070/",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-jp/games/store/a/9ngkdn96rbqr",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
+        "memberOnly": false
+      }
+    ]
   },
   {
     "id": "guacamelee-super-turbo-championship-edition",
@@ -8101,6 +8122,16 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/x/BTX10NSL9P28",
         "checkedAt": "2026-12-24T06:19:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 475,
+        "discount": 75,
+        "regular": 1900,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/275390/",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       }
     ],
