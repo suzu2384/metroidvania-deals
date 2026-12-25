@@ -425,5 +425,52 @@
     ],
     "product_type": "base_game",
     "game_id": "guacamelee-super-turbo-championship-edition"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9mw6hcg5vqxr",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/constance/9mw6hcg5vqxr",
+    "platforms": [
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "constance"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nct5z3d8rrw",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/skautfold-usurper/9nct5z3d8rrw",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "skautfold-usurper"
+  },
+  {
+    "store": "xbox",
+    "product_id": "c4pcn1ck76mr",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/44oi44oz44k544k44o844oc44o844kkiowrquocjocjoobneoiwbvq/c4pcn1ck76mr",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "monster-boy-and-the-cursed-kingdom"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9n72dfc6gl91",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/echo-weaver/9n72dfc6gl91",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "echo-weaver"
   }
 ]
