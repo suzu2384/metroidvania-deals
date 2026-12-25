@@ -2034,6 +2034,20 @@
     },
     {
       "gameId": "guacamelee-super-turbo-championship-edition",
+      "date": "2026-12-25",
+      "offer": {
+        "platform": "Steam",
+        "price": 475,
+        "discount": 75,
+        "regular": 1900,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/275390/",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "guacamelee-super-turbo-championship-edition",
       "date": "2026-12-24",
       "offer": {
         "platform": "Xbox",
@@ -2659,6 +2673,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/3803780/",
         "checkedAt": "2026-12-24T06:19:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "mable-and-the-wood",
+      "date": "2026-12-25",
+      "offer": {
+        "platform": "Steam",
+        "price": 300,
+        "discount": 80,
+        "regular": 1500,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/568070/",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       }
     },
@@ -4346,15 +4374,15 @@
     },
     {
       "gameId": "transiruby",
-      "date": "2026-12-07",
+      "date": "2026-12-25",
       "offer": {
         "platform": "Steam",
         "price": 900,
         "discount": 40,
         "regular": 1500,
-        "saleEnd": "2026-12-08T12:00:00+09:00",
+        "saleEnd": null,
         "url": "https://store.steampowered.com/app/1522930/?cc=jp",
-        "checkedAt": "2026-12-07T07:24:13+09:00",
+        "checkedAt": "2026-12-25T06:10:00+09:00",
         "memberOnly": false
       }
     },

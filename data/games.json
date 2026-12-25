@@ -8164,7 +8164,9 @@
     ],
     "color": "#526779",
     "symbol": "S",
-    "offers": []
+    "offers": [],
+    "igdbId": 251103,
+    "igdbImageId": "co8uxp"
   },
   {
     "id": "monster-boy-and-the-cursed-kingdom",
@@ -8191,6 +8193,8 @@
     ],
     "color": "#526779",
     "symbol": "E",
-    "offers": []
+    "offers": [],
+    "igdbId": 290107,
+    "igdbImageId": "cod3qs"
   }
 ]

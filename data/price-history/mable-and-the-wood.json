@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "gameId": "mable-and-the-wood",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-25T06:10:00+09:00",
+        "price": 300,
+        "discount": 80,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-25T06:10:00+09:00",
+        "price": 1750,
+        "discount": 0,
+        "regular": 1750,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

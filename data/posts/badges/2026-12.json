@@ -1762,5 +1762,17 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-25-sales": {
+    "guacamelee-super-turbo-championship-edition": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "mable-and-the-wood": {
+      "Steam": {
+        "type": "new"
+      }
+    }
   }
 }

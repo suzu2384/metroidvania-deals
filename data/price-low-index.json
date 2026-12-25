@@ -595,14 +595,6 @@
       "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
-  "perfect-pencil": [
-    {
-      "platform": "Switch",
-      "price": 149,
-      "memberOnly": false,
-      "checkedAt": "2026-12-19T05:55:00+09:00"
-    }
-  ],
   "grime": [
     {
       "platform": "Steam",
@@ -646,6 +638,12 @@
     }
   ],
   "transiruby": [
+    {
+      "platform": "Steam",
+      "price": 900,
+      "memberOnly": false,
+      "checkedAt": "2026-12-25T06:10:00+09:00"
+    },
     {
       "platform": "PS",
       "price": 924,

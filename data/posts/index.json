@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-25-sales",
+    "date": "2026-12-25",
+    "title": "【12月25日】メトロイドヴァニアの新着セール3作品・最大80%OFF",
+    "tags": [
+      "セール情報",
+      "Steam"
+    ],
+    "summary": "Steam 3作品。最大80%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "guacamelee-super-turbo-championship-edition",
+      "mable-and-the-wood",
+      "transiruby"
+    ],
+    "checkedAt": "2026-12-25T06:10:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "mable-and-the-wood",
+      "guacamelee-super-turbo-championship-edition",
+      "transiruby"
+    ]
+  },
+  {
     "id": "2026-12-24-sales",
     "date": "2026-12-24",
     "title": "【12月24日】メトロイドヴァニアの新着セール4作品・最大75%OFF",
