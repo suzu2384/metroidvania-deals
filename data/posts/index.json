@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-25-comic-002",
+    "date": "2026-12-25",
+    "title": "【4コマ漫画 第2話】サンタさんは探索済み",
+    "tags": [
+      "4コマ漫画",
+      "MEVA MANGA"
+    ],
+    "summary": "煙突がない家には、サンタさんはどうやって入るの？ ヴァールとメディが想像をふくらませます。",
+    "games": [],
+    "checkedAt": null,
+    "month": "2026-12",
+    "coverGameIds": [],
+    "publishedAt": "2026-12-25T20:00:00+09:00",
+    "articleType": "comic",
+    "coverImage": "assets/comics/meva-comic-002-cover.webp",
+    "comicImage": "assets/comics/meva-comic-002.webp",
+    "comicAlt": "煙突のない家への入り方を想像する、サンタ姿のヴァールとメディの4コマ漫画「サンタさんは探索済み」"
+  },
+  {
     "id": "2026-12-25-sales",
     "date": "2026-12-25",
     "title": "【12月25日】メトロイドヴァニアの新着セール3作品・最大80%OFF",
