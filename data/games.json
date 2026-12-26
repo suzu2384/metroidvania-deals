@@ -8150,7 +8150,48 @@
     ],
     "color": "#526779",
     "symbol": "C",
-    "offers": []
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000075952",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2079,
+        "discount": 10,
+        "regular": 2310,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA32463_00-0156778551550613",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1541,
+        "discount": 33,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2313700/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/constance/9mw6hcg5vqxr",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    ]
   },
   {
     "id": "skautfold-usurper",
@@ -8164,7 +8205,28 @@
     ],
     "color": "#526779",
     "symbol": "S",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 147,
+        "discount": 85,
+        "regular": 980,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/603020/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/skautfold-usurper/9nct5z3d8rrw",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 251103,
     "igdbImageId": "co8uxp"
   },
@@ -8180,7 +8242,48 @@
     ],
     "color": "#526779",
     "symbol": "モ",
-    "offers": []
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 3980,
+        "discount": 0,
+        "regular": 3980,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000013436",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 4950,
+        "discount": 0,
+        "regular": 4950,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP0036-PPSA07377_00-9991426700775092",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1122,
+        "discount": 67,
+        "regular": 3400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/449610/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 4800,
+        "discount": 0,
+        "regular": 4800,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/x/c4pcn1ck76mr",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    ]
   },
   {
     "id": "echo-weaver",
@@ -8193,7 +8296,48 @@
     ],
     "color": "#526779",
     "symbol": "E",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000127401",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2310,
+        "discount": 0,
+        "regular": 2310,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA33837_00-0483506788650611",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1840,
+        "discount": 20,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2184080/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/echo-weaver/9n72dfc6gl91",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 290107,
     "igdbImageId": "cod3qs"
   }

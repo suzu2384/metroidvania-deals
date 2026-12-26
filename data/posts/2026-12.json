@@ -1,5 +1,108 @@
 [
   {
+    "id": "2026-12-26-sales",
+    "date": "2026-12-26",
+    "title": "【12月26日】メトロイドヴァニアの新着セール4作品・最大85%OFF",
+    "tags": [
+      "セール情報",
+      "PS",
+      "Steam"
+    ],
+    "summary": "PS 1作品、Steam 4作品。最大85%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月26日に確認した、新規掲載・追加値下げのセール4作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "constance",
+      "echo-weaver",
+      "monster-boy-and-the-cursed-kingdom",
+      "skautfold-usurper"
+    ],
+    "entries": [
+      {
+        "gameId": "constance",
+        "title": "Constance",
+        "description": "絵筆のワザをアンロックし、つながり合う精神世界を探索する手描きアクションアドベンチャー。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2079,
+            "discount": 10,
+            "regular": 2310,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA32463_00-0156778551550613",
+            "checkedAt": "2026-12-26T05:59:00+09:00",
+            "memberOnly": false
+          },
+          {
+            "platform": "Steam",
+            "price": 1541,
+            "discount": 33,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2313700/",
+            "checkedAt": "2026-12-26T05:59:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "echo-weaver",
+        "title": "Echo Weaver",
+        "description": "タイムループの知識を使って到達範囲を広げる知識ベースのメトロイドヴァニア。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1840,
+            "discount": 20,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2184080/",
+            "checkedAt": "2026-12-26T05:59:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "monster-boy-and-the-cursed-kingdom",
+        "title": "モンスターボーイ 呪われた王国",
+        "description": "変身能力を開放して新たな道を切り開く、色彩豊かな探索アドベンチャーRPG。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1122,
+            "discount": 67,
+            "regular": 3400,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/449610/",
+            "checkedAt": "2026-12-26T05:59:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "skautfold-usurper",
+        "title": "Skautfold: Usurper",
+        "description": "相互接続された巨大な城を探索するメトロイドヴァニア系アクションRPG。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 147,
+            "discount": 85,
+            "regular": 980,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/603020/",
+            "checkedAt": "2026-12-26T05:59:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-26T05:59:00+09:00"
+  },
+  {
     "id": "2026-12-25-comic-002",
     "date": "2026-12-25",
     "publishedAt": "2026-12-25T20:00:00+09:00",
