@@ -472,5 +472,16 @@
     ],
     "product_type": "base_game",
     "game_id": "echo-weaver"
+  },
+  {
+    "store": "playstation",
+    "product_id": "EP3643-PPSA24328_00-0598840476333367",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/EP3643-PPSA24328_00-0598840476333367",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "possessors"
   }
 ]

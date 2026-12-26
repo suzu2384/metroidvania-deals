@@ -8340,5 +8340,18 @@
     ],
     "igdbId": 290107,
     "igdbImageId": "cod3qs"
+  },
+  {
+    "id": "possessors",
+    "title": "Possessor(s)",
+    "igdbQuery": "Possessor(s)",
+    "description": "つながり合うエリアを探索し、アップグレードで移動能力を開放して探索範囲を広げるアクションアドベンチャー。",
+    "tags": [
+      "探索重視",
+      "移動アクション"
+    ],
+    "color": "#526779",
+    "symbol": "P",
+    "offers": []
   }
 ]
