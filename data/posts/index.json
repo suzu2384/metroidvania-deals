@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-26-sales",
+    "date": "2026-12-26",
+    "title": "【12月26日】メトロイドヴァニアの新着セール4作品・最大85%OFF",
+    "tags": [
+      "セール情報",
+      "PS",
+      "Steam"
+    ],
+    "summary": "PS 1作品、Steam 4作品。最大85%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "constance",
+      "echo-weaver",
+      "monster-boy-and-the-cursed-kingdom",
+      "skautfold-usurper"
+    ],
+    "checkedAt": "2026-12-26T05:59:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "skautfold-usurper",
+      "monster-boy-and-the-cursed-kingdom",
+      "constance"
+    ]
+  },
+  {
     "id": "2026-12-25-comic-002",
     "date": "2026-12-25",
     "title": "【4コマ漫画 第2話】サンタさんは探索済み",

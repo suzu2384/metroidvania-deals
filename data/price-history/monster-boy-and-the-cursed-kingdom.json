@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "gameId": "monster-boy-and-the-cursed-kingdom",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "price": 4950,
+        "discount": 0,
+        "regular": 4950,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "price": 1122,
+        "discount": 67,
+        "regular": 3400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "price": 3980,
+        "discount": 0,
+        "regular": 3980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "price": 4800,
+        "discount": 0,
+        "regular": 4800,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

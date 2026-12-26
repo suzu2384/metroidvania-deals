@@ -1151,6 +1151,34 @@
       }
     },
     {
+      "gameId": "constance",
+      "date": "2026-12-26",
+      "offer": {
+        "platform": "PS",
+        "price": 2079,
+        "discount": 10,
+        "regular": 2310,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA32463_00-0156778551550613",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "constance",
+      "date": "2026-12-26",
+      "offer": {
+        "platform": "Steam",
+        "price": 1541,
+        "discount": 33,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2313700/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "cosmos-bit",
       "date": "2026-12-21",
       "offer": {
@@ -1441,6 +1469,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2351120/Ebenezer_and_the_Invisible_World/",
         "checkedAt": "2026-12-18T14:16:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "echo-weaver",
+      "date": "2026-12-26",
+      "offer": {
+        "platform": "Steam",
+        "price": 1840,
+        "discount": 20,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2184080/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
         "memberOnly": false
       }
     },
@@ -3056,6 +3098,20 @@
       }
     },
     {
+      "gameId": "monster-boy-and-the-cursed-kingdom",
+      "date": "2026-12-26",
+      "offer": {
+        "platform": "Steam",
+        "price": 1122,
+        "discount": 67,
+        "regular": 3400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/449610/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "monster-sanctuary",
       "date": "2026-12-21",
       "offer": {
@@ -3906,6 +3962,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/silver-pines/9npj71qqc6q3",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "skautfold-usurper",
+      "date": "2026-12-26",
+      "offer": {
+        "platform": "Steam",
+        "price": 147,
+        "discount": 85,
+        "regular": 980,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/603020/",
+        "checkedAt": "2026-12-26T05:59:00+09:00",
         "memberOnly": false
       }
     },

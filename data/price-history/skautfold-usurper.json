@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "gameId": "skautfold-usurper",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "price": 147,
+        "discount": 85,
+        "regular": 980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}
