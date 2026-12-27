@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "kimon-eight-demons-of-the-gate",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "price": 1250,
+        "discount": 0,
+        "regular": 1250,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

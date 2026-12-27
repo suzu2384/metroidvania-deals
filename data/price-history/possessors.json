@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "gameId": "possessors",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "price": 1320,
+        "discount": 0,
+        "regular": 1320,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "price": 202,
+        "discount": 85,
+        "regular": 1350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "price": 1350,
+        "discount": 0,
+        "regular": 1350,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

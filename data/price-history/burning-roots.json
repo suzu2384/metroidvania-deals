@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "burning-roots",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "price": 202,
+        "discount": 50,
+        "regular": 405,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

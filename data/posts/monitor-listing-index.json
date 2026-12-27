@@ -58,6 +58,20 @@
       }
     },
     {
+      "gameId": "a-sisters-journey",
+      "date": "2026-12-27",
+      "offer": {
+        "platform": "Steam",
+        "price": 2160,
+        "discount": 20,
+        "regular": 2700,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1730790/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "adventure-of-samsara",
       "date": "2026-12-21",
       "offer": {
@@ -236,6 +250,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1489410/Alice_Escaped/",
         "checkedAt": "2026-12-21T07:20:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "altermage",
+      "date": "2026-12-27",
+      "offer": {
+        "platform": "Steam",
+        "price": 1575,
+        "discount": 25,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4085920/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
         "memberOnly": false
       }
     },
@@ -997,6 +1025,20 @@
       }
     },
     {
+      "gameId": "burning-roots",
+      "date": "2026-12-27",
+      "offer": {
+        "platform": "Steam",
+        "price": 202,
+        "discount": 50,
+        "regular": 405,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4512140/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "castlevania-advance-collection",
       "date": "2026-12-18",
       "offer": {
@@ -1483,6 +1525,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2184080/",
         "checkedAt": "2026-12-26T05:59:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "echoes-of-the-unread",
+      "date": "2026-12-27",
+      "offer": {
+        "platform": "Steam",
+        "price": 464,
+        "discount": 20,
+        "regular": 580,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2794600/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
         "memberOnly": false
       }
     },
@@ -3602,6 +3658,20 @@
       }
     },
     {
+      "gameId": "possessors",
+      "date": "2026-12-27",
+      "offer": {
+        "platform": "Steam",
+        "price": 202,
+        "discount": 85,
+        "regular": 1350,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2132890/",
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "primal-planet",
       "date": "2026-12-21",
       "offer": {
@@ -3990,6 +4060,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1419160/?cc=jp",
         "checkedAt": "2026-12-18T08:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "souldiers",
+      "date": "2026-12-27",
+      "offer": {
+        "platform": "Switch",
+        "price": 616,
+        "discount": 80,
+        "regular": 3080,
+        "saleEnd": "2027-01-19T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000055351",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
         "memberOnly": false
       }
     },

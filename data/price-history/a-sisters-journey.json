@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "a-sisters-journey",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "price": 2160,
+        "discount": 20,
+        "regular": 2700,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

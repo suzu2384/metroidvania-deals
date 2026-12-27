@@ -1800,5 +1800,37 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-27-sales": {
+    "possessors": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "altermage": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "a-sisters-journey": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "echoes-of-the-unread": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "burning-roots": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "souldiers": {
+      "Switch": {
+        "type": "platform"
+      }
+    }
   }
 }
