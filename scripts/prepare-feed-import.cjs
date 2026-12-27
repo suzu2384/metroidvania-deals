@@ -7,6 +7,9 @@ const assert=(x,m)=>{if(!x)throw Error(m)};
 const key=x=>x.store+'|'+x.product_id;
 // Explicit catalog-equivalent editions; never automatically accept unrelated bundles.
 const equivalent=new Set(["nintendo|D70010000047293","xbox|9mw9469v91lm","steam|387290","nintendo|D70010000018711","nintendo|D70010000011565","playstation|UP2388-CUSA07282_00-JPPS400000000001","xbox|9p6qqg59n2p3",'playstation|JP0101-CUSA28357_00-CASTLEVANIAGAMES','xbox|9mxw6jmgncxw','nintendo|D70010000065728','playstation|JP0101-PPSA15645_00-DOMINUSCOLLECTIO','xbox|9p07h5jq4r5q','playstation|JP0102-CUSA15015_00-MMZZLC0000000001','xbox|c46k1sm5wkkl']);
+// Explicitly reviewed JP product-ID correction. Exact game, type and both URLs only;
+// neither a generic same-platform fallback nor permission to choose another edition.
+const correctedProduct=(g,old,x)=>g.id==='constance'&&old?.platform==='PS'&&old.url==='https://store.playstation.com/ja-jp/product/HP3332-PPSA32463_00-0156778551550613'&&x.product.store==='playstation'&&x.product.product_type==='base_game'&&x.product.product_id==='UB0202-PPSA29415_00-0084472210136540'&&x.offer.url==='https://store.playstation.com/ja-jp/product/UB0202-PPSA29415_00-0084472210136540';
 const day=x=>new Date(Date.parse(x)+32400000).toISOString().slice(0,10);
 function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha,masterSha,allowCatalogMismatchForDryRun=false}){
  assert(feed.schema_version==='1.0.0'&&master.schema_version==='1.0.0','unsupported schema');
@@ -42,7 +45,8 @@ function prepareFeedImport({feed,master,games,monthPosts,history,date,catalogSha
  const observations=[], memberDecisions=[];
  for(const [k,list] of groups){const g=games.find(g=>g.id===list[0].gameId),old=g.offers.find(o=>o.platform===list[0].offer.platform);
  const match=list.filter(x=>x.offer.url===old?.url||x.offer.platform==='Steam'&&old?.url.match(/\/app\/(\d+)/)?.[1]===x.product.product_id);
- const chosen=match.length===1?match[0]:!old&&list.length===1&&(['base_game','remake','remaster'].includes(list[0].product.product_type)||equivalent.has(key(list[0].product)))?list[0]:null;
+ const correction=list.length===1&&correctedProduct(g,old,list[0]);
+ const chosen=match.length===1?match[0]:match.length===0&&correction?list[0]:!old&&list.length===1&&(['base_game','remake','remaster'].includes(list[0].product.product_type)||equivalent.has(key(list[0].product)))?list[0]:null;
  if(chosen){
  const members=memberOffers.filter(m=>m.key===key(chosen.product));
  let offer=chosen.offer;

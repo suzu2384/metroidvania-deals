@@ -5,7 +5,10 @@ function preparePublicationPlan(input,{currentCatalogSha,currentFeedSha,feedComm
  if(!/^[a-f0-9]{40}$/.test(feedCommit||'')||currentFeedSha!==feedCommit)throw Error('feed head mismatch');
  if(currentCatalogSha!==(input.currentCatalogSha||input.catalogSha))throw Error('catalog head mismatch');
  const r=prepareFeedImport({...input,allowCatalogMismatchForDryRun:false});
- if(!r.priceUpdateReady)throw Error('price update not ready');
+ if(!r.priceUpdateReady){
+  const heldReasons={};for(const h of r.held)heldReasons[h.reason]=(heldReasons[h.reason]||0)+1;
+  throw Error('price update not ready: '+JSON.stringify({priceCoverageComplete:r.priceCoverageComplete,countMatches:r.countMatches,catalogMismatch:r.catalogMismatch,missing:r.missing.length,heldReasons,memberOffers:r.memberOffers.length,memberDecisions:r.memberDecisions.length,issues:r.issues.length,tagWarnings:r.tagWarnings.length}));
+ }
  if(!r.discoveryCoverageComplete&&!allowPartialDiscovery)throw Error('discovery incomplete');
  if(r.discoveryCoverageComplete&&!r.eligibleForAutomaticPublication)throw Error('publication gate rejected');
  const files=[];

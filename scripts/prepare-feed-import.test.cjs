@@ -17,3 +17,17 @@ test('complete label alone cannot publish',()=>{const a=fixture();a.feed.status=
 test('explicit mismatch dry run never publishes',()=>{const a=fixture();a.master.catalog_sha='c'.repeat(40);a.allowCatalogMismatchForDryRun=true;const r=prepareFeedImport(a);assert.equal(r.catalogMismatch,true);assert.equal(r.eligibleForAutomaticPublication,false);assert.equal(r.observationCount,1)});
 
 test('member price retained separately and cannot silently publish',()=>{const a=fixture();a.feed.offers[0].member_pricing=[{membership:'PS Plus',pricing:{current_price:300,regular_price:1000,discount_percent:70},sale_start:{precision:'unknown',value:null},sale_end:{precision:'unknown',value:null}}];const r=prepareFeedImport(a);assert.equal(r.memberOffers.length,1);assert.equal(r.memberOffers[0].pricing.current_price,300);assert.equal(r.games[0].offers[0].price,500);assert.equal(r.eligibleForAutomaticPublication,false)});
+
+test('reviewed Constance JP PS product correction preserves general sale priority; unrelated URLs remain held',()=>{
+ const oldUrl='https://store.playstation.com/ja-jp/product/HP3332-PPSA32463_00-0156778551550613';
+ const productId='UB0202-PPSA29415_00-0084472210136540';
+ const newUrl='https://store.playstation.com/ja-jp/product/'+productId;
+ const a=fixture(),p=a.master.products[0],x=a.feed.offers[0];
+ Object.assign(p,{store:'playstation',product_id:productId,game_id:'constance',store_url:newUrl});
+ Object.assign(x,p,{sale_end:{precision:'datetime',value:'2027-01-08T23:59:00+09:00'},member_pricing:[{membership:'PlayStation Plus',pricing:{current_price:400,regular_price:1000,discount_percent:60},sale_start:{precision:'unknown',value:null},sale_end:{precision:'datetime',value:'2027-01-08T23:59:00+09:00'}}]});
+ Object.assign(a.games[0],{id:'constance',title:'Constance',offers:[{platform:'PS',url:oldUrl,price:500,regular:1000,discount:50,memberOnly:false,saleEnd:null,checkedAt:'2026-12-17T07:00:00+09:00'}]});
+ const r=prepareFeedImport(a);
+ assert.deepEqual(r.held,[]);assert.deepEqual(r.issues,[]);assert.equal(r.games[0].offers[0].url,newUrl);assert.equal(r.games[0].offers[0].price,500);assert.equal(r.memberDecisions[0].decision,'general-sale-priority');
+ a.games[0].offers[0].url='https://store.playstation.com/ja-jp/product/OTHER';
+ const rejected=prepareFeedImport(a);assert.equal(rejected.held.length,1);assert.equal(rejected.priceUpdateReady,false);assert.equal(rejected.games[0].offers[0].url,a.games[0].offers[0].url);
+});

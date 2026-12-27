@@ -135,7 +135,7 @@ jobs:
           git -c user.name=meva-feed -c user.email=meva-feed@users.noreply.github.com commit --allow-empty -m "$FEED_IDENTITY"
           git push origin HEAD:refs/heads/main
       - name: Import reviewed candidates independently
-        if: steps.request.outputs.publish == 'true'
+        if: ${{ !cancelled() && steps.request.outputs.publish == 'true' && steps.gate.outcome == 'success' }}
         env:
           BUSINESS_DATE: ${{ steps.request.outputs.business_date }}
         run: |
@@ -144,6 +144,10 @@ jobs:
             echo "No reviewed candidates"
             exit 0
           fi
+          # Never inherit staged files or unpushed commits from a failed price import.
+          git fetch origin main
+          git worktree add --detach "$RUNNER_TEMP/reviewed-worktree" origin/main
+          cd "$RUNNER_TEMP/reviewed-worktree"
           python3 -m pip install -r scripts/feed-contract/requirements.txt
           status=0
           node scripts/run-reviewed-candidates.cjs "$source" "$BUSINESS_DATE" commit || status=$?
