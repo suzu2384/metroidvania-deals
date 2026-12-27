@@ -5176,12 +5176,12 @@
       },
       {
         "platform": "Switch",
-        "price": 900,
-        "discount": 40,
+        "price": 1500,
+        "discount": 0,
         "regular": 1500,
-        "saleEnd": "2026-12-26T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000105135",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-27T06:03:00+09:00",
         "memberOnly": false
       }
     ],
@@ -8167,8 +8167,8 @@
         "discount": 10,
         "regular": 2310,
         "saleEnd": "2027-01-08T23:59:00+09:00",
-        "url": "https://store.playstation.com/ja-jp/product/HP3332-PPSA32463_00-0156778551550613",
-        "checkedAt": "2026-12-26T05:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UB0202-PPSA29415_00-0084472210136540",
+        "checkedAt": "2026-12-27T06:03:00+09:00",
         "memberOnly": false
       },
       {
@@ -8352,7 +8352,38 @@
     ],
     "color": "#526779",
     "symbol": "P",
-    "offers": [],
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 1350,
+        "discount": 0,
+        "regular": 1350,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000104908",
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1320,
+        "discount": 0,
+        "regular": 1320,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EP3643-PPSA24328_00-0598840476333367",
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 202,
+        "discount": 85,
+        "regular": 1350,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2132890/",
+        "checkedAt": "2026-12-27T06:03:00+09:00",
+        "memberOnly": false
+      }
+    ],
     "igdbId": 305042,
     "igdbImageId": "coakji"
   }
