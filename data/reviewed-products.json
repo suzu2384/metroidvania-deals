@@ -483,5 +483,93 @@
     ],
     "product_type": "base_game",
     "game_id": "possessors"
+  },
+  {
+    "store": "steam",
+    "product_id": "4085920",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4085920/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "altermage"
+  },
+  {
+    "store": "steam",
+    "product_id": "1730790",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/1730790/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "a-sisters-journey"
+  },
+  {
+    "store": "steam",
+    "product_id": "2794600",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2794600/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "echoes-of-the-unread"
+  },
+  {
+    "store": "steam",
+    "product_id": "4512140",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4512140/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "burning-roots"
+  },
+  {
+    "store": "steam",
+    "product_id": "5647070",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5647070/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "kimon-eight-demons-of-the-gate"
+  },
+  {
+    "store": "nintendo",
+    "product_id": "D70010000055351",
+    "product_id_type": "product",
+    "store_url": "https://store-jp.nintendo.com/item/software/D70010000055351",
+    "platforms": [
+      "switch"
+    ],
+    "product_type": "base_game",
+    "game_id": "souldiers"
+  },
+  {
+    "store": "playstation",
+    "product_id": "JP1134-CUSA44184_00-0349623650047662",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/JP1134-CUSA44184_00-0349623650047662",
+    "platforms": [
+      "ps4"
+    ],
+    "product_type": "base_game",
+    "game_id": "beholgar"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UB0675-PPSA31186_00-0096368905648073",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UB0675-PPSA31186_00-0096368905648073",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "nanatsu-arere-goku"
   }
 ]

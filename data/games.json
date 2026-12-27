@@ -3816,6 +3816,16 @@
         "url": "https://www.xbox.com/ja-JP/games/store/souldiers/9pm00x4w9sjx",
         "checkedAt": "2026-12-19T05:55:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 616,
+        "discount": 80,
+        "regular": 3080,
+        "saleEnd": "2027-01-19T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000055351",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Souldiers",
@@ -8386,5 +8396,169 @@
     ],
     "igdbId": 305042,
     "igdbImageId": "coakji"
+  },
+  {
+    "id": "altermage",
+    "title": "AlterMage",
+    "igdbQuery": "AlterMage",
+    "description": "相互に接続されたエリアを探索するアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1575,
+        "discount": 25,
+        "regular": 2100,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4085920/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "a-sisters-journey",
+    "title": "A Sister's Journey",
+    "igdbQuery": "A Sister's Journey",
+    "description": "開かれた世界を探索し、武器を手に入れて進むアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 2160,
+        "discount": 20,
+        "regular": 2700,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1730790/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "echoes-of-the-unread",
+    "title": "Echoes of the Unread",
+    "igdbQuery": "Echoes of the Unread",
+    "description": "探索を中心に、音楽の力で到達できなかった場所へ進むアドベンチャー。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "E",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 464,
+        "discount": 20,
+        "regular": 580,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2794600/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "burning-roots",
+    "title": "Burning Roots",
+    "igdbQuery": "Burning Roots",
+    "description": "相互に接続されたマップの城を探索し、アイテムを集めて進むアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "B",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 202,
+        "discount": 50,
+        "regular": 405,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4512140/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "kimon-eight-demons-of-the-gate",
+    "title": "KIMON: Eight Demons of the Gate",
+    "igdbQuery": "KIMON: Eight Demons of the Gate",
+    "description": "鬼を斬って力を奪い、壁蹴りや空中ダッシュなどの力で地図を開いていく2.5D刀剣アクション。",
+    "tags": [
+      "探索重視",
+      "移動アクション"
+    ],
+    "color": "#526779",
+    "symbol": "K",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1250,
+        "discount": 0,
+        "regular": 1250,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5647070/",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "beholgar",
+    "title": "べホルガー",
+    "igdbQuery": "Beholgar",
+    "description": "剣と魔法を使うレトロ風の探索型アクション。",
+    "tags": [
+      "ファンタジー",
+      "探索要素"
+    ],
+    "color": "#526779",
+    "symbol": "べ",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 3300,
+        "discount": 0,
+        "regular": 3300,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP1134-CUSA44184_00-0349623650047662",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "nanatsu-arere-goku",
+    "title": "七つ荒れ獄：カオスの木",
+    "igdbQuery": "七つ荒れ獄：カオスの木",
+    "description": "広大で相互に繋がる世界を探索するローグライクアクション。",
+    "tags": [
+      "ローグライト",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "七",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 3520,
+        "discount": 0,
+        "regular": 3520,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UB0675-PPSA31186_00-0096368905648073",
+        "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]

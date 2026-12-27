@@ -2,19 +2,25 @@
   {
     "id": "2026-12-27-sales",
     "date": "2026-12-27",
-    "title": "【12月27日】メトロイドヴァニアの新着セール1作品・最大85%OFF",
+    "title": "【12月27日】メトロイドヴァニアの新着セール6作品・最大85%OFF",
     "tags": [
       "セール情報",
+      "Switch",
       "Steam"
     ],
-    "summary": "Steam 1作品。最大85%OFF。新規掲載・追加値下げの確認結果です。",
+    "summary": "Switch 1作品、Steam 5作品。最大85%OFF。新規掲載・追加値下げの確認結果です。",
     "body": [
-      "2026年12月27日に確認した、新規掲載・追加値下げのセール1作品です。掲載日は割引開始日とは限りません。",
+      "2026年12月27日に確認した、新規掲載・追加値下げのセール6作品です。掲載日は割引開始日とは限りません。",
       "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
       "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
     ],
     "games": [
-      "possessors"
+      "possessors",
+      "altermage",
+      "a-sisters-journey",
+      "echoes-of-the-unread",
+      "burning-roots",
+      "souldiers"
     ],
     "entries": [
       {
@@ -33,9 +39,94 @@
             "memberOnly": false
           }
         ]
+      },
+      {
+        "gameId": "altermage",
+        "title": "AlterMage",
+        "description": "相互に接続されたエリアを探索するアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1575,
+            "discount": 25,
+            "regular": 2100,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/4085920/",
+            "checkedAt": "2026-12-27T06:13:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "a-sisters-journey",
+        "title": "A Sister's Journey",
+        "description": "開かれた世界を探索し、武器を手に入れて進むアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 2160,
+            "discount": 20,
+            "regular": 2700,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1730790/",
+            "checkedAt": "2026-12-27T06:13:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "echoes-of-the-unread",
+        "title": "Echoes of the Unread",
+        "description": "探索を中心に、音楽の力で到達できなかった場所へ進むアドベンチャー。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 464,
+            "discount": 20,
+            "regular": 580,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/2794600/",
+            "checkedAt": "2026-12-27T06:13:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "burning-roots",
+        "title": "Burning Roots",
+        "description": "相互に接続されたマップの城を探索し、アイテムを集めて進むアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 202,
+            "discount": 50,
+            "regular": 405,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/4512140/",
+            "checkedAt": "2026-12-27T06:13:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "souldiers",
+        "title": "Souldiers",
+        "description": "クラスや装備を選び、幻想世界を探索するアクションRPG。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 616,
+            "discount": 80,
+            "regular": 3080,
+            "saleEnd": "2027-01-19T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000055351",
+            "checkedAt": "2026-12-27T06:13:00+09:00",
+            "memberOnly": false
+          }
+        ]
       }
     ],
-    "checkedAt": "2026-12-27T06:03:00+09:00"
+    "checkedAt": "2026-12-27T06:13:00+09:00"
   },
   {
     "id": "2026-12-26-sales",
