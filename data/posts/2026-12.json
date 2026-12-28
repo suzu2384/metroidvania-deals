@@ -1,5 +1,279 @@
 [
   {
+    "id": "2026-12-28-sales",
+    "date": "2026-12-28",
+    "title": "【12月28日】メトロイドヴァニアの新着セール14作品・最大85%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 12作品、Steam 1作品、Xbox 1作品。最大85%OFF。新規掲載・追加値下げの確認結果です。",
+    "body": [
+      "2026年12月28日に確認した、新規掲載・追加値下げのセール14作品です。掲載日は割引開始日とは限りません。",
+      "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
+      "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
+    ],
+    "games": [
+      "afterimage",
+      "beholgar",
+      "crypt-custodian",
+      "fist-forged-in-shadow-torch",
+      "infernax",
+      "nanatsu-arere-goku",
+      "nine-sols",
+      "prince-of-persia-lost-crown",
+      "teslagrad-2",
+      "twilight-monk",
+      "voidwrought",
+      "witch-and-66-mushrooms",
+      "wonder-boy-dragons-trap",
+      "zau"
+    ],
+    "entries": [
+      {
+        "gameId": "afterimage",
+        "title": "アフターイメージ (Afterimage)",
+        "description": "手描きの広大な世界を探索し、武器や移動能力を獲得しながら物語を進める。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1150,
+            "discount": 70,
+            "regular": 3850,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000064529",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "beholgar",
+        "title": "べホルガー",
+        "description": "剣と魔法を使うレトロ風の探索型アクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 139,
+            "discount": 85,
+            "regular": 930,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1399750/",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "crypt-custodian",
+        "title": "Crypt Custodian（クリプトカストディアン)",
+        "description": "死後の世界で掃除を任された猫が、能力を獲得しながら各地を探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1850,
+            "discount": 35,
+            "regular": 2860,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000085996",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "fist-forged-in-shadow-torch",
+        "title": "フィスト 紅蓮城の闇",
+        "description": "動物たちの都市を舞台に、機械の拳や武器を駆使して戦う。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 594,
+            "discount": 70,
+            "regular": 1980,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000052192",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "infernax",
+        "title": "Infernax",
+        "description": "呪われた土地を巡り、装備や魔法を強化しながら怪物と戦う探索型アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1144,
+            "discount": 60,
+            "regular": 2860,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000049377",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "nanatsu-arere-goku",
+        "title": "七つ荒れ獄：カオスの木",
+        "description": "広大で相互に繋がる世界を探索するローグライクアクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 1750,
+            "discount": 50,
+            "regular": 3500,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/-/9pdbfzgm0bts",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "nine-sols",
+        "title": "九日ナインソール",
+        "description": "東洋風の世界を探索し、敵の攻撃を弾く戦闘と能力の獲得で道を切り開く。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1705,
+            "discount": 50,
+            "regular": 3410,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000073074",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "prince-of-persia-lost-crown",
+        "title": "プリンス オブ ペルシャ 失われた王冠",
+        "description": "時間・空間を操る能力で道を開き、軽快な戦闘と足場アクションを組み合わせて攻略する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 836,
+            "discount": 80,
+            "regular": 4180,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000057920",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "teslagrad-2",
+        "title": "Teslagrad 2",
+        "description": "磁力や電気の能力を使って仕掛けを解く探索アクション。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 620,
+            "discount": 75,
+            "regular": 2500,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000064526",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "twilight-monk",
+        "title": "Twilight Monk",
+        "description": "武術を使いながら幻想世界を巡る探索型アクションRPG。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 1100,
+            "discount": 50,
+            "regular": 2200,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000090302",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "voidwrought",
+        "title": "Voidwrought",
+        "description": "異形の世界を探索し、遺物と能力を集める。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 782,
+            "discount": 66,
+            "regular": 2300,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000085644",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "witch-and-66-mushrooms",
+        "title": "魔女と66のキノコ",
+        "description": "魔女を操作してキノコを集めながら探索する。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 330,
+            "discount": 50,
+            "regular": 660,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000035081",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "wonder-boy-dragons-trap",
+        "title": "Wonder Boy: The Dragon's Trap",
+        "description": "異なる姿への変身能力を使い分け、探索範囲を広げるリメイク作品。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 440,
+            "discount": 80,
+            "regular": 2200,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000000207",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "zau",
+        "title": "ザァオ：ケンゼラの物語",
+        "description": "アフリカの伝承に着想を得た世界で、仮面の力を使い分ける。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 700,
+            "discount": 65,
+            "regular": 2000,
+            "saleEnd": "2027-01-11T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000044344",
+            "checkedAt": "2026-12-28T06:00:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      }
+    ],
+    "checkedAt": "2026-12-28T06:00:00+09:00"
+  },
+  {
     "id": "2026-12-27-sales",
     "date": "2026-12-27",
     "title": "【12月27日】メトロイドヴァニアの新着セール6作品・最大85%OFF",

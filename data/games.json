@@ -189,12 +189,12 @@
       },
       {
         "platform": "Switch",
-        "price": 4180,
-        "discount": 0,
+        "price": 836,
+        "discount": 80,
         "regular": 4180,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000057920",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -747,12 +747,12 @@
       },
       {
         "platform": "Switch",
-        "price": 3850,
-        "discount": 0,
+        "price": 1150,
+        "discount": 70,
         "regular": 3850,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000064529",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -924,12 +924,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2300,
-        "discount": 0,
+        "price": 782,
+        "discount": 66,
         "regular": 2300,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000085644",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -1310,12 +1310,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2200,
-        "discount": 0,
+        "price": 440,
+        "discount": 80,
         "regular": 2200,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000000207",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -2049,12 +2049,12 @@
       },
       {
         "platform": "Switch",
-        "price": 660,
-        "discount": 0,
+        "price": 330,
+        "discount": 50,
         "regular": 660,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000035081",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       }
     ],
@@ -2082,12 +2082,12 @@
       },
       {
         "platform": "Switch",
-        "price": 1980,
-        "discount": 0,
+        "price": 594,
+        "discount": 70,
         "regular": 1980,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000052192",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -2141,12 +2141,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2200,
-        "discount": 0,
+        "price": 1100,
+        "discount": 50,
         "regular": 2200,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000090302",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       }
     ],
@@ -2202,12 +2202,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2000,
-        "discount": 0,
+        "price": 700,
+        "discount": 65,
         "regular": 2000,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000044344",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -3244,12 +3244,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2500,
-        "discount": 0,
+        "price": 620,
+        "discount": 75,
         "regular": 2500,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000064526",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -6111,12 +6111,12 @@
       },
       {
         "platform": "Switch",
-        "price": 3410,
-        "discount": 0,
+        "price": 1705,
+        "discount": 50,
         "regular": 3410,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000073074",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -6352,12 +6352,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2860,
-        "discount": 0,
+        "price": 1144,
+        "discount": 60,
         "regular": 2860,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000049377",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -6454,12 +6454,12 @@
       },
       {
         "platform": "Switch",
-        "price": 2860,
-        "discount": 0,
+        "price": 1850,
+        "discount": 35,
         "regular": 2860,
-        "saleEnd": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000085996",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -7347,12 +7347,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "price": 269,
-        "discount": 70,
+        "price": 899,
+        "discount": 0,
         "regular": 899,
-        "saleEnd": "2026-12-27T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000085260",
-        "checkedAt": "2026-12-22T05:50:00+09:00",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       },
       {
@@ -8542,6 +8542,26 @@
         "url": "https://store.playstation.com/ja-jp/product/JP1134-CUSA44184_00-0349623650047662",
         "checkedAt": "2026-12-27T06:13:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 139,
+        "discount": 85,
+        "regular": 930,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1399750/",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nq63jvxp11k",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 142421,
@@ -8567,6 +8587,36 @@
         "saleEnd": null,
         "url": "https://store.playstation.com/ja-jp/product/UB0675-PPSA31186_00-0096368905648073",
         "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 3499,
+        "discount": 0,
+        "regular": 3499,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000097251",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1400,
+        "discount": 0,
+        "regular": 1400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3088410/",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1750,
+        "discount": 50,
+        "regular": 3500,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9pdbfzgm0bts",
+        "checkedAt": "2026-12-28T06:00:00+09:00",
         "memberOnly": false
       }
     ]
