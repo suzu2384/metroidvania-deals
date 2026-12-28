@@ -12,6 +12,39 @@
         "saleStart": null,
         "saleEnd": null
       }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "price": 1400,
+        "discount": 0,
+        "regular": 1400,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "price": 3499,
+        "discount": 0,
+        "regular": 3499,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "price": 1750,
+        "discount": 50,
+        "regular": 3500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
     ]
   }
 }

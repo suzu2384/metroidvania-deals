@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "rex-rocket",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "price": 1170,
+        "discount": 0,
+        "regular": 1170,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

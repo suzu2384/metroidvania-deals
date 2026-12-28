@@ -1,5 +1,42 @@
 [
   {
+    "id": "2026-12-28-sales",
+    "date": "2026-12-28",
+    "title": "【12月28日】メトロイドヴァニアの新着セール16作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 12作品、Steam 2作品、Xbox 2作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "afterimage",
+      "beholgar",
+      "crypt-custodian",
+      "fist-forged-in-shadow-torch",
+      "infernax",
+      "nanatsu-arere-goku",
+      "nine-sols",
+      "prince-of-persia-lost-crown",
+      "teslagrad-2",
+      "twilight-monk",
+      "voidwrought",
+      "witch-and-66-mushrooms",
+      "wonder-boy-dragons-trap",
+      "zau",
+      "dark-devotion",
+      "our-metal-bowl"
+    ],
+    "checkedAt": "2026-12-28T06:13:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "dark-devotion",
+      "beholgar",
+      "prince-of-persia-lost-crown"
+    ]
+  },
+  {
     "id": "2026-12-27-sales",
     "date": "2026-12-27",
     "title": "【12月27日】メトロイドヴァニアの新着セール6作品・最大85%OFF",

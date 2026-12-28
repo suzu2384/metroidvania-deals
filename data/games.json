@@ -8644,7 +8644,9 @@
         "checkedAt": "2026-12-28T06:13:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 68582,
+    "igdbImageId": "co2t7g"
   },
   {
     "id": "home",
@@ -8691,7 +8693,9 @@
         "checkedAt": "2026-12-28T06:13:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 327912,
+    "igdbImageId": "co99ns"
   },
   {
     "id": "rex-rocket",
@@ -8715,7 +8719,9 @@
         "checkedAt": "2026-12-28T06:13:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 17191,
+    "igdbImageId": "co24cb"
   },
   {
     "id": "our-metal-bowl",
@@ -8738,7 +8744,9 @@
         "checkedAt": "2026-12-28T06:13:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 390653,
+    "igdbImageId": "cobk3j"
   },
   {
     "id": "skautfold-moonless-knight",
@@ -8762,6 +8770,8 @@
         "checkedAt": "2026-12-28T06:13:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 152142,
+    "igdbImageId": "co403r"
   }
 ]

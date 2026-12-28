@@ -1832,5 +1832,87 @@
         "type": "platform"
       }
     }
+  },
+  "2026-12-28-sales": {
+    "afterimage": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "beholgar": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "crypt-custodian": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "fist-forged-in-shadow-torch": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "infernax": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "nanatsu-arere-goku": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "nine-sols": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "prince-of-persia-lost-crown": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "teslagrad-2": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "twilight-monk": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "voidwrought": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "witch-and-66-mushrooms": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "wonder-boy-dragons-trap": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "zau": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "dark-devotion": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "our-metal-bowl": {
+      "Xbox": {
+        "type": "new"
+      }
+    }
   }
 }

@@ -1,6 +1,7 @@
 {
   "prince-of-persia-lost-crown": [
-    "Steam"
+    "Steam",
+    "Switch"
   ],
   "hollow-knight": [
     "PS",
@@ -20,6 +21,7 @@
     "PS"
   ],
   "afterimage": [
+    "Switch",
     "PS"
   ],
   "bo-path-of-the-teal-lotus": [
@@ -27,6 +29,7 @@
     "PS"
   ],
   "voidwrought": [
+    "Switch",
     "PS"
   ],
   "ultros": [
@@ -37,6 +40,7 @@
     "PS"
   ],
   "wonder-boy-dragons-trap": [
+    "Switch",
     "PS"
   ],
   "islets": [
@@ -61,7 +65,17 @@
   "catmaze": [
     "PS"
   ],
+  "witch-and-66-mushrooms": [
+    "Switch"
+  ],
+  "fist-forged-in-shadow-torch": [
+    "Switch"
+  ],
+  "twilight-monk": [
+    "Switch"
+  ],
   "zau": [
+    "Switch",
     "PS"
   ],
   "primal-planet": [
@@ -86,6 +100,7 @@
     "PS"
   ],
   "teslagrad-2": [
+    "Switch",
     "PS"
   ],
   "monster-sanctuary": [
@@ -172,14 +187,19 @@
   "mio-memories-in-orbit": [
     "PS"
   ],
+  "nine-sols": [
+    "Switch"
+  ],
   "rabi-ribi": [
     "Switch",
     "PS"
   ],
   "infernax": [
+    "Switch",
     "PS"
   ],
   "crypt-custodian": [
+    "Switch",
     "PS"
   ],
   "phoenotopia-awakening": [

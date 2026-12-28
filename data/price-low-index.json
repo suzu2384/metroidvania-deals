@@ -41,6 +41,12 @@
       "price": 836,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 836,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
     }
   ],
   "mega-man-zero-zx-legacy-collection": [
@@ -137,6 +143,12 @@
   ],
   "afterimage": [
     {
+      "platform": "Switch",
+      "price": 1150,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
+    {
       "platform": "PS",
       "price": 1155,
       "memberOnly": false,
@@ -166,6 +178,12 @@
     }
   ],
   "voidwrought": [
+    {
+      "platform": "Switch",
+      "price": 782,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
     {
       "platform": "PS",
       "price": 693,
@@ -210,6 +228,12 @@
     }
   ],
   "wonder-boy-dragons-trap": [
+    {
+      "platform": "Switch",
+      "price": 440,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
     {
       "platform": "PS",
       "price": 448,
@@ -293,7 +317,37 @@
       "checkedAt": "2026-12-18T08:38:00+09:00"
     }
   ],
+  "witch-and-66-mushrooms": [
+    {
+      "platform": "Switch",
+      "price": 330,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    }
+  ],
+  "fist-forged-in-shadow-torch": [
+    {
+      "platform": "Switch",
+      "price": 594,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    }
+  ],
+  "twilight-monk": [
+    {
+      "platform": "Switch",
+      "price": 1100,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    }
+  ],
   "zau": [
+    {
+      "platform": "Switch",
+      "price": 700,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
     {
       "platform": "PS",
       "price": 693,
@@ -396,6 +450,12 @@
     }
   ],
   "teslagrad-2": [
+    {
+      "platform": "Switch",
+      "price": 620,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
     {
       "platform": "PS",
       "price": 625,
@@ -881,6 +941,14 @@
       "checkedAt": "2026-12-21T07:40:00+09:00"
     }
   ],
+  "nine-sols": [
+    {
+      "platform": "Switch",
+      "price": 1705,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    }
+  ],
   "rabi-ribi": [
     {
       "platform": "Switch",
@@ -897,6 +965,12 @@
   ],
   "infernax": [
     {
+      "platform": "Switch",
+      "price": 1144,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
+    {
       "platform": "PS",
       "price": 1144,
       "memberOnly": false,
@@ -904,6 +978,12 @@
     }
   ],
   "crypt-custodian": [
+    {
+      "platform": "Switch",
+      "price": 1850,
+      "memberOnly": false,
+      "checkedAt": "2026-12-28T06:00:00+09:00"
+    },
     {
       "platform": "PS",
       "price": 1859,

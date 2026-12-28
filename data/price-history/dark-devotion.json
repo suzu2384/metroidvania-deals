@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "dark-devotion",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "price": 205,
+        "discount": 90,
+        "regular": 2050,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

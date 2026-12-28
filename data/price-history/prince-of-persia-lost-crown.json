@@ -60,6 +60,15 @@
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null
+      },
+      {
+        "checkedAt": "2026-12-28T06:00:00+09:00",
+        "price": 836,
+        "discount": 80,
+        "regular": 4180,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-11T23:59:00+09:00"
       }
     ],
     "Xbox": [
