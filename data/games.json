@@ -8620,5 +8620,148 @@
         "memberOnly": false
       }
     ]
+  },
+  {
+    "id": "dark-devotion",
+    "title": "Dark Devotion",
+    "igdbQuery": "Dark Devotion",
+    "description": "滅びた寺院を探索し、秘密の通路を開いて進むダークファンタジーアクション。",
+    "tags": [
+      "ダークファンタジー",
+      "探索重視",
+      "ソウルライク"
+    ],
+    "color": "#526779",
+    "symbol": "D",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 205,
+        "discount": 90,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/718590/",
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "title": "Home",
+    "igdbQuery": "Home",
+    "description": "素材を持ち帰って強化しながら進む2Dアドベンチャー。",
+    "tags": [
+      "探索要素"
+    ],
+    "color": "#526779",
+    "symbol": "H",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4659360/",
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "null-path",
+    "title": "Null Path",
+    "igdbQuery": "Null Path",
+    "description": "能力を解放して移動範囲と新たなエリアを開いていくプラットフォームアクション。",
+    "tags": [
+      "移動アクション",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "N",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 470,
+        "discount": 0,
+        "regular": 470,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3367480/",
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "rex-rocket",
+    "title": "Rex Rocket",
+    "igdbQuery": "Rex Rocket",
+    "description": "接続されたレベル群を進む2Dプラットフォームアクション。",
+    "tags": [
+      "探索要素",
+      "ドット絵"
+    ],
+    "color": "#526779",
+    "symbol": "R",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1170,
+        "discount": 0,
+        "regular": 1170,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9pbf1czq2156",
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "our-metal-bowl",
+    "title": "Our Metal Bowl",
+    "igdbQuery": "Our Metal Bowl",
+    "description": "相互接続した迷宮で新しい能力を得て攻略するアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "O",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 690,
+        "discount": 40,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9p2wz4846679",
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "skautfold-moonless-knight",
+    "title": "Skautfold: Moonless Knight",
+    "igdbQuery": "Skautfold: Moonless Knight",
+    "description": "セミオープンワールドを探索するダークファンタジーアクション。",
+    "tags": [
+      "ダークファンタジー",
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "S",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9mxlck0b9gvr",
+        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]

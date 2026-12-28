@@ -571,5 +571,76 @@
     ],
     "product_type": "base_game",
     "game_id": "nanatsu-arere-goku"
+  },
+  {
+    "store": "steam",
+    "product_id": "718590",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/718590/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "dark-devotion"
+  },
+  {
+    "store": "steam",
+    "product_id": "4659360",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4659360/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "home"
+  },
+  {
+    "store": "steam",
+    "product_id": "3367480",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3367480/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "null-path"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9pbf1czq2156",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9pbf1czq2156",
+    "platforms": [
+      "xbox_one",
+      "xbox_series",
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "rex-rocket"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9p2wz4846679",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9p2wz4846679",
+    "platforms": [
+      "xbox_one",
+      "xbox_series",
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "our-metal-bowl"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9mxlck0b9gvr",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9mxlck0b9gvr",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "skautfold-moonless-knight"
   }
 ]
