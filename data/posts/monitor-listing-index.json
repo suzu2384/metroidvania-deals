@@ -590,6 +590,20 @@
       }
     },
     {
+      "gameId": "before-i-go",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 1380,
+        "discount": 40,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2715870/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "beholgar",
       "date": "2026-12-28",
       "offer": {
@@ -1404,6 +1418,20 @@
     },
     {
       "gameId": "dark-devotion",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "PS",
+        "price": 220,
+        "discount": 90,
+        "regular": 2200,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP5358-CUSA14657_00-JPPS400000000001",
+        "checkedAt": "2026-12-29T06:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "dark-devotion",
       "date": "2026-12-28",
       "offer": {
         "platform": "Steam",
@@ -1539,6 +1567,20 @@
         "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/JP7094-PPSA31956_00-0326094686791786",
         "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "duat-beyond-light-and-shadow",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 2100,
+        "discount": 25,
+        "regular": 2800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3230070/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
       }
     },
@@ -1907,6 +1949,20 @@
       }
     },
     {
+      "gameId": "fsh",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 900,
+        "discount": 25,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4444200/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "gato-roboto",
       "date": "2026-12-18",
       "offer": {
@@ -2271,6 +2327,34 @@
       }
     },
     {
+      "gameId": "hebereke-2",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2685090/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "hebereke-enjoy-edition",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 894,
+        "discount": 40,
+        "regular": 1490,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2869000/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "hollow-knight",
       "date": "2026-12-21",
       "offer": {
@@ -2365,6 +2449,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/393520/",
         "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "igtap",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 799,
+        "discount": 20,
+        "regular": 999,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4364730/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
       }
     },
@@ -3070,6 +3168,20 @@
       }
     },
     {
+      "gameId": "methusalah-redemption",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 371,
+        "discount": 30,
+        "regular": 530,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5402520/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "minoria",
       "date": "2026-12-21",
       "offer": {
@@ -3584,6 +3696,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/ori-and-the-will-of-the-wisps/9n8cd0xzklp4",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "our-metal-bowl",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 230,
+        "discount": 75,
+        "regular": 920,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4117010/",
+        "checkedAt": "2026-12-29T06:30:00+09:00",
         "memberOnly": false
       }
     },
@@ -4172,6 +4298,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/silver-pines/9npj71qqc6q3",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "skautfold-moonless-knight",
+      "date": "2026-12-29",
+      "offer": {
+        "platform": "Steam",
+        "price": 180,
+        "discount": 85,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1029170/",
+        "checkedAt": "2026-12-29T06:30:00+09:00",
         "memberOnly": false
       }
     },

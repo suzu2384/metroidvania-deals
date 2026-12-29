@@ -8865,7 +8865,9 @@
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 283988,
+    "igdbImageId": "cob8ic"
   },
   {
     "id": "methusalah-redemption",
@@ -8912,7 +8914,9 @@
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 415919,
+    "igdbImageId": "coct38"
   },
   {
     "id": "fsh",
@@ -8935,7 +8939,9 @@
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 424767,
+    "igdbImageId": "codk3b"
   },
   {
     "id": "igtap",
@@ -9030,6 +9036,8 @@
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 103256,
+    "igdbImageId": "co2elr"
   }
 ]

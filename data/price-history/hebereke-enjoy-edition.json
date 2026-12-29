@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "hebereke-enjoy-edition",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "price": 894,
+        "discount": 40,
+        "regular": 1490,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

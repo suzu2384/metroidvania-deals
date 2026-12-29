@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "skautfold-moonless-knight",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-29T06:30:00+09:00",
+        "price": 180,
+        "discount": 85,
+        "regular": 1200,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2026-12-28T06:13:00+09:00",

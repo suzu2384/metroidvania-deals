@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-29-sales",
+    "date": "2026-12-29",
+    "title": "【12月29日】メトロイドヴァニアの新着セール10作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "PS",
+      "Steam"
+    ],
+    "summary": "PS 1作品、Steam 9作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "dark-devotion",
+      "our-metal-bowl",
+      "skautfold-moonless-knight",
+      "before-i-go",
+      "methusalah-redemption",
+      "duat-beyond-light-and-shadow",
+      "fsh",
+      "igtap",
+      "hebereke-2",
+      "hebereke-enjoy-edition"
+    ],
+    "checkedAt": "2026-12-29T07:30:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "dark-devotion",
+      "skautfold-moonless-knight",
+      "our-metal-bowl"
+    ]
+  },
+  {
     "id": "2026-12-28-sales",
     "date": "2026-12-28",
     "title": "【12月28日】メトロイドヴァニアの新着セール16作品・最大90%OFF",

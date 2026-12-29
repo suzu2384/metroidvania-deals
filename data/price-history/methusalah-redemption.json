@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "methusalah-redemption",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "price": 371,
+        "discount": 30,
+        "regular": 530,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

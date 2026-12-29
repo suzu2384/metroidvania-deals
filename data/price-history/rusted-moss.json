@@ -61,6 +61,17 @@
         "saleStart": null,
         "saleEnd": "2027-01-04T23:59:00+09:00"
       }
+    ],
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
     ]
   }
 }

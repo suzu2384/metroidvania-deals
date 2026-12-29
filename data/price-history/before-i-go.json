@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "before-i-go",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "price": 1380,
+        "discount": 40,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

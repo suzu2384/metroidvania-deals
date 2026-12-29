@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "hebereke-2",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

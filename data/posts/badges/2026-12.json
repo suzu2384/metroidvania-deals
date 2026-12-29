@@ -1914,5 +1914,57 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-29-sales": {
+    "dark-devotion": {
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "our-metal-bowl": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "skautfold-moonless-knight": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "before-i-go": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "methusalah-redemption": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "duat-beyond-light-and-shadow": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "fsh": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "igtap": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "hebereke-2": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "hebereke-enjoy-edition": {
+      "Steam": {
+        "type": "new"
+      }
+    }
   }
 }
