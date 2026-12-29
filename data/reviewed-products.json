@@ -642,5 +642,105 @@
     ],
     "product_type": "base_game",
     "game_id": "skautfold-moonless-knight"
+  },
+  {
+    "store": "steam",
+    "product_id": "2715870",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2715870/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "before-i-go"
+  },
+  {
+    "store": "steam",
+    "product_id": "5402520",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5402520/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "methusalah-redemption"
+  },
+  {
+    "store": "steam",
+    "product_id": "3230070",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/3230070/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "duat-beyond-light-and-shadow"
+  },
+  {
+    "store": "steam",
+    "product_id": "4444200",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4444200/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "fsh"
+  },
+  {
+    "store": "steam",
+    "product_id": "4364730",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/4364730/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "igtap"
+  },
+  {
+    "store": "steam",
+    "product_id": "2685090",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2685090/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "hebereke-2"
+  },
+  {
+    "store": "steam",
+    "product_id": "2869000",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/2869000/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "hebereke-enjoy-edition"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9n0m09ftlzpf",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9n0m09ftlzpf",
+    "platforms": [
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "rusted-moss"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nx7rp7xf1c0",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9nx7rp7xf1c0",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "escape-from-tethys"
   }
 ]

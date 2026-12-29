@@ -4205,6 +4205,16 @@
         "url": "https://store.playstation.com/ja-jp/product/UP0969-PPSA17361_00-0011226281304057",
         "checkedAt": "2026-12-22T05:50:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1980,
+        "discount": 0,
+        "regular": 1980,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9n0m09ftlzpf",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbQuery": "Rusted Moss",
@@ -8833,5 +8843,193 @@
     ],
     "igdbId": 152142,
     "igdbImageId": "co403r"
+  },
+  {
+    "id": "before-i-go",
+    "title": "Before I Go",
+    "igdbQuery": "Before I Go",
+    "description": "非線形の世界を探索し、能力を得て進むアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "B",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1380,
+        "discount": 40,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2715870/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "methusalah-redemption",
+    "title": "Methusalah Redemption",
+    "igdbQuery": "Methusalah Redemption",
+    "description": "アップグレードと秘密発見をしながら進む探索型プラットフォーマー。",
+    "tags": [
+      "探索要素"
+    ],
+    "color": "#526779",
+    "symbol": "M",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 371,
+        "discount": 30,
+        "regular": 530,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/5402520/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "duat-beyond-light-and-shadow",
+    "title": "Duat: Beyond Light & Shadow",
+    "igdbQuery": "Duat: Beyond Light & Shadow",
+    "description": "多彩な環境を探索し、力とポータルで移動するアクション。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "D",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 2100,
+        "discount": 25,
+        "regular": 2800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3230070/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "fsh",
+    "title": "Fsh",
+    "igdbQuery": "Fsh",
+    "description": "相互接続したエリアを探索し、隠し場所と秘密を見つけるアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "F",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 900,
+        "discount": 25,
+        "regular": 1200,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4444200/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "igtap",
+    "title": "IGTAP: どこ見ても足",
+    "igdbQuery": "IGTAP: どこ見ても足",
+    "description": "新しい移動能力を解放し、新規コースと旧コースの高速ルートを開くアクション。",
+    "tags": [
+      "移動アクション",
+      "探索要素"
+    ],
+    "color": "#526779",
+    "symbol": "I",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 799,
+        "discount": 20,
+        "regular": 999,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/4364730/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "hebereke-2",
+    "title": "へべれけ2",
+    "igdbQuery": "へべれけ2",
+    "description": "新たな力と仲間を得て、行ける場所を広げながら探索するアクション。",
+    "tags": [
+      "探索重視",
+      "明るい世界"
+    ],
+    "color": "#526779",
+    "symbol": "へ",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2685090/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "hebereke-enjoy-edition",
+    "title": "へべれけ えんじょいえでそん",
+    "igdbQuery": "へべれけ えんじょいえでそん",
+    "description": "仲間の新スキルで通れなかった道を開きながら探索するアクション。",
+    "tags": [
+      "探索重視",
+      "明るい世界"
+    ],
+    "color": "#526779",
+    "symbol": "へ",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 894,
+        "discount": 40,
+        "regular": 1490,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2869000/",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "escape-from-tethys",
+    "title": "Escape From Tethys",
+    "igdbQuery": "Escape From Tethys",
+    "description": "アップグレードで新しいエリアへ到達しながら進むアドベンチャー。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "E",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 1150,
+        "discount": 0,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nx7rp7xf1c0",
+        "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]
