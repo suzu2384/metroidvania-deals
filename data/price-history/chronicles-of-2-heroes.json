@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "chronicles-of-2-heroes",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-30T06:36:00+09:00",
+        "price": 1450,
+        "discount": 50,
+        "regular": 2900,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

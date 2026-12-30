@@ -83,12 +83,6 @@
       "price": 715,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
-    },
-    {
-      "platform": "Xbox",
-      "price": 875,
-      "memberOnly": false,
-      "checkedAt": "2026-12-23T05:57:00+09:00"
     }
   ],
   "hollow-knight-silksong": [
@@ -103,12 +97,6 @@
       "price": 1732,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
-    },
-    {
-      "platform": "Xbox",
-      "price": 1725,
-      "memberOnly": false,
-      "checkedAt": "2026-12-23T05:57:00+09:00"
     }
   ],
   "ori-and-the-will-of-the-wisps": [
@@ -315,6 +303,12 @@
       "price": 1584,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 1980,
+      "memberOnly": false,
+      "checkedAt": "2026-12-30T06:30:00+09:00"
     }
   ],
   "witch-and-66-mushrooms": [
@@ -631,6 +625,12 @@
       "price": 852,
       "memberOnly": false,
       "checkedAt": "2026-12-21T07:40:00+09:00"
+    },
+    {
+      "platform": "Xbox",
+      "price": 850,
+      "memberOnly": false,
+      "checkedAt": "2026-12-30T06:30:00+09:00"
     }
   ],
   "vigil-the-longest-night": [

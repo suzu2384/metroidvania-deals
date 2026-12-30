@@ -62,6 +62,15 @@
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": null
+      },
+      {
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "price": 2300,
+        "discount": 0,
+        "regular": 2300,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
       }
     ]
   }

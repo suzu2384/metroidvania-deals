@@ -9143,7 +9143,9 @@
         "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 216278,
+    "igdbImageId": "co6vch"
   },
   {
     "id": "chronicles-of-2-heroes",
@@ -9166,7 +9168,9 @@
         "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 191850,
+    "igdbImageId": "co4i6y"
   },
   {
     "id": "bluso-hero-and-the-copper-heart",
@@ -9213,7 +9217,9 @@
         "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 123302,
+    "igdbImageId": "co23gt"
   },
   {
     "id": "little-droid",
@@ -9236,7 +9242,9 @@
         "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 258304,
+    "igdbImageId": "coaq0y"
   },
   {
     "id": "micetopia",
@@ -9260,6 +9268,8 @@
         "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 141343,
+    "igdbImageId": "co2la1"
   }
 ]

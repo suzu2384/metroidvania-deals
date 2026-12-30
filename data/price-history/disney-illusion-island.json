@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "disney-illusion-island",
+  "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2026-12-30T06:36:00+09:00",
+        "price": 2706,
+        "discount": 40,
+        "regular": 4510,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2027-01-08T23:59:00+09:00"
+      }
+    ]
+  }
+}

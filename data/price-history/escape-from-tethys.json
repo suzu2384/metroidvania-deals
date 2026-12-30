@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "escape-from-tethys",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "price": 520,
+        "discount": 0,
+        "regular": 520,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2026-12-29T07:30:00+09:00",

@@ -604,6 +604,20 @@
       }
     },
     {
+      "gameId": "before-i-go",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Switch",
+        "price": 1380,
+        "discount": 40,
+        "regular": 2300,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000122208",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "beholgar",
       "date": "2026-12-28",
       "offer": {
@@ -1193,6 +1207,20 @@
       }
     },
     {
+      "gameId": "chronicles-of-2-heroes",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1450,
+        "discount": 50,
+        "regular": 2900,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nb8nf2qmmsv",
+        "checkedAt": "2026-12-30T06:36:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "chronicles-of-the-wolf",
       "date": "2026-12-22",
       "offer": {
@@ -1553,6 +1581,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1444080/",
         "checkedAt": "2026-12-20T07:05:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "disney-illusion-island",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "PS",
+        "price": 2706,
+        "discount": 40,
+        "regular": 4510,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP1082-PPSA17219_00-0870447033747384",
+        "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
     },
@@ -2328,6 +2370,20 @@
     },
     {
       "gameId": "hebereke-2",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "PS",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0202-PPSA20883_00-0582747649236338",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "hebereke-2",
       "date": "2026-12-29",
       "offer": {
         "platform": "Steam",
@@ -2337,6 +2393,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2685090/",
         "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "hebereke-2",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Switch",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000074077",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     },
@@ -2915,6 +2985,20 @@
       }
     },
     {
+      "gameId": "little-droid",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Xbox",
+        "price": 445,
+        "discount": 50,
+        "regular": 890,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9njc8v9nmfqx",
+        "checkedAt": "2026-12-30T06:36:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "lone-fungus",
       "date": "2026-12-18",
       "offer": {
@@ -3178,6 +3262,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/5402520/",
         "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "micetopia",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Xbox",
+        "price": 162,
+        "discount": 75,
+        "regular": 650,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9n47p2hhqsnf",
+        "checkedAt": "2026-12-30T06:36:00+09:00",
         "memberOnly": false
       }
     },
@@ -4214,6 +4312,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/1859430/?cc=jp",
         "checkedAt": "2026-12-11T06:55:15+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "shadow-labyrinth",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Switch",
+        "price": 1980,
+        "discount": 50,
+        "regular": 3960,
+        "saleEnd": "2027-01-24T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000077013",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     },
@@ -5279,6 +5391,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2534370/?cc=jp",
         "checkedAt": "2026-12-18T08:38:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "yars-rising",
+      "date": "2026-12-30",
+      "offer": {
+        "platform": "Xbox",
+        "price": 850,
+        "discount": 75,
+        "regular": 3400,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/yars-rising/9nm99mvp8qt9",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     },

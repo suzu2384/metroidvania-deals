@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "little-droid",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2026-12-30T06:36:00+09:00",
+        "price": 445,
+        "discount": 50,
+        "regular": 890,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

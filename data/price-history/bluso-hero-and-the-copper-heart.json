@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "bluso-hero-and-the-copper-heart",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-30T06:36:00+09:00",
+        "price": 905,
+        "discount": 0,
+        "regular": 905,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

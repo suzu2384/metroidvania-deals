@@ -1966,5 +1966,50 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-30-sales": {
+    "before-i-go": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "hebereke-2": {
+      "Switch": {
+        "type": "platform"
+      },
+      "PS": {
+        "type": "platform"
+      }
+    },
+    "shadow-labyrinth": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "yars-rising": {
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "disney-illusion-island": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "chronicles-of-2-heroes": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "little-droid": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "micetopia": {
+      "Xbox": {
+        "type": "new"
+      }
+    }
   }
 }

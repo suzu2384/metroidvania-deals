@@ -4,12 +4,10 @@
     "Switch"
   ],
   "hollow-knight": [
-    "PS",
-    "Xbox"
+    "PS"
   ],
   "hollow-knight-silksong": [
-    "PS",
-    "Xbox"
+    "PS"
   ],
   "ori-and-the-will-of-the-wisps": [
     "Switch"
@@ -64,6 +62,9 @@
   ],
   "catmaze": [
     "PS"
+  ],
+  "shadow-labyrinth": [
+    "Switch"
   ],
   "witch-and-66-mushrooms": [
     "Switch"
@@ -132,7 +133,8 @@
     "PS"
   ],
   "yars-rising": [
-    "PS"
+    "PS",
+    "Xbox"
   ],
   "vigil-the-longest-night": [
     "Steam"
