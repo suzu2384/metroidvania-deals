@@ -374,12 +374,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 875,
-        "discount": 50,
+        "price": 1750,
+        "discount": 0,
         "regular": 1750,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/hollow-knight/9mw9469v91lm",
-        "checkedAt": "2026-12-23T05:57:00+09:00",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     ],
@@ -430,12 +430,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 1725,
-        "discount": 25,
+        "price": 2300,
+        "discount": 0,
         "regular": 2300,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/hollow-knight-silksong/9n116v0599hb",
-        "checkedAt": "2026-12-23T05:57:00+09:00",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     ],
@@ -1951,12 +1951,12 @@
       },
       {
         "platform": "Switch",
-        "price": 3960,
-        "discount": 0,
+        "price": 1980,
+        "discount": 50,
         "regular": 3960,
-        "saleEnd": null,
+        "saleEnd": "2027-01-24T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000077013",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       },
       {
@@ -4266,12 +4266,12 @@
       },
       {
         "platform": "Xbox",
-        "price": 3400,
-        "discount": 0,
+        "price": 850,
+        "discount": 75,
         "regular": 3400,
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/yars-rising/9nm99mvp8qt9",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     ],
@@ -7567,12 +7567,12 @@
     "offers": [
       {
         "platform": "Steam",
-        "price": 840,
-        "discount": 40,
+        "price": 1400,
+        "discount": 0,
         "regular": 1400,
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/5668130/",
-        "checkedAt": "2026-12-23T06:03:00+09:00",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     ]
@@ -8646,12 +8646,12 @@
     "offers": [
       {
         "platform": "Steam",
-        "price": 205,
-        "discount": 90,
+        "price": 2050,
+        "discount": 0,
         "regular": 2050,
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/718590/",
-        "checkedAt": "2026-12-28T06:13:00+09:00",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       },
       {
@@ -8864,6 +8864,36 @@
         "url": "https://store.steampowered.com/app/2715870/",
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1380,
+        "discount": 40,
+        "regular": 2300,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000122208",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2310,
+        "discount": 0,
+        "regular": 2310,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/UB1336-PPSA32401_00-0560111178025314",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2350,
+        "discount": 0,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9p9t961h59d1",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 283988,
@@ -8988,6 +9018,36 @@
         "url": "https://store.steampowered.com/app/2685090/",
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "saleEnd": "2027-01-11T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000074077",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 1650,
+        "discount": 50,
+        "regular": 3300,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP0202-PPSA20883_00-0582747649236338",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2900,
+        "discount": 0,
+        "regular": 2900,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nj5297z9nxs",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
       }
     ]
   },
@@ -9012,6 +9072,16 @@
         "url": "https://store.steampowered.com/app/2869000/",
         "checkedAt": "2026-12-29T07:30:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1490,
+        "discount": 0,
+        "regular": 1490,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000076727",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
+        "memberOnly": false
       }
     ]
   },
@@ -9034,6 +9104,16 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/-/9nx7rp7xf1c0",
         "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 520,
+        "discount": 0,
+        "regular": 520,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/822540/",
+        "checkedAt": "2026-12-30T06:30:00+09:00",
         "memberOnly": false
       }
     ],
