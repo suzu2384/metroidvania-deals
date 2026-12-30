@@ -742,5 +742,76 @@
     ],
     "product_type": "base_game",
     "game_id": "escape-from-tethys"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP1082-PPSA17219_00-0870447033747384",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP1082-PPSA17219_00-0870447033747384",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "disney-illusion-island"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nb8nf2qmmsv",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9nb8nf2qmmsv",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "chronicles-of-2-heroes"
+  },
+  {
+    "store": "steam",
+    "product_id": "5044180",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/5044180/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "bluso-hero-and-the-copper-heart"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nhqx9dgcjln",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9nhqx9dgcjln",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "cryogear"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9njc8v9nmfqx",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9njc8v9nmfqx",
+    "platforms": [
+      "xbox_one",
+      "xbox_series",
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "little-droid"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9n47p2hhqsnf",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9n47p2hhqsnf",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "micetopia"
   }
 ]
