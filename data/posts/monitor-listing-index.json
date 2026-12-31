@@ -44,6 +44,20 @@
       }
     },
     {
+      "gameId": "a-short-hike",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Switch",
+        "price": 467,
+        "discount": 45,
+        "regular": 850,
+        "saleEnd": "2026-12-31T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000034383",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "a-simple-expurriment",
       "date": "2026-12-23",
       "offer": {
@@ -404,6 +418,20 @@
         "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store-jp.nintendo.com/item/software/D70010000092474",
         "checkedAt": "2026-12-21T07:40:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "arzette-the-jewel-of-faramore",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 575,
+        "discount": 75,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1924780/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
     },
@@ -843,6 +871,20 @@
       }
     },
     {
+      "gameId": "blasphemous-2",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Switch",
+        "price": 874,
+        "discount": 75,
+        "regular": 3499,
+        "saleEnd": "2027-01-26T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000070223",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "blast-brigade",
       "date": "2026-12-10",
       "offer": {
@@ -1208,6 +1250,20 @@
     },
     {
       "gameId": "chronicles-of-2-heroes",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 575,
+        "discount": 75,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1747560/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "chronicles-of-2-heroes",
       "date": "2026-12-30",
       "offer": {
         "platform": "Xbox",
@@ -1343,6 +1399,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/3744870/",
         "checkedAt": "2026-12-23T06:03:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "cryogear",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 570,
+        "discount": 69,
+        "regular": 1840,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/600520/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
     },
@@ -1599,6 +1669,34 @@
       }
     },
     {
+      "gameId": "disney-illusion-island",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 2040,
+        "discount": 40,
+        "regular": 3400,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2054660/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "disney-illusion-island",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Xbox",
+        "price": 2450,
+        "discount": 30,
+        "regular": 3500,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9pk36s3n5t1d",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "draconic-resurgence",
       "date": "2026-12-21",
       "offer": {
@@ -1679,6 +1777,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2794600/",
         "checkedAt": "2026-12-27T06:13:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "emuurom",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 1125,
+        "discount": 25,
+        "regular": 1500,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1634360/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
     },
@@ -2425,6 +2537,20 @@
       }
     },
     {
+      "gameId": "hebereke-enjoy-edition",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Switch",
+        "price": 894,
+        "discount": 40,
+        "regular": 1490,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000076727",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "hollow-knight",
       "date": "2026-12-21",
       "offer": {
@@ -2986,6 +3112,20 @@
     },
     {
       "gameId": "little-droid",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 232,
+        "discount": 60,
+        "regular": 580,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/2500570/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "little-droid",
       "date": "2026-12-30",
       "offer": {
         "platform": "Xbox",
@@ -3262,6 +3402,34 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/5402520/",
         "checkedAt": "2026-12-29T07:30:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "micetopia",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "PS",
+        "price": 100,
+        "discount": 80,
+        "regular": 502,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/JP1190-CUSA23562_00-RATAGAMMICETOPIA",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "micetopia",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Steam",
+        "price": 174,
+        "discount": 70,
+        "regular": 580,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1324150/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
     },
@@ -4648,6 +4816,20 @@
         "saleEnd": null,
         "url": "https://store.steampowered.com/app/2230650/",
         "checkedAt": "2026-12-18T14:14:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "tevi",
+      "date": "2026-12-31",
+      "offer": {
+        "platform": "Switch",
+        "price": 1979,
+        "discount": 55,
+        "regular": 4399,
+        "saleEnd": "2027-01-10T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000072222",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
     },

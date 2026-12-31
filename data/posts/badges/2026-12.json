@@ -2011,5 +2011,68 @@
         "type": "new"
       }
     }
+  },
+  "2026-12-31-sales": {
+    "blasphemous-2": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "chronicles-of-2-heroes": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "cryogear": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "disney-illusion-island": {
+      "Steam": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    },
+    "hebereke-enjoy-edition": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "little-droid": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "micetopia": {
+      "PS": {
+        "type": "platform"
+      },
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "tevi": {
+      "Switch": {
+        "type": "platform"
+      }
+    },
+    "arzette-the-jewel-of-faramore": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "emuurom": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "a-short-hike": {
+      "Switch": {
+        "type": "new"
+      }
+    }
   }
 }

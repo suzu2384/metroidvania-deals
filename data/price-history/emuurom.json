@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "emuurom",
+  "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "price": 1125,
+        "discount": 25,
+        "regular": 1500,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

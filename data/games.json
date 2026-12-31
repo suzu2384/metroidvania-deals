@@ -9384,7 +9384,9 @@
         "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 256403,
+    "igdbImageId": "co6ryw"
   },
   {
     "id": "emuurom",
@@ -9407,7 +9409,9 @@
         "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 135002,
+    "igdbImageId": "coc617"
   },
   {
     "id": "a-short-hike",
@@ -9431,7 +9435,9 @@
         "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 116753,
+    "igdbImageId": "co6e83"
   },
   {
     "id": "the-bounty-huntress",
@@ -9454,6 +9460,8 @@
         "checkedAt": "2026-12-31T06:50:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 153025,
+    "igdbImageId": "co4331"
   }
 ]

@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "gameId": "cryogear",
   "platforms": {
+    "Steam": [
+      {
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "price": 570,
+        "discount": 69,
+        "regular": 1840,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2026-12-30T06:36:00+09:00",

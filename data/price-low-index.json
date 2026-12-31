@@ -27,12 +27,6 @@
       "price": 257,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:35:00+09:00"
-    },
-    {
-      "platform": "Switch",
-      "price": 275,
-      "memberOnly": false,
-      "checkedAt": "2026-12-19T05:55:00+09:00"
     }
   ],
   "prince-of-persia-lost-crown": [
@@ -185,6 +179,12 @@
       "price": 874,
       "memberOnly": false,
       "checkedAt": "2026-12-18T08:37:00+09:00"
+    },
+    {
+      "platform": "Switch",
+      "price": 874,
+      "memberOnly": false,
+      "checkedAt": "2026-12-31T06:50:00+09:00"
     }
   ],
   "ultros": [
@@ -949,6 +949,14 @@
       "checkedAt": "2026-12-28T06:00:00+09:00"
     }
   ],
+  "tevi": [
+    {
+      "platform": "Switch",
+      "price": 1979,
+      "memberOnly": false,
+      "checkedAt": "2026-12-31T06:50:00+09:00"
+    }
+  ],
   "rabi-ribi": [
     {
       "platform": "Switch",
@@ -1013,6 +1021,14 @@
       "price": 2079,
       "memberOnly": false,
       "checkedAt": "2026-12-27T06:03:00+09:00"
+    }
+  ],
+  "hebereke-enjoy-edition": [
+    {
+      "platform": "Switch",
+      "price": 894,
+      "memberOnly": false,
+      "checkedAt": "2026-12-31T06:50:00+09:00"
     }
   ]
 }

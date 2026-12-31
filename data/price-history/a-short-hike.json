@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "a-short-hike",
+  "platforms": {
+    "Switch": [
+      {
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "price": 467,
+        "discount": 45,
+        "regular": 850,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": "2026-12-31T23:59:00+09:00"
+      }
+    ]
+  }
+}

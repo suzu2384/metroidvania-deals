@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-12-31-sales",
+    "date": "2026-12-31",
+    "title": "【12月31日】メトロイドヴァニアの新着セール11作品・最大80%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "PS",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 4作品、PS 1作品、Steam 7作品、Xbox 1作品。最大80%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "blasphemous-2",
+      "chronicles-of-2-heroes",
+      "cryogear",
+      "disney-illusion-island",
+      "hebereke-enjoy-edition",
+      "little-droid",
+      "micetopia",
+      "tevi",
+      "arzette-the-jewel-of-faramore",
+      "emuurom",
+      "a-short-hike"
+    ],
+    "checkedAt": "2026-12-31T06:50:00+09:00",
+    "month": "2026-12",
+    "coverGameIds": [
+      "micetopia",
+      "arzette-the-jewel-of-faramore",
+      "blasphemous-2"
+    ]
+  },
+  {
     "id": "2026-12-30-sales",
     "date": "2026-12-30",
     "title": "【12月30日】メトロイドヴァニアの新着セール8作品・最大75%OFF",
