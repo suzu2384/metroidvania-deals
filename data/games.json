@@ -9361,5 +9361,99 @@
     ],
     "igdbId": 141343,
     "igdbImageId": "co2la1"
+  },
+  {
+    "id": "arzette-the-jewel-of-faramore",
+    "title": "Arzette: The Jewel of Faramore",
+    "igdbQuery": "Arzette: The Jewel of Faramore",
+    "description": "王国を探索し、アイテムと能力を獲得して秘密を探すアクション。",
+    "tags": [
+      "探索重視",
+      "ファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 575,
+        "discount": 75,
+        "regular": 2300,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1924780/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "emuurom",
+    "title": "EMUUROM",
+    "igdbQuery": "EMUUROM",
+    "description": "密度の高い世界を探検し、得た知識で道を切り開くアクション。",
+    "tags": [
+      "探索重視"
+    ],
+    "color": "#526779",
+    "symbol": "E",
+    "offers": [
+      {
+        "platform": "Steam",
+        "price": 1125,
+        "discount": 25,
+        "regular": 1500,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1634360/",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "a-short-hike",
+    "title": "A Short Hike",
+    "igdbQuery": "A Short Hike",
+    "description": "山を自由に探索し、黄金の羽を集めて飛行範囲を広げるアドベンチャー。",
+    "tags": [
+      "探索重視",
+      "明るい世界"
+    ],
+    "color": "#526779",
+    "symbol": "A",
+    "offers": [
+      {
+        "platform": "Switch",
+        "price": 467,
+        "discount": 45,
+        "regular": 850,
+        "saleEnd": "2026-12-31T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000034383",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "the-bounty-huntress",
+    "title": "The Bounty Huntress",
+    "igdbQuery": "The Bounty Huntress",
+    "description": "メトロイドヴァニア様式で探索するアクション。",
+    "tags": [
+      "探索要素"
+    ],
+    "color": "#526779",
+    "symbol": "T",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 500,
+        "discount": 0,
+        "regular": 500,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9mtrdl96rqhs",
+        "checkedAt": "2026-12-31T06:50:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]

@@ -813,5 +813,50 @@
     ],
     "product_type": "base_game",
     "game_id": "micetopia"
+  },
+  {
+    "store": "steam",
+    "product_id": "1924780",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/1924780/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "arzette-the-jewel-of-faramore"
+  },
+  {
+    "store": "steam",
+    "product_id": "1634360",
+    "product_id_type": "app",
+    "store_url": "https://store.steampowered.com/app/1634360/",
+    "platforms": [
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "emuurom"
+  },
+  {
+    "store": "nintendo",
+    "product_id": "D70010000034383",
+    "product_id_type": "product",
+    "store_url": "https://store-jp.nintendo.com/item/software/D70010000034383",
+    "platforms": [
+      "switch"
+    ],
+    "product_type": "base_game",
+    "game_id": "a-short-hike"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9mtrdl96rqhs",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9mtrdl96rqhs",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "the-bounty-huntress"
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "2026-12-31-sales",
     "date": "2026-12-31",
-    "title": "【12月31日】メトロイドヴァニアの新着セール8作品・最大80%OFF",
+    "title": "【12月31日】メトロイドヴァニアの新着セール11作品・最大80%OFF",
     "tags": [
       "セール情報",
       "Switch",
@@ -10,9 +10,9 @@
       "Steam",
       "Xbox"
     ],
-    "summary": "Switch 3作品、PS 1作品、Steam 5作品、Xbox 1作品。最大80%OFF。新規掲載・追加値下げの確認結果です。",
+    "summary": "Switch 4作品、PS 1作品、Steam 7作品、Xbox 1作品。最大80%OFF。新規掲載・追加値下げの確認結果です。",
     "body": [
-      "2026年12月31日に確認した、新規掲載・追加値下げのセール8作品です。掲載日は割引開始日とは限りません。",
+      "2026年12月31日に確認した、新規掲載・追加値下げのセール11作品です。掲載日は割引開始日とは限りません。",
       "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
       "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
     ],
@@ -24,7 +24,10 @@
       "hebereke-enjoy-edition",
       "little-droid",
       "micetopia",
-      "tevi"
+      "tevi",
+      "arzette-the-jewel-of-faramore",
+      "emuurom",
+      "a-short-hike"
     ],
     "entries": [
       {
@@ -178,6 +181,57 @@
             "regular": 4399,
             "saleEnd": "2027-01-10T23:59:00+09:00",
             "url": "https://store-jp.nintendo.com/item/software/D70010000072222",
+            "checkedAt": "2026-12-31T06:50:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "arzette-the-jewel-of-faramore",
+        "title": "Arzette: The Jewel of Faramore",
+        "description": "王国を探索し、アイテムと能力を獲得して秘密を探すアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 575,
+            "discount": 75,
+            "regular": 2300,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1924780/",
+            "checkedAt": "2026-12-31T06:50:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "emuurom",
+        "title": "EMUUROM",
+        "description": "密度の高い世界を探検し、得た知識で道を切り開くアクション。",
+        "offers": [
+          {
+            "platform": "Steam",
+            "price": 1125,
+            "discount": 25,
+            "regular": 1500,
+            "saleEnd": null,
+            "url": "https://store.steampowered.com/app/1634360/",
+            "checkedAt": "2026-12-31T06:50:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "a-short-hike",
+        "title": "A Short Hike",
+        "description": "山を自由に探索し、黄金の羽を集めて飛行範囲を広げるアドベンチャー。",
+        "offers": [
+          {
+            "platform": "Switch",
+            "price": 467,
+            "discount": 45,
+            "regular": 850,
+            "saleEnd": "2026-12-31T23:59:00+09:00",
+            "url": "https://store-jp.nintendo.com/item/software/D70010000034383",
             "checkedAt": "2026-12-31T06:50:00+09:00",
             "memberOnly": false
           }
