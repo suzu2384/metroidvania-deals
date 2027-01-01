@@ -1,0 +1,24 @@
+{
+  "2027-01-01-sales": {
+    "a-short-hike": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "well-dweller": {
+      "PS": {
+        "type": "new"
+      }
+    },
+    "mindseize": {
+      "Xbox": {
+        "type": "new"
+      }
+    },
+    "shantae-riskys-revenge": {
+      "Xbox": {
+        "type": "new"
+      }
+    }
+  }
+}

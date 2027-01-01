@@ -1,12 +1,6 @@
 {
   "outbuddies-dx": [
     {
-      "platform": "Switch",
-      "price": 440,
-      "memberOnly": false,
-      "checkedAt": "2026-12-19T05:55:00+09:00"
-    },
-    {
       "platform": "Steam",
       "price": 200,
       "memberOnly": false,

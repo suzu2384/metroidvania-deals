@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "shantae-riskys-revenge",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "price": 575,
+        "discount": 50,
+        "regular": 1150,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

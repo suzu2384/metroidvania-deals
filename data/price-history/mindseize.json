@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "gameId": "mindseize",
+  "platforms": {
+    "Xbox": [
+      {
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "price": 700,
+        "discount": 65,
+        "regular": 2000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ]
+  }
+}

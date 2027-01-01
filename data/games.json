@@ -9526,7 +9526,9 @@
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 132058,
+    "igdbImageId": "co4p51"
   },
   {
     "id": "well-dweller",
@@ -9550,7 +9552,9 @@
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 360075,
+    "igdbImageId": "coa8qh"
   },
   {
     "id": "mindseize",
@@ -9574,7 +9578,9 @@
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 104683,
+    "igdbImageId": "co1zcd"
   },
   {
     "id": "moo-lander",
@@ -9598,7 +9604,9 @@
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 118528,
+    "igdbImageId": "co2wty"
   },
   {
     "id": "shantae-riskys-revenge",
@@ -9622,6 +9630,8 @@
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
       }
-    ]
+    ],
+    "igdbId": 11782,
+    "igdbImageId": "co2ra9"
   }
 ]

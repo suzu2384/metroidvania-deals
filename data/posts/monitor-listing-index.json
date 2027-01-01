@@ -45,6 +45,20 @@
     },
     {
       "gameId": "a-short-hike",
+      "date": "2027-01-01",
+      "offer": {
+        "platform": "Steam",
+        "price": 451,
+        "discount": 45,
+        "regular": 820,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1055540/",
+        "checkedAt": "2027-01-01T06:13:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "a-short-hike",
       "date": "2026-12-31",
       "offer": {
         "platform": "Switch",
@@ -3448,6 +3462,20 @@
       }
     },
     {
+      "gameId": "mindseize",
+      "date": "2027-01-01",
+      "offer": {
+        "platform": "Xbox",
+        "price": 700,
+        "discount": 65,
+        "regular": 2000,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9p40gp55mkq6",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "minoria",
       "date": "2026-12-21",
       "offer": {
@@ -4512,6 +4540,20 @@
       }
     },
     {
+      "gameId": "shantae-riskys-revenge",
+      "date": "2027-01-01",
+      "offer": {
+        "platform": "Xbox",
+        "price": 575,
+        "discount": 50,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nhkjh1vm10p",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "sheepo",
       "date": "2026-12-22",
       "offer": {
@@ -5433,6 +5475,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/voidwrought/9p7cfjs2dd3v",
         "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "well-dweller",
+      "date": "2027-01-01",
+      "offer": {
+        "platform": "PS",
+        "price": 2431,
+        "discount": 15,
+        "regular": 2860,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP5155-PPSA38720_00-WELLDWELLER00000",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
       }
     },
