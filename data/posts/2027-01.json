@@ -1,5 +1,22 @@
 [
   {
+    "id": "2027-01-01-comic-003",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T20:04:07+09:00",
+    "articleType": "comic",
+    "title": "【4コマ漫画 第3話】初夢",
+    "tags": [
+      "4コマ漫画",
+      "MEVA MANGA"
+    ],
+    "summary": "お揃いの振袖を着たヴァールとメディ。ヴァールが見た初夢は、いったいどんな夢だったのでしょう？",
+    "body": [],
+    "games": [],
+    "coverImage": "assets/comics/meva-comic-003-cover.webp",
+    "comicImage": "assets/comics/meva-comic-003.webp",
+    "comicAlt": "お正月の振袖姿のヴァールとメディの4コマ漫画「初夢」"
+  },
+  {
     "id": "2027-01-01-sales",
     "date": "2027-01-01",
     "title": "【1月1日】メトロイドヴァニアの新着セール4作品・最大65%OFF",
