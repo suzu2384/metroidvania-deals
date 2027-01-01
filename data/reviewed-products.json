@@ -858,5 +858,64 @@
     ],
     "product_type": "base_game",
     "game_id": "the-bounty-huntress"
+  },
+  {
+    "store": "playstation",
+    "product_id": "EP4488-PPSA15506_00-0843633431123623",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/EP4488-PPSA15506_00-0843633431123623",
+    "platforms": [
+      "ps4",
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "rogue-legacy-2"
+  },
+  {
+    "store": "playstation",
+    "product_id": "UP5155-PPSA38720_00-WELLDWELLER00000",
+    "product_id_type": "product",
+    "store_url": "https://store.playstation.com/ja-jp/product/UP5155-PPSA38720_00-WELLDWELLER00000",
+    "platforms": [
+      "ps5"
+    ],
+    "product_type": "base_game",
+    "game_id": "well-dweller"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9p40gp55mkq6",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9p40gp55mkq6",
+    "platforms": [
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "mindseize"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nsj9jps2p3x",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9nsj9jps2p3x",
+    "platforms": [
+      "xbox_one",
+      "xbox_series"
+    ],
+    "product_type": "base_game",
+    "game_id": "moo-lander"
+  },
+  {
+    "store": "xbox",
+    "product_id": "9nhkjh1vm10p",
+    "product_id_type": "product",
+    "store_url": "https://www.xbox.com/ja-JP/games/store/-/9nhkjh1vm10p",
+    "platforms": [
+      "xbox_one",
+      "xbox_series",
+      "pc"
+    ],
+    "product_type": "base_game",
+    "game_id": "shantae-riskys-revenge"
   }
 ]

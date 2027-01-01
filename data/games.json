@@ -9503,5 +9503,125 @@
     ],
     "igdbId": 153025,
     "igdbImageId": "co4331"
+  },
+  {
+    "id": "rogue-legacy-2",
+    "title": "ローグ・レガシー2",
+    "igdbQuery": "Rogue Legacy 2",
+    "description": "家宝で新アビリティを永続的に得て探索するアクション。",
+    "tags": [
+      "探索重視",
+      "ローグライト"
+    ],
+    "color": "#526779",
+    "symbol": "ロ",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 2750,
+        "discount": 0,
+        "regular": 2750,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EP4488-PPSA15506_00-0843633431123623",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "well-dweller",
+    "title": "井戸の鳥 (Well Dweller)",
+    "igdbQuery": "Well Dweller",
+    "description": "井戸の底を探索し、能力を強化する装飾品を集めるアクション。",
+    "tags": [
+      "探索重視",
+      "ダークファンタジー"
+    ],
+    "color": "#526779",
+    "symbol": "井",
+    "offers": [
+      {
+        "platform": "PS",
+        "price": 2431,
+        "discount": 15,
+        "regular": 2860,
+        "saleEnd": "2027-01-08T23:59:00+09:00",
+        "url": "https://store.playstation.com/ja-jp/product/UP5155-PPSA38720_00-WELLDWELLER00000",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "mindseize",
+    "title": "MindSeize",
+    "igdbQuery": "MindSeize",
+    "description": "探索と能力解放、武器強化で進むアクション。",
+    "tags": [
+      "探索重視",
+      "SF"
+    ],
+    "color": "#526779",
+    "symbol": "M",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 700,
+        "discount": 65,
+        "regular": 2000,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9p40gp55mkq6",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "moo-lander",
+    "title": "Moo Lander",
+    "igdbQuery": "Moo Lander",
+    "description": "惑星を探索し、ガジェットを取得して進むアクション。",
+    "tags": [
+      "探索要素",
+      "SF"
+    ],
+    "color": "#526779",
+    "symbol": "M",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 2050,
+        "discount": 0,
+        "regular": 2050,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nsj9jps2p3x",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    ]
+  },
+  {
+    "id": "shantae-riskys-revenge",
+    "title": "Shantae: Risky's Revenge",
+    "igdbQuery": "Shantae: Risky's Revenge",
+    "description": "変身能力を使い、探索とパズルを進めるプラットフォームアクション。",
+    "tags": [
+      "探索要素",
+      "変身・能力切替"
+    ],
+    "color": "#526779",
+    "symbol": "S",
+    "offers": [
+      {
+        "platform": "Xbox",
+        "price": 575,
+        "discount": 50,
+        "regular": 1150,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9nhkjh1vm10p",
+        "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    ]
   }
 ]

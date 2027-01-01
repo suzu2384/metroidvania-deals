@@ -2,19 +2,24 @@
   {
     "id": "2027-01-01-sales",
     "date": "2027-01-01",
-    "title": "【1月1日】メトロイドヴァニアの新着セール1作品・最大45%OFF",
+    "title": "【1月1日】メトロイドヴァニアの新着セール4作品・最大65%OFF",
     "tags": [
       "セール情報",
-      "Steam"
+      "PS",
+      "Steam",
+      "Xbox"
     ],
-    "summary": "Steam 1作品。最大45%OFF。新規掲載・追加値下げの確認結果です。",
+    "summary": "PS 1作品、Steam 1作品、Xbox 2作品。最大65%OFF。新規掲載・追加値下げの確認結果です。",
     "body": [
-      "2027年1月1日に確認した、新規掲載・追加値下げのセール1作品です。掲載日は割引開始日とは限りません。",
+      "2027年1月1日に確認した、新規掲載・追加値下げのセール4作品です。掲載日は割引開始日とは限りません。",
       "価格は税込円の確認時点のゲーム本編価格です。会員限定条件は機種別に明記し、終了日時は日本時間で判明したものだけを掲載します。",
       "確認できた範囲の情報で、全ストアの完全網羅ではありません。購入前に公式ストアをご確認ください。"
     ],
     "games": [
-      "a-short-hike"
+      "a-short-hike",
+      "well-dweller",
+      "mindseize",
+      "shantae-riskys-revenge"
     ],
     "entries": [
       {
@@ -33,8 +38,59 @@
             "memberOnly": false
           }
         ]
+      },
+      {
+        "gameId": "well-dweller",
+        "title": "井戸の鳥 (Well Dweller)",
+        "description": "井戸の底を探索し、能力を強化する装飾品を集めるアクション。",
+        "offers": [
+          {
+            "platform": "PS",
+            "price": 2431,
+            "discount": 15,
+            "regular": 2860,
+            "saleEnd": "2027-01-08T23:59:00+09:00",
+            "url": "https://store.playstation.com/ja-jp/product/UP5155-PPSA38720_00-WELLDWELLER00000",
+            "checkedAt": "2027-01-01T06:26:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "mindseize",
+        "title": "MindSeize",
+        "description": "探索と能力解放、武器強化で進むアクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 700,
+            "discount": 65,
+            "regular": 2000,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/-/9p40gp55mkq6",
+            "checkedAt": "2027-01-01T06:26:00+09:00",
+            "memberOnly": false
+          }
+        ]
+      },
+      {
+        "gameId": "shantae-riskys-revenge",
+        "title": "Shantae: Risky's Revenge",
+        "description": "変身能力を使い、探索とパズルを進めるプラットフォームアクション。",
+        "offers": [
+          {
+            "platform": "Xbox",
+            "price": 575,
+            "discount": 50,
+            "regular": 1150,
+            "saleEnd": null,
+            "url": "https://www.xbox.com/ja-JP/games/store/-/9nhkjh1vm10p",
+            "checkedAt": "2027-01-01T06:26:00+09:00",
+            "memberOnly": false
+          }
+        ]
       }
     ],
-    "checkedAt": "2027-01-01T06:13:00+09:00"
+    "checkedAt": "2027-01-01T06:26:00+09:00"
   }
 ]
