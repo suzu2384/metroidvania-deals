@@ -5498,12 +5498,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "price": 100,
-        "discount": 90,
+        "price": 1000,
+        "discount": 0,
         "regular": 1000,
-        "saleEnd": "2027-01-01T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000002041",
-        "checkedAt": "2026-12-19T05:55:00+09:00",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       },
       {
@@ -5853,12 +5853,12 @@
     "offers": [
       {
         "platform": "Switch",
-        "price": 1349,
-        "discount": 10,
+        "price": 1499,
+        "discount": 0,
         "regular": 1499,
-        "saleEnd": "2027-01-01T23:59:00+09:00",
+        "saleEnd": null,
         "url": "https://store-jp.nintendo.com/item/software/D70010000141166",
-        "checkedAt": "2026-12-17T06:55:55+09:00",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       },
       {
@@ -9525,6 +9525,36 @@
         "url": "https://store.playstation.com/ja-jp/product/EP4488-PPSA15506_00-0843633431123623",
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 1120,
+        "discount": 60,
+        "regular": 2800,
+        "saleEnd": "2027-01-10T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000059861",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1120,
+        "discount": 60,
+        "regular": 2800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1253920/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 2900,
+        "discount": 0,
+        "regular": 2900,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9p2688lzxw86",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 132058,
@@ -9550,6 +9580,36 @@
         "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP5155-PPSA38720_00-WELLDWELLER00000",
         "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 2860,
+        "discount": 0,
+        "regular": 2860,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000133402",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 1600,
+        "discount": 20,
+        "regular": 2000,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3699590/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Xbox",
+        "price": 1880,
+        "discount": 20,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9plh7r84gjwp",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       }
     ],
@@ -9577,6 +9637,36 @@
         "url": "https://www.xbox.com/ja-JP/games/store/-/9p40gp55mkq6",
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 2400,
+        "discount": 0,
+        "regular": 2400,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000034291",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2420,
+        "discount": 0,
+        "regular": 2420,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP5780-CUSA47684_00-SYPS4MINDSEIZE00",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 570,
+        "discount": 70,
+        "regular": 1900,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/851280/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 104683,
@@ -9603,6 +9693,26 @@
         "url": "https://www.xbox.com/ja-JP/games/store/-/9nsj9jps2p3x",
         "checkedAt": "2027-01-01T06:26:00+09:00",
         "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2310,
+        "discount": 0,
+        "regular": 2310,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/EP6587-CUSA33930_00-1417669845851221",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 195,
+        "discount": 90,
+        "regular": 1950,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1080040/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
       }
     ],
     "igdbId": 118528,
@@ -9628,6 +9738,36 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/-/9nhkjh1vm10p",
         "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Switch",
+        "price": 2000,
+        "discount": 0,
+        "regular": 2000,
+        "saleEnd": null,
+        "url": "https://store-jp.nintendo.com/item/software/D70010000089824",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "PS",
+        "price": 2001,
+        "discount": 0,
+        "regular": 2001,
+        "saleEnd": null,
+        "url": "https://store.playstation.com/ja-jp/product/JP0075-CUSA04930_00-RISKYSREVENGEPAK",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      },
+      {
+        "platform": "Steam",
+        "price": 490,
+        "discount": 50,
+        "regular": 980,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/277890/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       }
     ],
