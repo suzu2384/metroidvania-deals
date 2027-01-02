@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "gameId": "shantae-riskys-revenge",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "price": 2001,
+        "discount": 0,
+        "regular": 2001,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "price": 490,
+        "discount": 50,
+        "regular": 980,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Switch": [
+      {
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "price": 2000,
+        "discount": 0,
+        "regular": 2000,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2027-01-01T06:26:00+09:00",

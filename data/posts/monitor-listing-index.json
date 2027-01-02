@@ -3463,6 +3463,20 @@
     },
     {
       "gameId": "mindseize",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Steam",
+        "price": 570,
+        "discount": 70,
+        "regular": 1900,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/851280/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "mindseize",
       "date": "2027-01-01",
       "offer": {
         "platform": "Xbox",
@@ -3710,6 +3724,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/a/9mzns9nz97pf",
         "checkedAt": "2026-12-19T05:55:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "moo-lander",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Steam",
+        "price": 195,
+        "discount": 90,
+        "regular": 1950,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1080040/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       }
     },
@@ -4442,6 +4470,34 @@
       }
     },
     {
+      "gameId": "rogue-legacy-2",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Steam",
+        "price": 1120,
+        "discount": 60,
+        "regular": 2800,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/1253920/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "rogue-legacy-2",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Switch",
+        "price": 1120,
+        "discount": 60,
+        "regular": 2800,
+        "saleEnd": "2027-01-10T23:59:00+09:00",
+        "url": "https://store-jp.nintendo.com/item/software/D70010000059861",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
       "gameId": "rusted-moss",
       "date": "2026-12-19",
       "offer": {
@@ -4536,6 +4592,20 @@
         "saleEnd": null,
         "url": "https://www.xbox.com/ja-JP/games/store/shadow-labyrinth/9nxxng1062m1",
         "checkedAt": "2026-12-18T06:56:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "shantae-riskys-revenge",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Steam",
+        "price": 490,
+        "discount": 50,
+        "regular": 980,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/277890/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       }
     },
@@ -5489,6 +5559,34 @@
         "saleEnd": "2027-01-08T23:59:00+09:00",
         "url": "https://store.playstation.com/ja-jp/product/UP5155-PPSA38720_00-WELLDWELLER00000",
         "checkedAt": "2027-01-01T06:26:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "well-dweller",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Steam",
+        "price": 1600,
+        "discount": 20,
+        "regular": 2000,
+        "saleEnd": null,
+        "url": "https://store.steampowered.com/app/3699590/",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "memberOnly": false
+      }
+    },
+    {
+      "gameId": "well-dweller",
+      "date": "2027-01-02",
+      "offer": {
+        "platform": "Xbox",
+        "price": 1880,
+        "discount": 20,
+        "regular": 2350,
+        "saleEnd": null,
+        "url": "https://www.xbox.com/ja-JP/games/store/-/9plh7r84gjwp",
+        "checkedAt": "2027-01-02T06:31:00+09:00",
         "memberOnly": false
       }
     },

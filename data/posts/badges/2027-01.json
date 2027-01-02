@@ -21,5 +21,38 @@
         "type": "new"
       }
     }
+  },
+  "2027-01-02-sales": {
+    "mindseize": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "moo-lander": {
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "rogue-legacy-2": {
+      "Switch": {
+        "type": "new"
+      },
+      "Steam": {
+        "type": "new"
+      }
+    },
+    "shantae-riskys-revenge": {
+      "Steam": {
+        "type": "platform"
+      }
+    },
+    "well-dweller": {
+      "Steam": {
+        "type": "platform"
+      },
+      "Xbox": {
+        "type": "platform"
+      }
+    }
   }
 }

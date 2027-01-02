@@ -33,6 +33,15 @@
         "memberOnly": false,
         "saleStart": null,
         "saleEnd": "2027-01-01T23:59:00+09:00"
+      },
+      {
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "price": 1499,
+        "discount": 0,
+        "regular": 1499,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
       }
     ]
   }

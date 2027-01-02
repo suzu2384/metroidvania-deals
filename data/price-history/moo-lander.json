@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "gameId": "moo-lander",
   "platforms": {
+    "PS": [
+      {
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "price": 2310,
+        "discount": 0,
+        "regular": 2310,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
+    "Steam": [
+      {
+        "checkedAt": "2027-01-02T06:31:00+09:00",
+        "price": 195,
+        "discount": 90,
+        "regular": 1950,
+        "memberOnly": false,
+        "saleStart": null,
+        "saleEnd": null
+      }
+    ],
     "Xbox": [
       {
         "checkedAt": "2027-01-01T06:26:00+09:00",

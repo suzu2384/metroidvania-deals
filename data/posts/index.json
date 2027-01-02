@@ -1,5 +1,31 @@
 [
   {
+    "id": "2027-01-02-sales",
+    "date": "2027-01-02",
+    "title": "【1月2日】メトロイドヴァニアの新着セール5作品・最大90%OFF",
+    "tags": [
+      "セール情報",
+      "Switch",
+      "Steam",
+      "Xbox"
+    ],
+    "summary": "Switch 1作品、Steam 5作品、Xbox 1作品。最大90%OFF。新規掲載・追加値下げの確認結果です。",
+    "games": [
+      "mindseize",
+      "moo-lander",
+      "rogue-legacy-2",
+      "shantae-riskys-revenge",
+      "well-dweller"
+    ],
+    "checkedAt": "2027-01-02T06:31:00+09:00",
+    "month": "2027-01",
+    "coverGameIds": [
+      "moo-lander",
+      "mindseize",
+      "rogue-legacy-2"
+    ]
+  },
+  {
     "id": "2027-01-01-comic-003",
     "date": "2027-01-01",
     "title": "【4コマ漫画 第3話】初夢",
